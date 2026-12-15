@@ -1,43 +1,54 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-import { isWalkable, startingVillage } from "../src/data/starting-village.js";
+import { forestGlade, isWalkable, startingVillage, worldAreas } from "../src/data/starting-village.js";
 import { Player } from "../src/entities/player.js";
 import { BattleSystem } from "../src/systems/battle.js";
 import { QUEST_STAGES, QuestSystem } from "../src/systems/quest.js";
 import { createInitialState, loadGameState, SAVE_KEY, saveGameState } from "../src/systems/save.js";
 
-test("the Mosslight map is a rectangular grid with the planned first-slice landmarks", () => {
-  const width = startingVillage.tiles[0].length;
-
-  assert.ok(width > 0);
-  assert.ok(startingVillage.tiles.every((row) => row.length === width));
-  assert.equal(startingVillage.seeds.length, 3);
-  assert.equal(startingVillage.npcs[0].id, "mira");
-  assert.ok(startingVillage.shrine);
-});
-
-test("all three ember seeds and the shrine are reachable from the village path", () => {
-  const offsets = [[0, -1], [1, 0], [0, 1], [-1, 0]];
-  const start = startingVillage.playerStart;
-  const queue = [[start.x, start.y]];
-  const visited = new Set([`${start.x},${start.y}`]);
-
-  while (queue.length) {
-    const [x, y] = queue.shift();
-    for (const [dx, dy] of offsets) {
-      const nextX = x + dx;
-      const nextY = y + dy;
-      const key = `${nextX},${nextY}`;
-      if (!visited.has(key) && isWalkable(startingVillage, nextX, nextY)) {
-        visited.add(key);
-        queue.push([nextX, nextY]);
-      }
-    }
+test("both adventure regions are rectangular and carry readable landmarks", () => {
+  for (const world of Object.values(worldAreas)) {
+    const width = world.tiles[0].length;
+    assert.ok(width > 0);
+    assert.ok(world.tiles.every((row) => row.length === width), `${world.name} should be rectangular`);
+    assert.ok(world.exits.length > 0, `${world.name} should connect to another region`);
   }
 
-  for (const landmark of [...startingVillage.seeds, startingVillage.shrine]) {
-    assert.equal(visited.has(`${landmark.x},${landmark.y}`), true, `${landmark.id} should be reachable`);
+  assert.equal(startingVillage.seeds.length, 2);
+  assert.equal(forestGlade.seeds.length, 1);
+  assert.equal(startingVillage.npcs[0].id, "mira");
+  assert.ok(forestGlade.shrine);
+  assert.ok(startingVillage.resources.length > 0);
+  assert.ok(forestGlade.resources.length > 0);
+});
+
+test("seeds, gathering nodes, shrines, and exits are reachable in their regions", () => {
+  const offsets = [[0, -1], [1, 0], [0, 1], [-1, 0]];
+
+  for (const world of Object.values(worldAreas)) {
+    const start = world.playerStart;
+    const queue = [[start.x, start.y]];
+    const visited = new Set([`${start.x},${start.y}`]);
+
+    while (queue.length) {
+      const [x, y] = queue.shift();
+      for (const [dx, dy] of offsets) {
+        const nextX = x + dx;
+        const nextY = y + dy;
+        const key = `${nextX},${nextY}`;
+        if (!visited.has(key) && isWalkable(world, nextX, nextY)) {
+          visited.add(key);
+          queue.push([nextX, nextY]);
+        }
+      }
+    }
+
+    const landmarks = [...world.seeds, ...world.resources, ...world.exits];
+    if (world.shrine) landmarks.push(world.shrine);
+    for (const landmark of landmarks) {
+      assert.equal(visited.has(`${landmark.x},${landmark.y}`), true, `${world.name}: ${landmark.id} should be reachable`);
+    }
   }
 });
 
@@ -130,11 +141,31 @@ test("local save data round-trips and malformed saves fall back safely", () => {
     setItem: (key, value) => values.set(key, value),
     removeItem: (key) => values.delete(key),
   };
-  const state = { ...createInitialState(), started: true, questStage: "gather", seeds: ["seed-fern"], gold: 32 };
+  const state = {
+    ...createInitialState(),
+    started: true,
+    questStage: "gather",
+    seeds: ["seed-fern"],
+    gold: 32,
+    areaId: "forest",
+    materials: { herbs: 3, berries: 5, ore: 1 },
+    resourceHarvestedAt: { "forest:glowcap-test": 1_800_000_000_000 },
+  };
 
   assert.equal(saveGameState(state, storage), true);
   assert.equal(values.has(SAVE_KEY), true);
   assert.deepEqual(loadGameState(storage), { ...state });
+
+  values.set(SAVE_KEY, JSON.stringify({
+    ...state,
+    areaId: "unknown",
+    materials: { herbs: "too many", berries: -2, ore: 1_000_000_000 },
+    resourceHarvestedAt: { valid: 1_800_000_000_000, negative: -1, invalid: "later" },
+  }));
+  const recovered = loadGameState(storage);
+  assert.equal(recovered.areaId, "village");
+  assert.deepEqual(recovered.materials, { herbs: 0, berries: 0, ore: 999999 });
+  assert.deepEqual(recovered.resourceHarvestedAt, { valid: 1_800_000_000_000 });
 
   values.set(SAVE_KEY, "{broken json");
   assert.deepEqual(loadGameState(storage), createInitialState());

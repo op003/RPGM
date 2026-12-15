@@ -1,10 +1,11 @@
 import { Input } from "../core/input.js";
-import { isWalkable, startingVillage } from "../data/starting-village.js";
+import { isWalkable, startingVillage, worldAreas } from "../data/starting-village.js";
 import { DIRECTIONS, Player } from "../entities/player.js";
 import { Renderer } from "../rendering/renderer.js";
 import { BattleSystem, PLAYER_MAX_HP } from "../systems/battle.js";
 import { QuestSystem, QUEST_SEED_COUNT, QUEST_STAGES } from "../systems/quest.js";
 import { createInitialState, loadGameState, saveGameState } from "../systems/save.js";
+import { craftPotion, gatherResource } from "../systems/resources.js";
 
 const KEY_ACTIONS = new Map([
   ["1", "attack"],
@@ -14,9 +15,11 @@ const KEY_ACTIONS = new Map([
 
 export class WorldScene {
   constructor(canvas, { storage } = {}) {
-    this.world = startingVillage;
+    this.areas = worldAreas;
     this.storage = storage;
     this.state = loadGameState(storage);
+    this.world = this.areas[this.state.areaId] ?? startingVillage;
+    this.state.areaId = this.world.id;
     this.quest = new QuestSystem(this.state);
     this.player = this.createPlayerFromSave();
     this.input = new Input();
@@ -67,7 +70,13 @@ export class WorldScene {
     if (this.input.consumePress("Enter", " ")) {
       this.interact();
     } else {
+      const previousX = this.player.x;
+      const previousY = this.player.y;
       this.player.update(deltaSeconds, this.input.movementDirection(this.touchDirection), this.world);
+      if (previousX !== this.player.x || previousY !== this.player.y) {
+        this.ui.locationLabel.textContent = this.getLocationName();
+      }
+      this.handleAreaExit();
     }
     this.input.endFrame();
   }
@@ -86,19 +95,28 @@ export class WorldScene {
     if (!offset) return;
     const target = { x: this.player.x + offset.x, y: this.player.y + offset.y };
 
-    const npc = this.world.npcs.find((character) => isAt(character, target));
+    const npc = (this.world.npcs ?? []).find((character) => isAt(character, target));
     if (npc) return this.interactWithNpc(npc);
 
-    const seed = this.world.seeds.find(
+    const seed = (this.world.seeds ?? []).find(
       (item) => !this.state.seeds.includes(item.id) && (isAt(item, target) || isAt(item, this.player)),
     );
     if (seed) return this.interactWithSeed(seed);
 
-    if (isAt(this.world.shrine, target) || isAt(this.world.shrine, this.player)) {
+    const resource = (this.world.resources ?? []).find(
+      (item) => isAt(item, target) || isAt(item, this.player),
+    );
+    if (resource) return this.interactWithResource(resource);
+
+    if (this.world.campfire && (isAt(this.world.campfire, target) || isAt(this.world.campfire, this.player))) {
+      return this.interactWithCampfire();
+    }
+
+    if (this.world.shrine && (isAt(this.world.shrine, target) || isAt(this.world.shrine, this.player))) {
       return this.interactWithShrine();
     }
 
-    if (!this.state.enemyDefeated && (isAt(this.world.wisp, target) || isAt(this.world.wisp, this.player))) {
+    if (this.world.wisp && !this.state.enemyDefeated && (isAt(this.world.wisp, target) || isAt(this.world.wisp, this.player))) {
       return this.beginBattle();
     }
 
@@ -108,6 +126,71 @@ export class WorldScene {
       initials: "✦",
       text: "มีเพียงเสียงใบไม้ไหวตอบกลับมา ลองหันหน้าเข้าหาคนหรือสิ่งของใกล้ ๆ แล้วกดโต้ตอบ",
     });
+  }
+
+  interactWithResource(resource) {
+    const result = gatherResource(this.state, this.world.id, resource);
+    if (!result.success) {
+      this.showDialogue({
+        speaker: "บันทึกการเดินทาง",
+        role: "",
+        initials: "✦",
+        text: `${resource.name} เพิ่งถูกเก็บไป จะงอกกลับมาในอีก ${Math.ceil(result.cooldownMs / 1000)} วินาที`,
+      });
+      return;
+    }
+
+    const gathered = result.gathered.map(({ label, amount }) => `${label} ×${amount}`);
+    this.showDialogue({
+      speaker: "บันทึกการเดินทาง",
+      role: "",
+      initials: "✦",
+      text: `เก็บ${resource.name}ได้แล้ว ${gathered.join(" และ ")} เก็บของจากจุดนี้ได้อีกเมื่อมันงอกกลับมา`,
+    });
+    this.updateUi();
+    this.setJournal(`คุณเก็บ${resource.name}ได้ ${gathered.join(" และ ")} จุดเก็บของในแผนที่จะฟื้นตัวตามเวลา`);
+    this.save(true);
+  }
+
+  interactWithCampfire() {
+    const result = craftPotion(this.state);
+    if (!result.success) {
+      const message = result.reason === "capacity"
+        ? "พกยาได้สูงสุด 99 ขวดแล้ว ใช้ยาบางส่วนก่อนค่อยมาปรุงเพิ่ม"
+        : "กองไฟยังอุ่นอยู่ ถ้ามีสมุนไพร 2 ใบกับเบอร์รี่ 1 ผล จะปรุงยาเพิ่มได้ ออกไปเก็บของแล้วกลับมาลองอีกครั้ง";
+      this.showDialogue({ speaker: "บันทึกการเดินทาง", role: "", initials: "✦", text: message });
+      return;
+    }
+
+    this.showDialogue({
+      speaker: "บันทึกการเดินทาง",
+      role: "",
+      initials: "✦",
+      text: "คุณปรุงยาฟื้นพลังเพิ่มได้หนึ่งขวด ใช้สมุนไพร 2 ใบกับเบอร์รี่ 1 ผล",
+    });
+    this.updateUi();
+    this.save(true);
+  }
+
+  handleAreaExit() {
+    const exit = (this.world.exits ?? []).find((gate) => isAt(gate, this.player));
+    const nextWorld = exit && this.areas[exit.target];
+    if (!exit || !nextWorld) return;
+
+    this.world = nextWorld;
+    this.state.areaId = nextWorld.id;
+    this.player.x = exit.spawn.x;
+    this.player.y = exit.spawn.y;
+    this.player.facing = exit.facing ?? (nextWorld.id === "village" ? "left" : "right");
+    this.player.moveCooldown = 0.2;
+    this.showDialogue({
+      speaker: "บันทึกการเดินทาง",
+      role: "",
+      initials: "✦",
+      text: `คุณเดินทางมาถึง${nextWorld.regionLabel} สำรวจเส้นทาง เก็บวัตถุดิบ และมองหาแสงอำพันที่ซ่อนอยู่`,
+    });
+    this.updateUi();
+    this.save(true);
   }
 
   interactWithNpc(npc) {
@@ -331,6 +414,12 @@ export class WorldScene {
     this.ui.questProgressCount.textContent = this.state.questStage === QUEST_STAGES.REPORT ? "จุดแล้ว" : `${seedCount} / ${QUEST_SEED_COUNT}`;
     this.ui.questProgressBar.style.width = `${this.state.questStage === QUEST_STAGES.REPORT ? 100 : (seedCount / QUEST_SEED_COUNT) * 100}%`;
     this.ui.locationLabel.textContent = this.getLocationName();
+    this.ui.worldName.textContent = this.world.regionLabel;
+    this.ui.worldSubtitle.textContent = this.world.regionSubtitle;
+    this.ui.areaCaption.textContent = this.world.regionLabel;
+    this.ui.herbCount.textContent = String(this.state.materials.herbs);
+    this.ui.berryCount.textContent = String(this.state.materials.berries);
+    this.ui.oreCount.textContent = String(this.state.materials.ore);
 
     const journal = this.getJournalText();
     this.ui.journalEntry.textContent = journal;
@@ -347,10 +436,16 @@ export class WorldScene {
   }
 
   getLocationName() {
-    if (this.player.x >= 17 && this.player.y >= 10) return this.state.shrineLit ? "ศาลเจ้าที่ตื่นแล้ว" : "ทางไปศาลเจ้าเก่า";
+    if (this.world.id === "forest") {
+      if (this.player.x >= 17 && this.player.y >= 10) return this.state.shrineLit ? "ศาลเจ้าที่ตื่นแล้ว" : "ทางไปศาลเจ้าเก่า";
+      if (this.player.x >= 14) return "ลานหินกลางป่า";
+      if (this.player.x <= 7 && this.player.y <= 5) return "พงเห็ดเรืองแสง";
+      return "ทางเดินป่าเฟิร์น";
+    }
+    if (this.player.x >= 17 && this.player.y >= 10) return "ประตูสู่ป่าเฟิร์น";
     if (this.player.x >= 12) return "ชายป่าทางตะวันออก";
     if (this.player.x <= 7 && this.player.y <= 5) return "ทุ่งเมล็ดเฟิร์น";
-    return "แสงกำลังรออยู่";
+    return "ทางเดินหมู่บ้าน";
   }
 
   setJournal(text) {
@@ -382,6 +477,7 @@ export class WorldScene {
       // Starting a fresh in-memory adventure is still possible when storage is blocked.
     }
     this.state = createInitialState();
+    this.world = startingVillage;
     this.quest = new QuestSystem(this.state);
     this.player = new Player(this.world.playerStart.x, this.world.playerStart.y, this.world.playerStart.facing);
     this.battle = null;
@@ -448,6 +544,12 @@ export class WorldScene {
       hpBar: byId("hp-bar"),
       potionCount: byId("potion-count"),
       goldCount: byId("gold-count"),
+      herbCount: byId("herb-count"),
+      berryCount: byId("berry-count"),
+      oreCount: byId("ore-count"),
+      worldName: byId("world-name"),
+      worldSubtitle: byId("world-subtitle"),
+      areaCaption: byId("area-caption"),
       questState: byId("quest-state"),
       questTitle: byId("quest-title"),
       questDescription: byId("quest-description"),

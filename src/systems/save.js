@@ -15,6 +15,9 @@ export function createInitialState() {
     playerX: 4,
     playerY: 10,
     playerFacing: "right",
+    areaId: "village",
+    materials: { herbs: 0, berries: 0, ore: 0 },
+    resourceHarvestedAt: {},
   };
 }
 
@@ -47,6 +50,13 @@ export function loadGameState(storage = getStorage()) {
       playerFacing: ["up", "down", "left", "right"].includes(saved.playerFacing)
         ? saved.playerFacing
         : initial.playerFacing,
+      areaId: ["village", "forest"].includes(saved.areaId) ? saved.areaId : initial.areaId,
+      materials: {
+        herbs: clamp(saved.materials?.herbs, 0, 999999),
+        berries: clamp(saved.materials?.berries, 0, 999999),
+        ore: clamp(saved.materials?.ore, 0, 999999),
+      },
+      resourceHarvestedAt: sanitizeTimestamps(saved.resourceHarvestedAt),
     };
   } catch {
     return initial;
@@ -70,6 +80,16 @@ function getStorage() {
   } catch {
     return null;
   }
+}
+
+function sanitizeTimestamps(value) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return {};
+
+  return Object.fromEntries(
+    Object.entries(value)
+      .filter(([, timestamp]) => Number.isSafeInteger(Number(timestamp)) && Number(timestamp) > 0)
+      .map(([key, timestamp]) => [key, Number(timestamp)]),
+  );
 }
 
 function clamp(value, min, max) {

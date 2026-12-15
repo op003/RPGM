@@ -39,9 +39,9 @@
           <div class="screen-heading">
             <div class="screen-heading__location">
               <span class="live-indicator" aria-hidden="true"></span>
-              <span>มอสไลต์โฮลโลว์</span>
+              <span id="world-name">มอสไลต์โฮลโลว์</span>
               <span class="screen-heading__divider">/</span>
-              <span class="screen-heading__muted">ชายป่าเงียบสงัด</span>
+              <span class="screen-heading__muted" id="world-subtitle">ชุมชนชายป่า</span>
             </div>
             <span class="screen-heading__coords" id="location-label">แสงกำลังรออยู่</span>
           </div>
@@ -126,7 +126,7 @@
           </div>
 
           <div class="screen-caption">
-            <p><span class="caption-dot"></span> กำลังสำรวจ <strong>ขอบป่ามอสไลต์</strong></p>
+            <p><span class="caption-dot"></span> กำลังสำรวจ <strong id="area-caption">มอสไลต์โฮลโลว์</strong></p>
             <span class="screen-caption__right">แสงยังไม่หายไปทั้งหมด</span>
           </div>
         </div>
@@ -162,6 +162,16 @@
             </div>
             <div class="quest-divider"></div>
             <p class="quest-reward"><span>รางวัลที่คาดหวัง</span><strong>✦ 20 เหรียญ</strong></p>
+          </section>
+
+          <section class="panel satchel-panel" aria-live="polite">
+            <div class="journal-heading"><span class="journal-heading__glyph">▤</span><div><p class="panel-eyebrow">กระเป๋าเก็บของ</p><h2>วัตถุดิบที่หาได้</h2></div></div>
+            <div class="resource-list">
+              <div class="resource-counter"><span class="resource-counter__icon resource-counter__icon--herb">❧</span><span>สมุนไพร</span><strong id="herb-count">0</strong></div>
+              <div class="resource-counter"><span class="resource-counter__icon resource-counter__icon--berry">●</span><span>เบอร์รี่</span><strong id="berry-count">0</strong></div>
+              <div class="resource-counter"><span class="resource-counter__icon resource-counter__icon--ore">◆</span><span>แร่ทองแดง</span><strong id="ore-count">0</strong></div>
+            </div>
+            <p class="satchel-hint">วัตถุดิบเกิดใหม่ได้ · ใช้ปรุงยาที่กองไฟในหมู่บ้าน</p>
           </section>
 
           <section class="panel journal-panel">

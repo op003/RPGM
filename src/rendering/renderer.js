@@ -1,3 +1,5 @@
+import { getResourceCooldownMs } from "../systems/resources.js";
+
 const TILE_SIZE = 32;
 
 const PALETTE = {
@@ -31,12 +33,18 @@ export class Renderer {
       [...row].forEach((tile, x) => this.drawTile(tile, x, y));
     });
 
-    this.drawShrine(world.shrine, Boolean(state.shrineLit));
+    if (world.shrine) this.drawShrine(world.shrine, Boolean(state.shrineLit));
     world.seeds.forEach((seed) => {
       if (!state.seeds.includes(seed.id)) this.drawSeed(seed);
     });
-    if (!state.enemyDefeated) this.drawWisp(world.wisp);
-    world.npcs.forEach((npc) => this.drawCharacter(npc.x, npc.y, npc.color, npc.id));
+    (world.resources ?? []).forEach((resource) => {
+      const ready = getResourceCooldownMs(state, world.id, resource) === 0;
+      this.drawResourceNode(resource, ready);
+    });
+    if (world.campfire) this.drawCampfire(world.campfire);
+    (world.exits ?? []).forEach((exit) => this.drawExit(exit));
+    if (world.wisp && !state.enemyDefeated) this.drawWisp(world.wisp);
+    (world.npcs ?? []).forEach((npc) => this.drawCharacter(npc.x, npc.y, npc.color, npc.id));
     this.drawCharacter(player.x, player.y, "#678cab", "player", player.facing, player.step);
   }
 
@@ -229,6 +237,106 @@ export class Renderer {
     ctx.fillRect(centerX - 1, centerY - 5, 2, 6);
     ctx.fillStyle = "#e9c66e";
     ctx.fillRect(centerX - 1, centerY + 5, 2, 5);
+  }
+
+  drawResourceNode(resource, ready) {
+    const ctx = this.context;
+    const px = resource.x * TILE_SIZE;
+    const py = resource.y * TILE_SIZE;
+    const centerX = px + 16;
+    const centerY = py + 18;
+
+    if (!ready) {
+      ctx.globalAlpha = 0.5;
+      ctx.fillStyle = "#26362b";
+      ctx.fillRect(px + 9, py + 21, 14, 7);
+      ctx.fillStyle = "#71806a";
+      ctx.fillRect(px + 12, py + 18, 2, 6);
+      ctx.fillRect(px + 17, py + 20, 2, 4);
+      ctx.globalAlpha = 1;
+      return;
+    }
+
+    if (resource.kind === "herb") {
+      ctx.fillStyle = "#2b4331";
+      ctx.fillRect(px + 8, py + 23, 17, 5);
+      ctx.fillStyle = "#8ea96a";
+      ctx.fillRect(centerX - 1, centerY - 5, 2, 12);
+      ctx.fillRect(centerX - 7, centerY - 5, 7, 3);
+      ctx.fillRect(centerX + 1, centerY - 1, 7, 3);
+      ctx.fillRect(centerX - 6, centerY + 3, 5, 2);
+      ctx.fillStyle = "#c6d28d";
+      ctx.fillRect(centerX - 8, centerY - 6, 3, 2);
+      ctx.fillRect(centerX + 6, centerY - 2, 3, 2);
+      return;
+    }
+
+    if (resource.kind === "berry") {
+      ctx.fillStyle = "#35533a";
+      ctx.fillRect(px + 6, py + 16, 20, 12);
+      ctx.fillRect(px + 9, py + 11, 14, 11);
+      ctx.fillStyle = "#5f834d";
+      ctx.fillRect(px + 8, py + 15, 7, 5);
+      ctx.fillRect(px + 17, py + 12, 6, 5);
+      ctx.fillStyle = "#bf6b67";
+      ctx.fillRect(px + 11, py + 17, 4, 4);
+      ctx.fillRect(px + 20, py + 20, 4, 4);
+      ctx.fillStyle = "#efb785";
+      ctx.fillRect(px + 12, py + 17, 1, 1);
+      ctx.fillRect(px + 21, py + 20, 1, 1);
+      return;
+    }
+
+    ctx.fillStyle = "#38443d";
+    ctx.fillRect(px + 7, py + 17, 19, 11);
+    ctx.fillStyle = "#677267";
+    ctx.fillRect(px + 10, py + 13, 12, 9);
+    ctx.fillRect(px + 13, py + 10, 7, 6);
+    ctx.fillStyle = "#c77d4f";
+    ctx.fillRect(px + 13, py + 15, 3, 3);
+    ctx.fillRect(px + 19, py + 20, 3, 3);
+    ctx.fillStyle = "#f0c278";
+    ctx.fillRect(px + 14, py + 15, 1, 1);
+  }
+
+  drawCampfire(campfire) {
+    const ctx = this.context;
+    const px = campfire.x * TILE_SIZE;
+    const py = campfire.y * TILE_SIZE;
+
+    ctx.fillStyle = "#171f19a8";
+    ctx.beginPath();
+    ctx.ellipse(px + 16, py + 24, 12, 5, 0, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = "#82745a";
+    ctx.fillRect(px + 6, py + 22, 6, 4);
+    ctx.fillRect(px + 20, py + 22, 6, 4);
+    ctx.fillRect(px + 10, py + 25, 12, 3);
+    ctx.fillStyle = "#765239";
+    ctx.fillRect(px + 10, py + 20, 12, 3);
+    ctx.fillStyle = "#df9154";
+    ctx.fillRect(px + 13, py + 14, 7, 8);
+    ctx.fillStyle = "#f5d27a";
+    ctx.fillRect(px + 15, py + 11, 3, 8);
+    ctx.fillStyle = "#fff0a8";
+    ctx.fillRect(px + 16, py + 13, 1, 4);
+  }
+
+  drawExit(exit) {
+    const ctx = this.context;
+    const px = exit.x * TILE_SIZE;
+    const py = exit.y * TILE_SIZE;
+
+    ctx.fillStyle = "#785b38";
+    ctx.fillRect(px + 5, py + 8, 3, 20);
+    ctx.fillRect(px + 24, py + 8, 3, 20);
+    ctx.fillRect(px + 5, py + 7, 22, 3);
+    ctx.fillStyle = "#e5c16e";
+    ctx.fillRect(px + 13, py + 12, 5, 3);
+    ctx.fillRect(px + 16, py + 15, 3, 3);
+    ctx.fillRect(px + 13, py + 18, 5, 3);
+    ctx.fillStyle = "#fff0ac";
+    ctx.fillRect(px + 14, py + 15, 2, 3);
   }
 
   drawWisp(wisp) {
