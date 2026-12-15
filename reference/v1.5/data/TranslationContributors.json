@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "repository": "shiroin000/USUIMO_translation_source",
+  "languages": {
+    "ES": [
+      {
+        "login": "xavmb",
+        "commits": 1
+      }
+    ],
+    "FR": [
+      {
+        "login": "Huntero-Endless",
+        "commits": 1
+      }
+    ],
+    "ID": [
+      {
+        "login": "MeowLuckly",
+        "commits": 4
+      },
+      {
+        "login": "nekonin1",
+        "commits": 2
+      }
+    ],
+    "IT": [
+      {
+        "login": "Brombeis",
+        "commits": 5
+      }
+    ],
+    "KR": [
+      {
+        "login": "TelAr",
+        "commits": 2
+      }
+    ],
+    "PTBR": [
+      {
+        "login": "1nexoravel",
+        "commits": 4
+      }
+    ],
+    "RU": [
+      {
+        "login": "Huntero-Endless",
+        "commits": 18
+      }
+    ],
+    "TH": [
+      {
+        "login": "0896271652",
+        "commits": 11
+      }
+    ],
+    "UA": [
+      {
+        "login": "Huntero-Endless",
+        "commits": 5
+      }
+    ],
+    "VN": [
+      {
+        "login": "NianSprout",
+        "commits": 45
+      },
+      {
+        "login": "AkamineHaruna",
+        "commits": 24
+      }
+    ]
+  }
+}

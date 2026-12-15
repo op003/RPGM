@@ -1,0 +1,1003 @@
+{
+  "1": {
+    "0": [
+      "Mmm, I can't seem to fall asleep..."
+    ],
+    "1": [
+      "My stomach hurts... Is it indigestion?",
+      "Maybe that dinner was too much after all..."
+    ],
+    "2": [
+      "Ah, I suddenly woke up...!"
+    ],
+    "3": [
+      "It's still the middle of the night.",
+      "I can sleep a bit more...\\w[30].\\w[30].\\w[30].",
+      "Should I go check on \\str[120]?"
+    ],
+    "4": [
+      "To \\str[120]'s Room",
+      "Go to sleep"
+    ],
+    "5": [
+      "Just gonna sleep till morning...?"
+    ],
+    "6": [
+      "Sleep",
+      "Hold on"
+    ],
+    "7": [
+      "\"Ahhhhhhhhhhh—!!?\""
+    ],
+    "8": [
+      "W-What? Oh, it was just a nightmare..."
+    ],
+    "9": [
+      "That scared me so bad... ",
+      "I think I saw a really terrifying version of \\str[120]."
+    ],
+    "10": [
+      "…I should go check on \\str[120].",
+      "What if that dream—"
+    ],
+    "11": [
+      "Yeah, that dream was so scary...",
+      "It’s better to get some rest early..."
+    ]
+  },
+  "2": {
+    "0": [
+      "\\c[10]—Data update request detected from version \\str[1].  \\w[60]",
+      "Would you like to perform the auto-update now?"
+    ],
+    "1": [
+      "Start Update",
+      "Never mind"
+    ],
+    "2": [
+      "...Is it morning already? ",
+      "I feel like I had some kind of dream about ",
+      "\\str[120], ",
+      "but I can’t remember it..."
+    ],
+    "3": [
+      "...Is it already morning? ",
+      "I don't feel like I slept well..."
+    ],
+    "4": [
+      "Ah, is it morning already? I slept so well."
+    ],
+    "5": [
+      "It's a nice day today...\\w[45]huh? ",
+      "Feels like the sunlight’s a bit too intense?"
+    ],
+    "6": [
+      "It's a nice day today."
+    ],
+    "7": [
+      "The weather doesn't look so great today."
+    ],
+    "8": [
+      "Is it raining? ",
+      "I hope it won't affect our adventure..."
+    ],
+    "9": [
+      "Haven’t checked on \\str[120] for a few days… ",
+      "Guess I should drop by today."
+    ],
+    "10": [
+      "Alright, I'm up. What’s the plan for today—"
+    ],
+    "11": [
+      "To \\str[120]'s Room",
+      "Head Out Now",
+      "Rest at Home"
+    ],
+    "12": [
+      "Okay, let’s check on \\str[120]!"
+    ],
+    "13": [
+      "Okay, time to get everything in order ",
+      "and head out for an adventure!"
+    ],
+    "14": [
+      "Hmm... anyway, the weather isn't looking so great today.",
+      "At times like this, staying home and spending time with \\str[120] ",
+      "is definitely more interesting..."
+    ],
+    "15": [
+      "Haa... I feel so lazy today, ",
+      "I can't find an ounce of motivation.",
+      "It shouldn't be a big deal to slack off with a ",
+      "clear conscience every once in a while, right?",
+      "Compared to the trivial matters outside, ",
+      "staying at home with \\str[120] is much more fun."
+    ]
+  },
+  "3": {
+    "0": [
+      "My mind slowly clears... ",
+      "I finally realize I'm not in my usual bedroom.",
+      "Something warm and soft is pressed tight against me, ",
+      "their breathing rhythmic and gentle."
+    ],
+    "1": [
+      "It's just \\str[120]...",
+      "Memories begin to flood back—         \\w[120]",
+      "Right, the two of us were tangled together ",
+      "until deep into the night..."
+    ],
+    "2": [
+      "Looking at her defenseless sleeping face, ",
+      "still bearing a faint flush of last night's afterglow,",
+      "I can't help but reach out, my fingertips sinking softly ",
+      "into her hair, smooth as silk."
+    ],
+    "3": [
+      "\\nl< >\"Uu... mm... ♥\""
+    ],
+    "4": [
+      "As if sensing the affection, she lets out a hazy, ",
+      "satisfied hum, subconsciously nuzzling into my palm."
+    ],
+    "5": [
+      "\"It's morning already. Can you get up?\""
+    ],
+    "6": [
+      "I gently nudge her shoulder, ",
+      "trying to wake her from her slumber."
+    ],
+    "6.5": [
+      "\\nl< >\".................. Nnn.\""
+    ],
+    "7": [
+      "After her long eyelashes flutter a few times, ",
+      "she finally opens her eyes slowly.",
+      " ",
+      " ",
+      "She stares blankly into the void for a moment,",
+      "then tilts her head to look at me right beside her, ",
+      "her pupils filled with the haze of sleep."
+    ],
+    "8": [
+      "\\nl< >\"Eh... \\str[121]...?     \\w[150]",
+      "Why... are you in bed too...?\""
+    ],
+    "9": [
+      "It seems her brain hasn't quite finished booting up. ",
+      "she just tilts her head, staring at me foolishly for a long time."
+    ],
+    "10": [
+      "Not until the fragmented memories of last night ",
+      "piece themselves back together does the blood rush ",
+      "to her cheeks at a visible speed."
+    ],
+    "11": [
+      "\\nl< >\"Uu... ♥                   \\w[120]",
+      "G-good morning... \\str[121]...    \\w[120]",
+      "About last night... um... thank you...\""
+    ],
+    "12": [
+      "Completely at a loss as to how to handle such a bashful ",
+      "predicament, she just lowers her head,",
+      "whispering a word of thanks that was somewhat nonsensical."
+    ],
+    "13": [
+      "The atmosphere becomes subtle and cramped.",
+      "We silently dress with our backs to each other, ",
+      "then, maintaining an indescribable tacit understanding,",
+      "we walk into the washroom together."
+    ],
+    "14": [
+      "\\nl< >\"...Mmuu... nya...♥         \\w[120]",
+      "\\str[121]... not there... it's no good...\""
+    ],
+    "15": [
+      "She only let out a muffled murmur, ",
+      "clutching her pillow and burying her face even deeper."
+    ],
+    "16": [
+      "Though I'm curious what kind of wonderful dream she's having, ",
+      "since she's still so sound asleep,",
+      "it's better not to force her awake..."
+    ],
+    "17": [
+      "Last night's exertion was too much of a burden for her after all,",
+      "I should let her sleep a bit longer..."
+    ],
+    "18": [
+      "Holding my breath, ",
+      "I gently peel away her arm still wrapped around me,",
+      "leaving the warm bed without making a single sound."
+    ],
+    "19": [
+      "Taking one last look at her quiet profile, ",
+      "slightly pale in the morning light,",
+      "I quietly exit the room and softly click the door shut."
+    ],
+    "20": [
+      "Watching her defenseless sleeping face though I know she needs rest,",
+      "the quiet unique to this morning and the scent ",
+      "she radiates keep provoking my sanity."
+    ],
+    "21": [
+      "I meant to just pat her head, ",
+      "but my fingertips involuntarily slide down her slender neck.",
+      "From her rounded shoulder to the slight curve of her waist, ",
+      "I greedily feel every inch of her skin."
+    ],
+    "22": [
+      "\\nl< >\"...Hnngh ♥      \\w[180]",
+      "Uu... nnh... ah... ♥\""
+    ],
+    "23": [
+      "Even as she slept, her body that had just shed its innocence ",
+      "was already reacting to my touch.",
+      "She let out a few unconscious whimpers as she felt ",
+      "the warmth radiating from my fingertips."
+    ],
+    "24": [
+      "...No! What am I thinking!",
+      "How could I do this to her so early in the morning...",
+      "I'd better just get up!"
+    ],
+    "25": [
+      "\\nl< >\"Poke... poke...\""
+    ],
+    "26": [
+      "My consciousness was still drifting on the edge of a hazy fog,",
+      "when clear, soft whispers reached my ears, ",
+      "accompanied by intermittent touches on my cheek."
+    ],
+    "27": [
+      "\\nl< >\"Poke... poke...      \\w[150]",
+      "\\str[121] just won't wake up at all...\""
+    ],
+    "28": [
+      "It felt as if someone beside me was tirelessly tapping ",
+      "and poking at my face."
+    ],
+    "29": [
+      "\"Pinch... Now your nose is caught...        \\w[150]",
+      "How many seconds can you hold out, \\str[121]~?\""
+    ],
+    "29.2": [
+      "My breathing became difficult in an instant.",
+      "I could feel someone pinching my nostrils with two fingers,",
+      "and I could even hear her shallow, ",
+      "rapid breaths as she stifled a laugh."
+    ],
+    "29.4": [
+      "............It's \\str[120], isn't it?",
+      "Memories began to flood back—",
+      "Right, we ended up sleeping together last night."
+    ],
+    "30": [
+      "I was surprised she had woken up before me,",
+      "but facing such a cute prank, ",
+      "I didn't intend to expose myself just yet."
+    ],
+    "31": [
+      "I secretly took a deep breath through my mouth, ",
+      "which wasn't restricted,",
+      "then concentrated all my energy on my nose ",
+      "and blew out a sudden, sharp gust of air!"
+    ],
+    "32": [
+      "\\{\\nl< >\"W-Woaah~~! \\str[121] exploded~~!?\"",
+      "\\w[90] "
+    ],
+    "33": [
+      "The sudden force acted like a miniature air pump, ",
+      "instantly popping her fingers off.",
+      "Not expecting this, \\str[120] let out a cry that ",
+      "was a mix of startle and excitement."
+    ],
+    "34": [
+      "\\nl< >\"...But he's still not awake~     \\w[120]",
+      "How strange, was that just a sneeze?\""
+    ],
+    "35": [
+      "\\nl< >\"Poke... poke...    \\w[150]",
+      "\\str[121] really won't wake up~\""
+    ],
+    "36": [
+      "Seeing that I remained unresponsive with my eyes closed, ",
+      "she leaned in with a hint of frustration,",
+      "her fingers restlessly testing the edges of my lips once more."
+    ],
+    "37": [
+      "\\{\"Gawuu~~~~!!\"     \\w[60]\\^"
+    ],
+    "38": [
+      "The moment her fingertips neared my mouth again,",
+      "I seized the opportunity and snapped my jaw open, ",
+      "taking the whole finger inside."
+    ],
+    "39": [
+      "\\{\\nl< >\"Wueeeeee~~!? I got bitten—    \\w[90]",
+      "No, I'm being licked~~!\""
+    ],
+    "40": [
+      "\\nl< >\"\\str[121]! ",
+      "You've been awake this whole time, haven't you~!   \\w[90]",
+      "Let go of my hand already~~!\""
+    ],
+    "41": [
+      "Having been countered for the second time,",
+      "\\str[120] let out another startled squeak.",
+      "By now, she clearly realized she had been played ",
+      "from the very beginning."
+    ],
+    "42": [
+      "\"Impudent girl!",
+      "To dare trespass into the dragon's lair,",
+      "prepare yourself to be devoured!\""
+    ],
+    "43": [
+      "Feeling the timing was right, I snapped my eyes open.",
+      "Even with her finger still in my mouth, ",
+      "I deliberately used a deep, gravelly voice to let out a monster-like growl."
+    ],
+    "44": [
+      "\\nl< >\"I'm not afraid of that one bit~!",
+      "The Great Evil Dragon was sleeping like a log just a second ago...!\""
+    ],
+    "45": [
+      "\\str[120] squirmed and struggled under the covers, ",
+      "reacting to the slick, ticklish sensation against her finger.",
+      "In her clear, satisfied giggles, there wasn't a single trace of fear."
+    ],
+    "46": [
+      "This defenseless, completely vulnerable appearance of hers",
+      "caused the desire suppressed through the night to ",
+      "swell to its peak at this very moment—"
+    ],
+    "47": [
+      "\"Rawr—! The Dragon is on the move!\""
+    ],
+    "48": [
+      "\\nl< >\"Hahahaha... it tickles!",
+      "\\str[121]... stop it!",
+      "Not there... ha, haha!\""
+    ],
+    "49": [
+      "...Today will surely be another peaceful and tranquil day.",
+      "I kept licking the side of her neck and ear, ",
+      "which had grown hot from her blushing.",
+      "\\w[30]",
+      "Listening to her lovely laughter, ",
+      "I prayed from the bottom of my heart that ",
+      "this life could last forever..."
+    ]
+  },
+  "4": {
+    "0": [
+      "\"...Huh!?\\w[60]...Wait, \\w[60]",
+      "is it already morning...?\""
+    ],
+    "1": [
+      "My head feels dizzy... ",
+      "Did I just fall asleep like that last night...?"
+    ],
+    "2": [
+      "\"I can't remember what happened last night...  \\w[90]",
+      "Oh well, I was probably just too exhausted.\""
+    ]
+  },
+  "6": {
+    "1": [
+      "Ugh... My body feels so heavy... I can't move...",
+      "This feels awful..."
+    ],
+    "2": [
+      "...Huh? Is it morning already?"
+    ],
+    "3": [
+      "Why is the blanket... bulging like that?",
+      "...Is that \\str[120]?"
+    ],
+    "4": [
+      "\"...Seriously, sneaking under the blanket to scare me again?",
+      "I've already seen through this little trick of yours——",
+      "\\w[60]\\^"
+    ]
+  },
+  "7": {
+    "1": [
+      "Ugh... My body feels so heavy... I can't move...",
+      "This feels awful..."
+    ],
+    "2": [
+      "\"...O...nii...chan...\""
+    ],
+    "3": [
+      "My chest feels heavy too...",
+      "Like something's pressing down on me."
+    ],
+    "4": [
+      "\"...Wake... up...\""
+    ],
+    "5": [
+      "...Come to think of it, ",
+      "I've been hearing something for a while now.",
+      "It keeps buzzing around... Did a bug get into the room?"
+    ],
+    "6": [
+      "\"...If you... don't wake... I'll...\""
+    ],
+    "7": [
+      "...Hm?",
+      "My nose... itches...",
+      "Feels like something just touched it."
+    ],
+    "8": [
+      "There it is again...",
+      "Once, twice... It keeps poking the tip of my nose."
+    ],
+    "9": [
+      "Still half-asleep, I shook my head,",
+      "trying to chase away the annoying bug messing with my face."
+    ],
+    "10": [
+      "My body felt so heavy that even lifting a hand to swat it away was a struggle.",
+      "...Did I stay up too late last night?"
+    ],
+    "11": [
+      "\"...Hehe... missed me...\""
+    ],
+    "12": [
+      "Buzz, buzz, buzz...",
+      "Instead of leaving, the bug only got bolder, teasing the tip of my nose even more."
+    ],
+    "13": [
+      "The next moment, my nose was suddenly pinched shut."
+    ],
+    "14": [
+      "\"............Mmph!\""
+    ],
+    "15": [
+      "I-I can't breathe...!",
+      "There was no way I could keep sleeping after that.",
+      "And the string of giggles by my ear finally made me realize—",
+      "that probably wasn't a bug at all."
+    ],
+    "16": [
+      "I forced my heavy eyelids open.",
+      "Through my blurry vision, the first thing I saw was silver hair hanging down over me.",
+      "Then, a pair of red eyes just inches away, ",
+      "staring at me with obvious amusement."
+    ],
+    "17": [
+      "\"............................\\str[120]!?\""
+    ],
+    "18": [
+      "\\nl< >\"Ehehe♥ Finally awake~!",
+      "\\str[121], you were sleeping like a rock today! ",
+      "I can't believe you slept this late~\""
+    ],
+    "19": [
+      "\\nl< >\\{\"Good morning, \\str[121]~♪\""
+    ],
+    "20": [
+      "I stared at her with my mouth hanging open, ",
+      "unable to make sense of the situation for a moment."
+    ],
+    "21": [
+      "Soft morning light streamed in through the window. ",
+      "There was no doubt—it was still morning.",
+      "And yet \\str[120], who would normally still be stuck in bed ",
+      "and impossible to wake at this hour—",
+      "was now full of energy, ",
+      "perched on my bed and cheerfully greeting me."
+    ],
+    "22": [
+      "\"Huh... Ah... Good... morning...?\""
+    ],
+    "23": [
+      "\\nl< >\"It is morning, you know? ",
+      "Are you still not awake, \\str[121]~?",
+      "If you don't get up, I'll have to do what you always do to me——\""
+    ],
+    "24": [
+      "As soon as she said that, ",
+      "\\str[120] cupped my cheeks in both hands and started vigorously rubbing them."
+    ],
+    "25": [
+      "\"Y-You... don't feel sick today?\""
+    ],
+    "26": [
+      "\\nl< >\"Mm-hmm~ I'm full of energy~!",
+      "I had a really long dream last night, ",
+      "but when I woke up, I felt completely full of energy——",
+      "Hehehe~~ \\str[121], your face looks like a piggy now~\""
+    ],
+    "27": [
+      "\\str[120] squeezed even harder, squishing both of my cheeks toward the middle.",
+      "My face must have looked ridiculous, because she quickly burst into a giggle."
+    ],
+    "28": [
+      "I didn't stop her from getting carried away.",
+      "Instead, an indescribable wave of emotion suddenly welled up inside me,",
+      "and before I knew it, the corners of my eyes had grown a little wet."
+    ],
+    "29": [
+      "——The Elixir Rubrum was clearly working.",
+      "The sight before me was the strongest proof I could ask for."
+    ],
+    "30": [
+      "\\nl< >\"...\\str[121]?",
+      "What's wrong...? Why'd you suddenly go quiet?",
+      "Did I rub too hard?\""
+    ],
+    "31": [
+      "\"...No.",
+      "I just suddenly thought... how wonderful this is.\""
+    ],
+    "32": [
+      "\\nl< >\"Maybe from now on, ",
+      "I can be the one who wakes \\str[121] up every day~♪\"",
+      "\\w[120]"
+    ],
+    "33": [
+      "\"Yeah... That actually doesn't sound too bad——",
+      "but first, could you let me get up...? ",
+      "This is starting to hurt a little.\""
+    ],
+    "34": [
+      "As petite as \\str[120] was, ",
+      "having her sit on my chest and rock back and forth like this",
+      "eventually left me feeling like I was being crushed by sleep paralysis."
+    ],
+    "35": [
+      "\\nl< >\"Ehehe~ I guess you're right~\""
+    ],
+    "36": [
+      "\\nl< >\"But when \\str[121] used to wake me up,",
+      "you did all sorts of mean things to me too, remember~?\""
+    ],
+    "37": [
+      "\\nl< >\"So starting today——",
+      "I'm going to pay \\str[121] back, little by little, for every single one♥\""
+    ],
+    "38": [
+      "...I guess not every change brought about by the treatment",
+      "was something to celebrate."
+    ],
+    "39": [
+      "Still, looking at \\str[120]'s smug little grin,",
+      "I couldn't help but smile along with her."
+    ],
+    "40": [
+      "\"....................\\str[120]?\""
+    ],
+    "41": [
+      "I opened my eyes.",
+      "Sure enough, \\str[120] was sprawled across my bed, smiling down at me.",
+      " ",
+      " ",
+      "A few strands of silver hair gently brushed against my cheeks, ",
+      "accompanied by that familiar sweet scent,",
+      "almost tempting me to close my eyes and drift off again."
+    ],
+    "42": [
+      "\\nl< >\"Huh~~? You're already awake?",
+      "It's not often \\str[121] sleeps in. ",
+      "You could've slept a little longer~\""
+    ],
+    "43": [
+      "\"You already messed with me enough to wake me up...",
+      "Anyway, isn't it about time you tried a different wake-up service?",
+      "Having you pin me down like this every time is honestly pretty uncomfortable.\""
+    ],
+    "44": [
+      "\\nl< >\"No~ \\str[121] is the one who should reflect on what you've done~",
+      "Couldn't you have been a little gentler when you used to wake me up?\""
+    ],
+    "45": [
+      "\"Sure~ Then next time, ",
+      "I'll wake you like Sleeping Beauty—with a kiss!\""
+    ],
+    "46": [
+      "\\nl< >\"Uweeeeh~~!?",
+      "Th-That kind of naughty wake-up method isn't allowed~!\""
+    ],
+    "47": [
+      "\\str[120] immediately looked away, her eyes darting around nervously.",
+      "Finally unable to endure my perfectly serious stare, ",
+      "she blushed and lightly hopped off the bed."
+    ],
+    "48": [
+      "\\nl< >\"I-If \\str[121] really does that to me——",
+      "then next time I'll do something naughty to \\str[121] while you're asleep~!\""
+    ],
+    "49": [
+      "\"Sure, sure~ Then I'll be looking forward to it——\""
+    ],
+    "50": [
+      "\\nl< >\"Ugh...!!",
+      "W-Why is \\str[121] looking forward to it instead——!?",
+      "Grrrrrr——!\""
+    ],
+    "51": [
+      "Completely outmatched in our little war of words, ",
+      "\\str[120] finally gave up on verbal retaliation",
+      "and started pummeling me with a flurry of angry little punches."
+    ],
+    "52": [
+      "I caught each of \\str[120]'s little fists as they came.",
+      "Seeing her this energetic first thing in the morning,",
+      "I was gradually getting used to a sight that once would have been unimaginable."
+    ],
+    "53": [
+      "\"...Okay.",
+      "I'll bring a bottle too...\""
+    ],
+    "54": [
+      "\\nl< >\"...A bottle?",
+      "Are you thirsty, \\str[121]?\""
+    ],
+    "55": [
+      "\"...I'll come get you when I'm ready.",
+      "So... just wait a little longer...\""
+    ],
+    "56": [
+      "\\nl< >\"...What are you talking about?",
+      "I'm the one waking you up right now, \\str[121].\""
+    ],
+    "57": [
+      "\\nl< >\"It's morning already—come on, wake up!\""
+    ],
+    "58": [
+      "The blurry face suddenly moved closer."
+    ],
+    "59": [
+      "Silver strands of hair brushed lightly against my cheek.",
+      "\\str[120] was looking down at me, barely holding back a smile."
+    ],
+    "60": [
+      "\"...Oh.\""
+    ],
+    "61": [
+      "She wasn't holding a stuffed toy.",
+      "And the morning light spilling through the window",
+      "was nothing like the room I'd just been in."
+    ],
+    "62": [
+      "\"...So it was a dream.\""
+    ],
+    "63": [
+      "\\nl< >\"Finally awake?",
+      "You kept mumbling something. I couldn't make sense of any of it.\""
+    ],
+    "64": [
+      "\"...Yeah, I was dreaming about the past.",
+      "I think... it was some promise we made when we were kids.\""
+    ],
+    "65": [
+      "\\nl< >\"...A promise?\""
+    ],
+    "66": [
+      "\\nl< >\"Oh! You mean...",
+      "taking me on a grand adventure once I'm better?\""
+    ],
+    "67": [
+      "\"...A grand adventure?",
+      "Oh... right. I guess we did talk about that.\""
+    ],
+    "68": [
+      "\\nl< >\"What do you mean, 'I guess'?",
+      "You're the one who promised me, \\str[121]!\""
+    ],
+    "69": [
+      "\"Haha... Sorry, sorry.",
+      "I'm still a little muddled. I only just woke up.\""
+    ],
+    "70": [
+      "...But there was something else in the dream...",
+      "Right, I think there was a sea...",
+      "But how could there be a sea in the Abyss?"
+    ],
+    "71": [
+      "...Oh, well.",
+      "It was probably just something my dreaming mind made up."
+    ],
+    "72": [
+      "\\nl< >\"—Hey, \\str[121]!",
+      "You're spacing out again!\""
+    ],
+    "73": [
+      "\"...It's nothing.",
+      "I was just thinking about that dream.\""
+    ],
+    "74": [
+      "\\nl< >\"Honestly, forget about the dream for now!",
+      "If you keep sleeping in this late, \\str[121],",
+      "I'll have to come play pranks on you!\""
+    ],
+    "75": [
+      "\"...I'm getting up.",
+      "So, don't you think it's time you got off me?\""
+    ],
+    "76": [
+      "\\nl< >\"Ehehe~ Just a little longer.\""
+    ],
+    "77": [
+      "As she spoke, she took the opportunity to snuggle a little closer.",
+      "The weight on my chest finally brought me fully awake."
+    ]
+  },
+  "8": {
+    "0": [
+      "\"...Mmm.\""
+    ],
+    "1": [
+      "Waves of gentle, soothing warmth wrapped around my body,",
+      "slowly drawing my consciousness back from a deep sleep."
+    ],
+    "2": [
+      "I tried to shift around, but my waist and stomach felt heavy,",
+      "as if something were pinning me down so I could barely move."
+    ],
+    "3": [
+      "\"...Ugh, my body's still this heavy...",
+      "Guess I really took a beating yesterday.",
+      "I don't even have the strength to sit up...\""
+    ],
+    "4": [
+      "Blinking my eyes open, bright morning sunlight streamed",
+      "through the gap in the curtains,",
+      "revealing the familiar ceiling of my own bedroom."
+    ],
+    "5": [
+      "\"Is it already the next morning...?\""
+    ],
+    "6": [
+      "My hazy memory stopped at the moment that flying button",
+      "struck me between the eyes yesterday.",
+      "I vaguely recall seeing an 'angel in white' before blacking out,",
+      "and nothing after that... What on earth happened in between?"
+    ],
+    "7": [
+      "Just as I was wondering who carried me back to bed,",
+      "something about the blanket over me caught my eye."
+    ],
+    "8": [
+      "\"...Huh?\""
+    ],
+    "9": [
+      "Looking down, I suddenly noticed the blanket",
+      "from my waist down was bunched up into a massive mound."
+    ],
+    "10": [
+      "\"Hey, hey... My body's so beat up I can barely move,",
+      "and you're already raring to go, little buddy...?\""
+    ],
+    "11": [
+      "No matter how lively he is,",
+      "my 'little buddy' couldn't possibly make this big a fuss!"
+    ],
+    "12": [
+      "Just then, that towering lump under the blanket",
+      "gave a subtle little wiggle right before my eyes."
+    ],
+    "13": [
+      "\"...I-It moved!?\""
+    ],
+    "14": [
+      "Instantly wide awake, I realized something was definitely",
+      "hiding under there. Ignoring my heavy limbs,",
+      "I grabbed the blanket with both hands and threw it open—"
+    ],
+    "15": [
+      "\\nl< >\"...Mmm...?",
+      "G-Good morning, \\str[121]...♪\""
+    ],
+    "16": [
+      "As the soft morning light spilled under the covers,",
+      "who should appear before me but \\str[120],",
+      "still wearing yesterday's pink nurse uniform!"
+    ],
+    "17": [
+      "She was lying right on top of me with her little hands",
+      "resting lightly on my chest, cheeks flushed as she gazed up",
+      "at me with dewy, still-sleepy eyes."
+    ],
+    "18": [
+      "\"\\str[120]!? W-Why are you hiding under my blanket!?",
+      "And why are you still wearing that outfit...!\""
+    ],
+    "19": [
+      "\\nl< >\"Uwaah... Well, because...",
+      "Yesterday I really wanted to take good care of you",
+      "since you were hurt, \\str[121]...\""
+    ],
+    "20": [
+      "At my startled shout, ",
+      "the sleepiness faded from \\str[120]'s face.",
+      "Her pointed ears drooped slightly as she lowered her gaze",
+      "in guilt."
+    ],
+    "21": [
+      "\\nl< >\"Instead of helping, ",
+      "I just made a huge mess of things,",
+      "and ended up making you pass out when you were",
+      "already injured, \\str[121]...\""
+    ],
+    "22": [
+      "\\nl< >\"After I finally managed to get you back to bed,",
+      "I felt really, really bad about it—\""
+    ],
+    "23": [
+      "\\nl< >\"So I started thinking...",
+      "If my clumsy nursing only makes you feel worse, \\str[121]—\""
+    ],
+    "24": [
+      "At that, a fresh blush spread across \\str[120]'s cheeks.",
+      "She bit her lower lip lightly and looked back up at me,",
+      "as if gathering all her courage."
+    ],
+    "25": [
+      "\\nl< >\"Then maybe I should heal you in a way",
+      "that would actually make you happy instead, \\str[121]...!\""
+    ],
+    "26": [
+      "\"A-A way that would make me happy...?\""
+    ],
+    "27": [
+      "\\nl< >\"Mm...! I thought if I was right here when you woke up,",
+      "it might be a big surprise and cheer you right up...\""
+    ],
+    "28": [
+      "\\nl< >\"So I snuck under your blanket to wait for you,",
+      "\\str[121], except... you were just so warm that",
+      "I ended up falling asleep too... Ehehe...\""
+    ],
+    "29": [
+      "\\str[120] stuck her tongue out sheepishly.",
+      "Seeing her so apologetic yet trying so hard to please me",
+      "swept away my morning confusion, leaving my heart fluttering."
+    ],
+    "30": [
+      "\"...So that's what happened.",
+      "It really was... a huge surprise.\""
+    ],
+    "31": [
+      "\\nl< >\"Really? I'm so glad you're not mad, \\str[121]...♪\""
+    ],
+    "32": [
+      "\\str[120] leaned in slightly, her soft hair cascading over me",
+      "as her faintly glistening crimson eyes gazed at me",
+      "without blinking."
+    ],
+    "33": [
+      "Hit straight in the heart by how sweet and clingy she looked—",
+      "not to mention her warm breath right next to me",
+      "and that tight pink nurse uniform..."
+    ],
+    "34": [
+      "An irrepressible wave of heat and excitement surged up,",
+      "and my 'little buddy,' who had only been a joke a moment ago,",
+      "quietly began standing at full attention under the covers."
+    ],
+    "35": [
+      "Uh-oh...",
+      "Of all times for this to happen...!"
+    ],
+    "36": [
+      "\\nl< >\"...Huh? Wait a second...\""
+    ],
+    "37": [
+      "Still pressed closely on top of me, \\str[120] noticed",
+      "the strange sensation against her belly almost immediately."
+    ],
+    "38": [
+      "\\nl< >\"\\str[121], are you hiding something on you?",
+      "Something really hard and big is poking my tummy...\""
+    ],
+    "39": [
+      "Before she even finished speaking, curiosity got the best of",
+      "\\str[120]—she reached under the blanket and grabbed right",
+      "onto it through my pajama pants—"
+    ],
+    "40": [
+      "\"W-Wait! Don't touch there!!\""
+    ],
+    "41": [
+      "Unfortunately, I was a split second too late.",
+      "Feeling the unmistakable shape and heat against her palm,",
+      "\\str[120]'s fingers froze completely in place."
+    ],
+    "42": [
+      "\\nl< >\"...Eep.\""
+    ],
+    "43": [
+      "An awkward silence fell over the room once again.",
+      "\\str[120] yanked her hand back as if shocked,",
+      "her face turning crimson to her ears as she stared at me."
+    ],
+    "44": [
+      "\\nl< >\"S-Sorry, \\str[121]... I didn't mean to...\""
+    ],
+    "45": [
+      "She looked down stammering, yet couldn't help stealing",
+      "one more glance downward before lowering her voice",
+      "and asking in disbelief—"
+    ],
+    "46": [
+      "\\nl< >\"...Um, \\str[121]...",
+      "Can you really get excited even when you're this hurt...?\""
+    ],
+    "47": [
+      "\"A-Ahem...! W-Well, you see...\""
+    ],
+    "48": [
+      "To preserve the last shred of my dignity as an older brother,",
+      "I forced a straight face, looked away, and scrambled for",
+      "a serious-sounding excuse."
+    ],
+    "49": [
+      "\"That's just how guys are wired!",
+      "Even a heartwarming, healing moment like this can get",
+      "a guy's body excited on its own! Totally normal, right!?\""
+    ],
+    "50": [
+      "\\nl< >\"R-Really...?",
+      "I don't quite get it, but if you're that full of energy,",
+      "I guess I'm relieved, \\str[121]...\""
+    ],
+    "51": [
+      "Watching \\str[120] nod so earnestly while only half-understanding,",
+      "I felt like things would spiral completely out of control",
+      "if we kept chatting pressed together like this."
+    ],
+    "52": [
+      "\"A-Alright! Since we're both awake, hop off first, \\str[120]!",
+      "We need to make breakfast—I haven't eaten a thing yet!\""
+    ],
+    "53": [
+      "\\nl< >\"Ah, right! Good point!",
+      "Th-Then I'll go change my clothes first...\""
+    ],
+    "54": [
+      "Probably feeling just as flustered by the awkward mood,",
+      "\\str[120] scrambled off the bed blushing furiously",
+      "and scurried over to the bedroom door."
+    ],
+    "55": [
+      "Yet the moment her hand touched the doorknob, she paused,",
+      "as if a quiet realization had just clicked,",
+      "and glanced back at me hesitantly."
+    ],
+    "56": [
+      "\\nl< >\"Um... \\str[121].",
+      "You just said that feeling healed and getting excited",
+      "means you're full of energy and recovering, right...?\""
+    ],
+    "57": [
+      "\\nl< >\"So if... if you prefer 'naughty treatment'",
+      "over regular bandages, \\str[121]...\""
+    ],
+    "58": [
+      "\\nl< >\"N-Next time you get hurt, \\str[121],",
+      "I'll try healing you that way too, okay...!\""
+    ],
+    "59": [
+      "The instant the words left her mouth, \\str[120]'s face turned",
+      "as red as a ripe apple. Not daring to see my reaction,",
+      "she threw the door open and bolted out like a gust of wind."
+    ],
+    "60": [
+      "\"................................\""
+    ],
+    "61": [
+      "...Wait a second, what did she just say?",
+      "'Naughty treatment'...? What kind of treatment is naughty!?"
+    ],
+    "62": [
+      "Left sitting all alone on the bed in utter bewilderment,",
+      "I stared blankly at the empty doorway,",
+      "unable to wrap my head around it for a long, long time..."
+    ]
+  }
+}

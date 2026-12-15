@@ -1,0 +1,460 @@
+{
+  "skillToggle": [
+    "Activated",
+    "Inactive"
+  ],
+  "1": {
+    "name": [
+      "Magic Storage Bag"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "A portable magical tool that allows you to carry ",
+      "far more items than usual. However, ",
+      "even magical tools have their storage limits.."
+    ],
+    "ability": [
+      "Weapon capacity: ${QJ.MPMZ.tl.ex_playerCheckInventory('weapon')}",
+      "Gear capacity: ${QJ.MPMZ.tl.ex_playerCheckInventory('gear')}"
+    ]
+  },
+  "2": {
+    "name": [
+      "Senpo"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "A quick step on the ground covers a short distance,",
+      "allowing you to dodge some attacks. It’s merely a starting dash ",
+      "technique, but the user insists on giving it a cool name"
+    ],
+    "ability": [
+      "Hold Space Bar to activate"
+    ]
+  },
+  "3": {
+    "name": [
+      "Senpo Tachi"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "A sword-drawing technique learned from the young Sword Master.",
+      "By combining with SenPo, you unleash a speed-enhanced  ",
+      "strike — enough to knock enemies away if timed right."
+    ],
+    "ability": [
+      "Left Click during Senpo: Slash, damage scales with speed",
+      "Hold Right Click during Senpo: Charge, effects scale with momentum"
+    ],
+    "mobileAbility": [
+      "Tap the skill button to slash, damage scales with movement speed",
+      "Hold the skill button to charge, effect scales with momentum"
+    ]
+  },
+  "4": {
+    "name": [
+      "Whirlwind Slash"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "Spin while swinging your weapon to launch continuous attacks. ",
+      "The attack speed increases over time. For those who aren't great ",
+      "with sword techniques, this move is easy to learn and effective."
+    ],
+    "ability": [
+      "Hold Right Click to activate the skill",
+      "Cancel during spinning to throw your weapon"
+    ],
+    "mobileAbility": [
+      "Hold the skill button to activate the skill",
+      "Cancel while spinning to throw your weapon"
+    ]
+  },
+  "6": {
+    "name": [
+      "Lucky Pervert"
+    ],
+    "subtitle": [
+      "true"
+    ],
+    "description": [
+      "A legendary perverted constitution that activates on its own, ",
+      "even without the user realizing it.",
+      "As if blessed and guided by an unseen goddess, irresistible forces ",
+      "push you into blush-inducing, heart-pounding fanservice scenarios…!"
+    ],
+    "ability": [
+      "Always creates the perfect opportunities to trigger lewd events!"
+    ]
+  },
+  "7": {
+    "name": [
+      "Danger Sense"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "Often called ‘Mind's Eye’, but it's actually a sense ",
+      "sharpened by countless brushes with death.",
+      "In other words, more like a trauma reflex than an actual skill..."
+    ],
+    "ability": [
+      "Hover the mouse over the target to view detailed info"
+    ],
+    "mobileAbility": [
+      "Tap the target to view detailed info"
+    ]
+  },
+  "9": {
+    "name": [
+      "Air king"
+    ],
+    "description": [
+      "Caves, cliffs, the open sky... he's fallen from just about everywhere.",
+      "Even after being battered to the brink of death again and again, ",
+      "he always somehow manages to cling to his last breath.",
+      "One day, this man will cast off gravity itself and truly conquer the sky...!"
+    ],
+    "ability": [
+      "When fatal fall damage is taken, forcibly survive with 1 HP",
+      "Can trigger at most once per day"
+    ]
+  },
+  "10": {
+    "name": [
+      "Breath Concealment"
+    ],
+    "subtitle": [
+      "true"
+    ],
+    "description": [
+      "A ninja technique. I only picked it up in a rush, but…",
+      "somehow, I got the hang of it pretty quickly."
+    ],
+    "ability": [
+      "Press Shift while active to enter stealth",
+      "Reduces the monster's detection range by \\c[17]${1+$gameParty.leader().skillMasteryLevel(10)}\\c[108] tile",
+      "Reduces \\str[120]’s alert increase rate during peeking by \\c[17]${15+15*$gameParty.leader().skillMasteryLevel(10)}%\\c[0]"
+    ]
+  },
+  "11": {
+    "name": [
+      "Backstab"
+    ],
+    "subtitle": [
+      "true"
+    ],
+    "description": [
+      "A ninja technique. Can be activated while in stealth",
+      "Strike an unguarded enemy from behind for massive damage!"
+    ],
+    "ability": [
+      "Skill Proficiency: \\c[6]${$gameActors.actor(1).skillMasteryUses(11)}\\c[0]",
+      "Assassination Damage Bonus: \\c[17]${Math.round(200 + (2333 - 200) * Math.pow($gameActors.actor(1).skillMasteryLevel(11) / 9, 1.8))}%\\c[0]"
+    ]
+  },
+  "12": {
+    "name": [
+      "Musou Burst Stream"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "A secret finisher inherited from ASABA, who embraced sorrow",
+      "In an instant too fast for the eye to see, a hundred strikes land—",
+      "leaving the enemy with nothing but final darkness!"
+    ],
+    "ability": [
+      "Skill command:  \\{⬆⬇⬅⮕⬆⬇\\}",
+      "Each use of the skill consumes some HP"
+    ]
+  },
+  "15": {
+    "name": [
+      "Crossdressing"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "You put on clothes not meant for you… and something inside you ",
+      "stirred. No combat bonus—might even mess with your head a little.",
+      "Your companions glance oddly, and enemies might pause… maybe.",
+      "After all, in this world—cuteness is justice!"
+    ],
+    "ability": [
+      "Increases Sin based on the number of crossdressing items equipped!"
+    ]
+  },
+  "16": {
+    "name": [
+      "Bladekeepers"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "\"No matter how you swing your weapons!\" \"We’ll rise to call you out!\"",
+      "\"To stop the blades from wearing away!\" \"To protect the dignity of arms!\"",
+      "\"For we believe the sword is master, and humans are but servants!\"",
+      "\"The most absurd yet unshakable believers!\"",
+      "\"We are—Weapon Preservationists—the Bladekeepers!\""
+    ],
+    "ability": [
+      "Wearing the badge makes you one of them now"
+    ]
+  },
+  "18": {
+    "name": [
+      "Weapon Break"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "All weapons have durability limits, ",
+      "and since the user isn’t good at precise attacks.",
+      "there’s a risk of breaking them. But when the weapon does break —",
+      "it’ll land a powerful critical hit!"
+    ],
+    "ability": [
+      "Final hit damage boost: \\c[6]${200+(100*$gameActors.actor(1).skillMasteryLevel(48))}%\\c[0]"
+    ]
+  },
+  "21": {
+    "name": [
+      "Coordinate Detection"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Displays current map coordinates"
+    ]
+  },
+  "22": {
+    "name": [
+      "Relic Detection"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Displays the number of monsters and relics on the current map"
+    ]
+  },
+  "23": {
+    "name": [
+      "Boss Detection"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Displays the respawn status of challengeable bosses"
+    ]
+  },
+  "24": {
+    "name": [
+      "HP Detection"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Displays the HP information of targets when hit"
+    ]
+  },
+  "26": {
+    "name": [
+      "Swordsmanship Training"
+    ],
+    "subtitle": [
+      "true"
+    ],
+    "description": [
+      "Sought advice from a swordmaster girl on how to get stronger",
+      "All she said was ‘Just swing your sword 1,000 times every day!’",
+      "—Will that really work!? Anyway, let’s give it a try..."
+    ],
+    "ability": [
+      "Practice Swings Completed: ${QJ.MPMZ.tl.playerSwordsmanshipTraining(1)}",
+      "When using melee weapons, physical attack power increases to ${QJ.MPMZ.tl.playerSwordsmanshipTraining(2)} of its base value"
+    ]
+  },
+  "53": {
+    "name": [
+      "Life Drain"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Automatically drains blood from creatures killed with a weapon, converting it into HP"
+    ]
+  },
+  "55": {
+    "name": [
+      "Tachi of Light"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Temporarily immobilizes targets struck by Tachi of Light, then detonates the particles of light on them"
+    ]
+  },
+  "66": {
+    "name": [
+      "Freezing Magic"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Generated ice periodically attempts to freeze enemies standing on it",
+      "Enemies standing on ice are more easily frozen by frost"
+    ]
+  },
+  "82": {
+    "name": [
+      "Extermination Magic"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Sprays a poisonous mist highly effective against pests",
+      "Higher Magic Attack increases the additional poison damage",
+      "Poison mist lingers briefly and explodes when exposed to fire"
+    ]
+  },
+  "87": {
+    "name": [
+      "Potent Poison"
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Repeated poisoning increases accumulated poison damage by 40%",
+      "Each poison damage trigger increases accumulated poison damage by 40%"
+    ]
+  },
+  "93": {
+    "name": [
+      "Vajra Thundercloud"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "\\is[93] persists and automatically strikes nearby enemies",
+      "During rainy weather, all effects of the staff are greatly enhanced"
+    ]
+  },
+  "95": {
+    "name": [
+      "Black Hole"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Creates a black hole that pulls in enemies and deals continuous damage",
+      "Explodes when the effect ends, knocking back nearby enemies"
+    ]
+  },
+  "96": {
+    "name": [
+      "Ripple Thrust"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Manipulates water at the target location to attack",
+      "Deals greatly increased damage if the target location is water",
+      "When used in water, it may also blast out items hidden beneath the surface"
+    ]
+  },
+  "97": {
+    "name": [
+      "Torrential Burial"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Continuously draws in and compresses nearby water elements (charging stops if no water is available)",
+      "When charging ends, unleashes a powerful water shockwave in the target direction"
+    ]
+  },
+  "98": {
+    "name": [
+      "Crimson Lotus Meteor"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Channels summoning magic, marking a target location when charging ends",
+      "After a few seconds, calls down a meteor to strike the marked location"
+    ]
+  },
+  "103": {
+    "name": [
+      "Karmic Retribution"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Releases a shockwave to counter surrounding enemies when taking damage",
+      "Releases a healing wave that heals surrounding enemies when healed"
+    ]
+  },
+  "105": {
+    "name": [
+      "Gold Transmutation"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      "Temporarily turns all units within the spell’s area of effect into gold, preventing them from acting",
+      "Enemies defeated while still turned to gold drop a large amount of money"
+    ]
+  }
+}

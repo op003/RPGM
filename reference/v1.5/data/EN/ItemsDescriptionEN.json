@@ -1,0 +1,4215 @@
+{
+  "1": {
+    "name": [
+      "Tea Gift Voucher"
+    ],
+    "subtitle": "",
+    "description": [
+      "Voucher issued by NLCH, used to redeem delicious tea snacks",
+      "But… where's NLCH's shop anyway?"
+    ],
+    "ability": [
+      "Can be fed to gacha machine without damage to trigger a pull",
+      "Always gives an 11-pull with at least one gold ball"
+    ],
+    "relatedTags": {
+      "keyItem": true,
+      "nonConsumableItem": true,
+      "relatedDropPool": [
+        189
+      ],
+      "firstAppearanceVersion": 0.77
+    },
+    "obtainSource": [
+      "When the gacha machine explodes as its durability is about to run out, ",
+      "any remaining value that has not yet been converted into capsules ",
+      "will be converted into the drop rate for this item. ",
+      "The higher the remaining value, the higher the drop rate"
+    ]
+  },
+  "2": {
+    "name": [
+      "Adventurer's Handbook"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Written by RORO, begun on 2024/10/1\""
+    ],
+    "description": [
+      "It began as a casual journal by an adventurer named RORO ",
+      "Over time, more people who found it fun joined and added notes",
+      "and thus this curious guidebook—covering everything from",
+      "‘How to Enter the Dungeon' to ‘What to Eat for Dinner'—was born"
+    ],
+    "ability": [
+      "Lets you browse the in-game guide"
+    ]
+  },
+  "3": {
+    "name": [
+      "Junk"
+    ],
+    "subtitle": "",
+    "description": [
+      "Various scraps, useless",
+      "Why did I even pick this up?"
+    ],
+    "ability": ""
+  },
+  "4": {
+    "name": [
+      "10 Yen"
+    ],
+    "subtitle": "",
+    "beIndependent": true,
+    "description": [
+      "Just a coin worth 10 Yen",
+      "But… it can't buy anything at all!"
+    ],
+    "ability": ""
+  },
+  "5": {
+    "name": [
+      "50 Yen"
+    ],
+    "subtitle": "",
+    "beIndependent": true,
+    "description": [
+      "Just a coin worth 50 Yen",
+      "Still seems like it buys nothing… but losing it would still hurt"
+    ],
+    "ability": ""
+  },
+  "6": {
+    "name": [
+      "100 Yen"
+    ],
+    "subtitle": "",
+    "beIndependent": true,
+    "description": [
+      "Just a coin worth 100 Yen",
+      "With a bit of luck, it might be enough to buy ",
+      "\\str[120]'s favorite strawberry milk"
+    ],
+    "ability": ""
+  },
+  "7": {
+    "name": [
+      "500 Yen"
+    ],
+    "subtitle": "",
+    "beIndependent": true,
+    "description": [
+      "Just a coin worth 500 Yen",
+      "If it goes into the gacha… maybe—just maybe—",
+      "it'll hit a legendary Item pull…!"
+    ],
+    "ability": ""
+  },
+  "8": {
+    "name": [
+      "1000 Yen"
+    ],
+    "subtitle": "",
+    "beIndependent": true,
+    "description": [
+      "Just a 1000 Yen banknote",
+      "No one knows why even monsters have started ",
+      "collecting human money…"
+    ],
+    "ability": ""
+  },
+  "9": {
+    "name": [
+      "5000 Yen"
+    ],
+    "subtitle": "",
+    "beIndependent": true,
+    "description": [
+      "Just a 5000 Yen banknote",
+      "Anyone who sees it can't help but feel moved—",
+      "is this the power of money…?"
+    ],
+    "ability": ""
+  },
+  "10": {
+    "name": [
+      "10000 Yen"
+    ],
+    "subtitle": "",
+    "beIndependent": true,
+    "description": [
+      "Just a 10000 Yen banknote",
+      "Even a gacha machine would smile at such value—"
+    ],
+    "ability": ""
+  },
+  "11": {
+    "name": [
+      "50000 Yen"
+    ],
+    "subtitle": "",
+    "beIndependent": true,
+    "description": [
+      "A thick stack of 5000 Yen banknotes",
+      "As the maid Bunnys rapidly expand trade",
+      "monsters have also begun snatching adventurers' wallets",
+      "just to experience this thing called 'shopping' "
+    ],
+    "ability": ""
+  },
+  "12": {
+    "name": [
+      "100000 Yen"
+    ],
+    "subtitle": "",
+    "beIndependent": true,
+    "description": [
+      "A thick stack of 10000 Yen banknotes",
+      "Its scent of wealth can even make ",
+      "greedy demons smile seductively—"
+    ],
+    "ability": ""
+  },
+  "13": {
+    "name": [
+      "Bunny Map"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "A map used by maid bunnies, still covered in carrot crumbs",
+      "They dig Rabbit Holes and zip around—almost like a delivery crew",
+      "Since that devilish, sharp-minded leader appeared ten years ago",
+      "the bunnies took over the Abyss and started trading with monsters"
+    ],
+    "ability": [
+      "Allows you to view the Abyss map and all interactive objects"
+    ]
+  },
+  "14": {
+    "name": [
+      "Magic Camera"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "Said to be an Eastern artifact, exquisitely crafted yet lost in the Abyss... ",
+      "It freezes scenes into images, but it's easily affected by magic, ",
+      "sometimes capturing strange things"
+    ],
+    "ability": [
+      "Can record videos or take photos",
+      "Can be used via the F7 shortcut key"
+    ]
+  },
+  "15": {
+    "name": [
+      "JoyStation V"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Even at the fifth generation, soul-materialization limits still prevent",
+      " players from directly diving their consciousness.\""
+    ],
+    "description": [
+      "A strange entertainment device recreated by alchemists from ",
+      "ancient text fragments. It's well known among adventurers.",
+      "but its complex manufacturing process keeps it extremely rare."
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "16": {
+    "name": [
+      "Shadow Souls DLC"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "An expansion pack for Shadow Souls.",
+      "A work confidently released by the knight after interviewing ",
+      "a large number of adventurers and their experiences.",
+      "Packed with brutally difficult monsters and stages,",
+      "yet players flock to it nonetheless…"
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "17": {
+    "name": [
+      "\\str[120]'s Ahoge"
+    ],
+    "subtitle": "",
+    "description": [
+      "An ahoge quietly plucked from \\str[120]'s head,",
+      "seemingly without her noticing… Even separated from its owner,",
+      "it stubbornly stands upright thanks to its inexplicable elasticity."
+    ],
+    "ability": ""
+  },
+  "18": {
+    "name": [
+      "Rubber Ducky"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "A rubber duck toy inexplicably left all alone in the river channel.",
+      "Perhaps out of a sudden surge of sympathy, it was picked up.",
+      "\\str[120] will probably like it, though…"
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "19": {
+    "name": [
+      "Electric Fan"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "A small electric fan with an outdated model and rather weak airflow.",
+      "But compared to it, using cooling magic is far more costly…"
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "20": {
+    "name": [
+      "Philosopher's Fragment"
+    ],
+    "subtitle": [
+      "\"Haec est totius fortitudinis fortitudo fortis,  ",
+      "quia vincet omnem rem subtilem, omnemque solidam penetrabit.\""
+    ],
+    "description": [
+      "Even just a fragment contains immense power—"
+    ],
+    "ability": ""
+  },
+  "21": {
+    "name": [
+      "Mysterious Code"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "\"Long-press the avatar frame to activate the input field—\""
+    ],
+    "ability": "",
+    "howToUse": [
+      "<<Cheat Codes Guide>>",
+      "",
+      "Long-press the character avatar frame (HP bar area) to call up the input box. ",
+      "Type the code and press Enter to activate.",
+      "After using a cheat code, you will receive the title 'ZAKO'. ",
+      "You can toggle the title's easter egg effects in the Settings menu.",
+      "This will not have any negative impact on your stats, story progression, or ending.",
+      "",
+      "<<Cheat Code List>>",
+      ""
+    ],
+    "notUnlocked": [
+      "You haven't unlocked any cheat codes yet—maybe that weird knight can give you some clues!"
+    ],
+    "yes1mh0rny": [
+      "< yes1mh0rny >",
+      "Unlocks the Recall entries for ${Object.keys(RecallStage.stageSetupMap).length} H-events(can be triggered in \\str[120]'s room)."
+    ],
+    "hard2k1ll": [
+      "< hard2k1ll >",
+      "Obtain the cheat equipment 'Fairy Queen's Crystal Wings'. ",
+      "Grants immunity to fall damage and a massive damage reduction effect."
+    ],
+    "get40rfree": [
+      "< get40rfree >",
+      "Obtain all consumables, ingredients, and materials. One-time use only."
+    ],
+    "6a1n60ld": [
+      "< 6a1n60ld >",
+      "Obtain 100,000 Yen and the cheat gear 'Lucky Mallet'. Defeating monsters will grant extra gold drops."
+    ],
+    "healmeplz": [
+      "< healmeplz >",
+      "Obtain the cheat gear 'Mio's First Aid Kit'. Grants a permanent, powerful auto-regeneration effect while equipped."
+    ],
+    "unshatter": [
+      "< unshatter >",
+      "Obtain the cheat gear 'Golden Finger'. Attacks will no longer consume weapon durability while equipped."
+    ],
+    "60dpat": [
+      "< 60dpat >",
+      "Obtain the cheat gear 'Catalyst Amatoria'. Grants a massive boost to Favorability when patting \\str[120]'s head at home."
+    ],
+    "muestacz": [
+      "< muestacz >",
+      "Obtain the cheat gear 'Absolute Territory'. Grants a massive amount of extra inventory space when equipped."
+    ],
+    "1f0g0ty0u": [
+      "< 1f0g0ty0u >",
+      "Change \\str[120]'s name."
+    ]
+  },
+  "22": {
+    "name": [
+      "Summer Set"
+    ],
+    "subtitle": [
+      "\"Sea, You & Me\""
+    ],
+    "unlockCondition": [
+      "Already obtained \\ii[22]",
+      "Choose to go home early during hot weather"
+    ],
+    "beIndependent": true,
+    "description": [
+      "A summer collaboration merchandise set from the game Shadow Souls",
+      "Its design is said to be inspired by one of the game's beloved classic summer events",
+      "But... why does an action game have such a fully developed romance element anyway?"
+    ],
+    "ability": [
+      "Can trigger a related event when returning home during hot weather"
+    ]
+  },
+  "23": {
+    "name": [
+      "Delicious Milk"
+    ],
+    "subtitle": [
+      "\"Sponsored by:NLCH\""
+    ],
+    "description": [
+      "A drink from a strange vending machine",
+      "Never mind the taste, why is there a vending machine?"
+    ],
+    "ability": [
+      "HP+120. Temporarily grants Regeneration"
+    ]
+  },
+  "24": {
+    "name": [
+      "Carrot Milk"
+    ],
+    "subtitle": [
+      "\"Sponsored by:NLCH\""
+    ],
+    "description": [
+      "A drink from a strange vending machine",
+      "Never mind the taste, why is there a vending machine?"
+    ],
+    "ability": [
+      "HP+75. Randomly removes one status ailment"
+    ]
+  },
+  "25": {
+    "name": [
+      "Strawberry Milk"
+    ],
+    "subtitle": [
+      "\"Sponsored by:NLCH\""
+    ],
+    "description": [
+      "A drink from a strange vending machine",
+      "Never mind the taste, why is there a vending machine?"
+    ],
+    "ability": [
+      "HP+75. Temporarily increases Physical Attack by 50%"
+    ]
+  },
+  "26": {
+    "name": [
+      "Melon Milk"
+    ],
+    "subtitle": [
+      "\"Sponsored by:NLCH\""
+    ],
+    "description": [
+      "A drink from a strange vending machine",
+      "Never mind the taste, why is there a vending machine?"
+    ],
+    "ability": [
+      "HP+75. Temporarily increases Magic Attack by 50%"
+    ]
+  },
+  "27": {
+    "name": [
+      "Banana Milk"
+    ],
+    "subtitle": [
+      "\"Sponsored by:NLCH\""
+    ],
+    "description": [
+      "A drink from a strange vending machine",
+      "Never mind the taste, why is there a vending machine?"
+    ],
+    "ability": [
+      "HP+75. Temporarily increases Attack Speed and Movement Speed"
+    ]
+  },
+  "28": {
+    "name": [
+      "Chocolate Milk"
+    ],
+    "subtitle": [
+      "\"Sponsored by:NLCH\""
+    ],
+    "description": [
+      "A drink from a strange vending machine",
+      "Never mind the taste, why is there a vending machine?"
+    ],
+    "ability": [
+      "HP+75, grants a 300-point shield for 10 minutes"
+    ]
+  },
+  "29": {
+    "name": [
+      "Wild Dragon Milk"
+    ],
+    "subtitle": [
+      "\"After signs of dragons were discovered in the sweltering depths,",
+      "the well-informed Maid Bunnies had this product on sale overnight\""
+    ],
+    "description": [
+      "A drink from a strange vending machine",
+      "Since when were there nursing dragons down here…?",
+      "Surely no one would dare drink this stuff…"
+    ],
+    "ability": [
+      "HP+375, grants a large Defense bonus for 10 minutes"
+    ]
+  },
+  "30": {
+    "name": [
+      "Pink Konpeito"
+    ],
+    "subtitle": [
+      "\"Fufufu... Better not to know the ingredients~♥\""
+    ],
+    "description": [
+      "Delicately crafted konpeitō handmade by the Archdemon",
+      "Gives off a peach-like aroma that makes you dizzy just smelling it…"
+    ],
+    "ability": [
+      "Grants Heat status when fed to \\str[120]"
+    ]
+  },
+  "31": {
+    "name": [
+      "Blue Konpeito"
+    ],
+    "subtitle": [
+      "\"Fufufu... Better not to know the ingredients~♥\""
+    ],
+    "description": [
+      "Delicately crafted konpeitō handmade by the Archdemon",
+      "Gives off a blueberry-like aroma that brings calm just smelling it…"
+    ],
+    "ability": [
+      "Grants Drowsy status when fed to \\str[120]"
+    ]
+  },
+  "32": {
+    "name": [
+      "Green Konpeito"
+    ],
+    "subtitle": [
+      "\"Fufufu... Better not to know the ingredients~♥\""
+    ],
+    "description": [
+      "Delicately crafted konpeitō handmade by the Archdemon",
+      "Gives off a melon-like aroma that lifts you up just smelling it…"
+    ],
+    "ability": [
+      "Grants Joyful status when fed to \\str[120]"
+    ]
+  },
+  "33": {
+    "name": [
+      "Springy Mizumanju"
+    ],
+    "subtitle": [
+      "\"Fufufu... Better not to know the ingredients~♥\""
+    ],
+    "description": [
+      "Handcrafted by an Archdemon, bouncy, refreshing Mizumanju",
+      "Hits like a shock the moment it touches your tongue!"
+    ],
+    "ability": [
+      "Grants Sensitive status when fed to \\str[120]",
+      "If eaten after being thrown, the target gains a temporary Sensitivity Up status"
+    ]
+  },
+  "34": {
+    "name": [
+      "Chocolate"
+    ],
+    "subtitle": [
+      "\"For some reason, only non-humans have been poisoned.\""
+    ],
+    "description": [
+      "A curious brown sweet from a gacha machine",
+      "People call these squares “chocolate” after the word on the wrapper. They have a bittersweet aroma",
+      "Their melt-in-the-mouth texture made them a craze far and wide, but people grew wary as reports of fatal poisoning kept coming in"
+    ],
+    "ability": [
+      "Grants a high capacity shield for 10 minutes"
+    ]
+  },
+  "35": {
+    "name": [
+      "NLCH's Cola(L)"
+    ],
+    "subtitle": [
+      "\"Sponsored by:NLCH\""
+    ],
+    "description": [
+      "A drink from a strange vending machine",
+      "Never mind the taste, why is there a vending machine?"
+    ],
+    "ability": [
+      "Shake vigorously and throw to trigger a massive explosion"
+    ],
+    "quickTip": {
+      "1": [
+        "Putting it in the fridge or giving it to \\str[120] to drink might bring a little surprise"
+      ]
+    }
+  },
+  "41": {
+    "name": [
+      "Fehu"
+    ],
+    "subtitle": [
+      "\"Power of Midas\""
+    ],
+    "description": [
+      "A stone engraved with magic runes, designed so even novices with ",
+      "no knowledge of magic can easily activate its effect"
+    ],
+    "ability": [
+      "When thrown, Temporarily turns any target it touches into gold",
+      "Shattering a target in this gold state will generate a vast amount of currency"
+    ]
+  },
+  "42": {
+    "name": [
+      "Kenaz"
+    ],
+    "subtitle": [
+      "\"Power of Explosion\""
+    ],
+    "description": [
+      "A stone engraved with magic runes, designed so even novices with ",
+      "no knowledge of magic can easily activate its effect"
+    ],
+    "ability": [
+      "When thrown, turns any target it touches into a bomb",
+      "Detonates in 5s, with larger targets causing a wider blast"
+    ]
+  },
+  "43": {
+    "name": [
+      "Ansuz"
+    ],
+    "subtitle": [
+      "\"Power of Revelation\""
+    ],
+    "description": [
+      "A stone engraved with magic runes, designed so even novices with ",
+      "no knowledge of magic can easily activate its effect"
+    ],
+    "ability": [
+      "Inscribes a runic sign at your feet that can be read by other players",
+      "Can be used infinitely, but may only be inscribed up to 24 times per day"
+    ]
+  },
+  "44": {
+    "name": [
+      "Raido"
+    ],
+    "subtitle": [
+      "\"Power of Riding\""
+    ],
+    "description": [
+      "A stone engraved with magic runes, designed so even novices with ",
+      "no knowledge of magic can easily activate its effect"
+    ],
+    "ability": [
+      "Throws a marker that allows position swapping"
+    ],
+    "quickTip": {
+      "1": [
+        "Might help you escape from places you cannot leave by normal means…"
+      ]
+    }
+  },
+  "45": {
+    "name": [
+      "Ehwaz"
+    ],
+    "subtitle": [
+      "\"Power of Change\""
+    ],
+    "description": [
+      "A stone engraved with magic runes, designed so even novices with ",
+      "no knowledge of magic can easily activate its effect"
+    ],
+    "ability": [
+      "Throws and swaps positions with the target it touches"
+    ],
+    "quickTip": {
+      "1": [
+        "Might help you escape from places you cannot leave by normal means…"
+      ]
+    }
+  },
+  "46": {
+    "name": [
+      "The Fool"
+    ],
+    "subtitle": [
+      "\"The endless curiosity of a foolish adventurer\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "used forcibly teleports you to a random map"
+    ]
+  },
+  "48": {
+    "name": [
+      "The High Priestess"
+    ],
+    "subtitle": [
+      "\"May you receive her favor...\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "When used, summons a gate leading to the Fallen Church"
+    ]
+  },
+  "50": {
+    "name": [
+      "The Emperor"
+    ],
+    "subtitle": [
+      "\"The dragon's majesty, inviolable\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "Used Dragon's Roar to stuns all enemies on screen"
+    ]
+  },
+  "51": {
+    "name": [
+      "The Hierophant"
+    ],
+    "subtitle": [
+      "\"The Time of Awakening is Nigh\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "When used, grants Mind's Eye and Sage Mode statuses"
+    ]
+  },
+  "52": {
+    "name": [
+      "The Lovers"
+    ],
+    "subtitle": [
+      "\"The Witch's Lingering Scent\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "When used, summons monsters and drives them berserk briefly"
+    ]
+  },
+  "53": {
+    "name": [
+      "Chariot"
+    ],
+    "subtitle": [
+      "\"At your service! Hell Express!\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "When used, a NLCH truck slams into the player"
+    ],
+    "quickTip": {
+      "1": [
+        "As soon as the catgirls receive the summoning signal, they come barreling in with horns blaring and the pedal to the metal, so watch out!",
+        "If you happen to get sent flying… you might wake up in another world…"
+      ]
+    }
+  },
+  "54": {
+    "name": [
+      "Strength"
+    ],
+    "subtitle": [
+      "\"Unleash the power of the Giant God Soldier\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "Melee weapons temporarily enlarge&Attack up"
+    ]
+  },
+  "56": {
+    "name": [
+      "The Wheel of Fortune"
+    ],
+    "subtitle": [
+      "\"Soul-Gambling Roulette\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "When used, Grants a random buff or debuff"
+    ]
+  },
+  "57": {
+    "name": [
+      "Justice"
+    ],
+    "subtitle": [
+      "\"Ashes to ashes, dust to dust\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "When used, removes all statuses from the player"
+    ]
+  },
+  "59": {
+    "name": [
+      "Death"
+    ],
+    "subtitle": [
+      "\"The goal of all life is death\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "When used, the Death Devil's power manifests here"
+    ],
+    "quickTip": {
+      "1": [
+        "The alchemist who made this card has received almost no negative reviews to date…"
+      ],
+      "2": [
+        "The Death Devil's power only affects living creatures, leaving everything else seemingly untouched"
+      ]
+    }
+  },
+  "60": {
+    "name": [
+      "Temperance"
+    ],
+    "subtitle": [
+      "\"Pandora's Box of the Abyss\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "When used, summons a gacha machine"
+    ]
+  },
+  "62": {
+    "name": [
+      "The Tower"
+    ],
+    "subtitle": [
+      "\"Invitation to the Abyssal Feast\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "When used, summons the Sealed Pillar"
+    ],
+    "quickTip": {
+      "1": [
+        "The Sealed Pillar only appears inside the Grand Labyrinth of the Abyss"
+      ],
+      "2": [
+        "The spiritual energy of the Abyss is limited, so the Sealed Pillar can only appear once per day"
+      ]
+    }
+  },
+  "63": {
+    "name": [
+      "The Star"
+    ],
+    "subtitle": [
+      "\"The star is the guiding beacon home\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "Summons a Star Door near the player to return to start"
+    ],
+    "quickTip": {
+      "1": [
+        "\\str[121]'s special \"The Star\" card is never consumed, and the Star Door's exit seems to be permanently linked to home"
+      ],
+      "2": [
+        "\\str[121]'s Star Door even contains a separate space within it, which also seems to have been specially designed…",
+        "To other adventurers, spatial magic on this scale is a miracle beyond imagination"
+      ]
+    }
+  },
+  "65": {
+    "name": [
+      "The Sun"
+    ],
+    "subtitle": [
+      "\"Rebirth from the ashes\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "Grants the Blessing of the Firebird upon use"
+    ]
+  },
+  "67": {
+    "name": [
+      "The World"
+    ],
+    "subtitle": [
+      " \"Invites you to the mysterious miniature garden world...\""
+    ],
+    "description": [
+      "A magic card imbued with spells",
+      "Designed so even novices can easily activate its effects"
+    ],
+    "ability": [
+      "Resets the countdown for drop-related events upon use"
+    ]
+  },
+  "70": {
+    "name": [
+      "Jack Bomb"
+    ],
+    "subtitle": [
+      "\"Look over here...!\""
+    ],
+    "description": [
+      "An alchemical bomb infused with frenzied fire elements",
+      "Due to its highly unstable nature, it will detonate immediately",
+      "just by holding it",
+      "It'll explode instantly in hot environments!"
+    ],
+    "ability": ""
+  },
+  "71": {
+    "name": [
+      "Frost Jack Bomb"
+    ],
+    "subtitle": [
+      "\"Look over here...!\""
+    ],
+    "description": [
+      "An alchemical bomb infused with frigid ice elements",
+      "Due to its highly unstable nature, it will detonate immediately",
+      "just by holding it"
+    ],
+    "ability": ""
+  },
+  "72": {
+    "name": [
+      "Venom Jack Bomb"
+    ],
+    "subtitle": [
+      "\"Look over here...!\""
+    ],
+    "description": [
+      "An alchemical bomb infused with lethal poison",
+      "Due to its highly unstable nature, it will detonate immediately",
+      "just by holding it"
+    ],
+    "ability": ""
+  },
+  "74": {
+    "name": [
+      "Bear Trap"
+    ],
+    "subtitle": "",
+    "description": [
+      "A spiked metal trap with a powerful spring. Its bite when triggered is terrifying!",
+      "No matter what kind of beast it was originally designed to catch, ",
+      "its target now has clearly shifted to the unlucky souls in the Abyss"
+    ],
+    "ability": [
+      "Places a bear trap beneath your feet",
+      "Triggered whenever any non-flying creature passes over it"
+    ]
+  },
+  "75": {
+    "name": [
+      "Sealed Timepiece"
+    ],
+    "subtitle": "",
+    "description": [
+      "A special magical artifact inscribed with a sealing spell",
+      "When shattered, it activates its effect, causing everything",
+      "within a certain range—including time itself—to come to a halt"
+    ],
+    "ability": ""
+  },
+  "76": {
+    "name": [
+      "Ginkela"
+    ],
+    "subtitle": "",
+    "description": [
+      "A strange feed of unknown origin, said to taste surprisingly good",
+      "Its aroma lures not only animals but even monsters!",
+      "Handle with care—the scent fades quickly if not stored well"
+    ],
+    "ability": [
+      "When thrown, it creates a scent cloud that draws in monsters"
+    ]
+  },
+  "77": {
+    "name": [
+      "Sushi Pudding"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "A familiar belonging to a certain Archdemon",
+      "Set it free, and it will lead you to her whereabouts",
+      "But what exactly is it—a cat, sushi, or pudding? ",
+      "Either way, it looks pretty tasty.."
+    ],
+    "ability": [
+      "Use it, then follow Sushi Pudding to find Aki's shop"
+    ]
+  },
+  "80": {
+    "name": [
+      "Sealing Scroll"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "A secret tool passed down solely among ninja",
+      "Activating the Curse Marks opens a spatial rift, sealing items within",
+      "Those items can be summoned again whenever the need arises"
+    ],
+    "ability": [
+      "Seal or summon all currently equipped item",
+      "\\str[110]"
+    ]
+  },
+  "81": {
+    "name": [
+      "Red Bride Tincture"
+    ],
+    "subtitle": "",
+    "description": [
+      "An enchanting potion brewed through alchemy",
+      "Since the Abyss was opened for free exploration, ",
+      "monster materials that were once incredibly rare ",
+      "have begun appearing in markets by the basketful..."
+    ],
+    "ability": [
+      "Enchants the currently equipped melee weapon for 10 minutes upon use",
+      "While active, attacks have a chance to inflict Burning and deal additional magic damage",
+      "Slightly increases weapon durability consumption while active"
+    ]
+  },
+  "82": {
+    "name": [
+      "Winter's Kiss Tincture"
+    ],
+    "subtitle": "",
+    "description": [
+      "An enchanting potion brewed through alchemy",
+      "Since the Abyss was opened for free exploration, ",
+      "monster materials that were once incredibly rare ",
+      "have begun appearing in markets by the basketful..."
+    ],
+    "ability": [
+      "Enchants the currently equipped melee weapon for 10 minutes upon use",
+      "While active, attacks have a chance to inflict Freeze and deal additional magic damage",
+      "Slightly increases weapon durability consumption while active"
+    ]
+  },
+  "83": {
+    "name": [
+      "Golden Serpent Tincture"
+    ],
+    "subtitle": "",
+    "description": [
+      "An enchanting potion brewed through alchemy",
+      "Since the Abyss was opened for free exploration, ",
+      "monster materials that were once incredibly rare ",
+      "have begun appearing in markets by the basketful..."
+    ],
+    "ability": [
+      "Enchants the currently equipped melee weapon for 10 minutes upon use",
+      "While active, attacks have a chance to inflict Lightning and deal additional magic damage",
+      "Slightly increases weapon durability consumption while active"
+    ]
+  },
+  "84": {
+    "name": [
+      "Black Widow Tincture"
+    ],
+    "subtitle": "",
+    "description": [
+      "An enchanting potion brewed through alchemy",
+      "Since the Abyss was opened for free exploration, ",
+      "monster materials that were once incredibly rare ",
+      "have begun appearing in markets by the basketful..."
+    ],
+    "ability": [
+      "Enchants the currently equipped melee weapon for 10 minutes upon use",
+      "While active, attacks have a chance to inflict Poison and deal additional magic damage",
+      "Slightly increases weapon durability consumption while active"
+    ]
+  },
+  "88": {
+    "name": [
+      "Bird Leg Meat"
+    ],
+    "subtitle": "",
+    "description": [
+      "Thigh meat harvested from various birds",
+      "The meat is tender and plump,",
+      "making it perfect for meat dishes"
+    ],
+    "ability": ""
+  },
+  "89": {
+    "name": [
+      "Large Beast Meat"
+    ],
+    "subtitle": "",
+    "description": [
+      "Fresh meat carved from a monster. Delicious meat dishes can",
+      "be made from it. Monsters eat people, and people eat monsters",
+      "This is the natural order"
+    ],
+    "ability": ""
+  },
+  "90": {
+    "name": [
+      "Small Beast Meat"
+    ],
+    "subtitle": "",
+    "description": [
+      "Fresh meat carved from a monster. Delicious meat dishes can",
+      "be made from it. Monsters eat people, and people eat monsters",
+      "This is the natural order"
+    ],
+    "ability": ""
+  },
+  "91": {
+    "name": [
+      "Young Dragon Tail"
+    ],
+    "subtitle": "",
+    "description": [
+      "Thick, meaty tail flesh taken from a young dragon that is still growing",
+      "I feel a little guilty about it… but a dragon's tail should grow back like a lizard's too, right?"
+    ],
+    "ability": ""
+  },
+  "97": {
+    "name": [
+      "WaterWeird Mucus"
+    ],
+    "subtitle": "",
+    "description": [
+      "Mucus secreted by a WaterWeird, commonly used as a general",
+      "ingredient in alchemy",
+      "It is sometimes also used as a lubricant"
+    ],
+    "ability": ""
+  },
+  "98": {
+    "name": [
+      "Walking Mushrooms"
+    ],
+    "subtitle": "",
+    "description": [
+      "A mushroom from Walking Mushroom, now immobile",
+      "When sliced, it looks just like a regular mushroom"
+    ],
+    "ability": ""
+  },
+  "100": {
+    "name": [
+      "Slime Mucus"
+    ],
+    "subtitle": "",
+    "description": [
+      "Mucus secreted by a slime, commonly used as a general",
+      "ingredient in alchemy",
+      "It is sometimes also used as a lubricant"
+    ],
+    "ability": ""
+  },
+  "101": {
+    "name": [
+      "Apple"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly picked fruit, full of refreshing flavor",
+      "Eating it directly slightly restores health"
+    ],
+    "ability": ""
+  },
+  "102": {
+    "name": [
+      "Curry Block"
+    ],
+    "subtitle": "",
+    "description": [
+      "A spicy curry block made from exotic spices",
+      "Pairs well with rice and can be added to various ingredients"
+    ],
+    "ability": ""
+  },
+  "103": {
+    "name": [
+      "White Rice"
+    ],
+    "subtitle": "",
+    "description": [
+      "Simple yet comforting white rice",
+      "Can be eaten plain or combined with various ingredients"
+    ],
+    "ability": ""
+  },
+  "104": {
+    "name": [
+      "Carrot"
+    ],
+    "subtitle": "",
+    "description": [
+      "A common vegetable, but it's strange to find it in the abyss",
+      "Needs proper preparation before eating"
+    ],
+    "ability": ""
+  },
+  "105": {
+    "name": [
+      "Potato"
+    ],
+    "subtitle": "",
+    "description": [
+      "A common vegetable, but it's strange to find it in the abyss",
+      "Needs proper preparation before eating"
+    ],
+    "ability": ""
+  },
+  "106": {
+    "name": [
+      "Red Chili Pepper"
+    ],
+    "subtitle": "",
+    "description": [
+      "A common vegetable, but it's strange to find it in the abyss",
+      "Needs proper preparation before eating"
+    ],
+    "ability": ""
+  },
+  "107": {
+    "name": [
+      "Tomato"
+    ],
+    "subtitle": "",
+    "description": [
+      "A common vegetable, but it's strange to find it in the abyss",
+      "Needs proper preparation before eating"
+    ],
+    "ability": ""
+  },
+  "108": {
+    "name": [
+      "Banana"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly picked fruit, full of refreshing flavor",
+      "Eating it directly slightly restores health"
+    ],
+    "ability": ""
+  },
+  "109": {
+    "name": [
+      "Strawberry"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly picked fruit, full of refreshing flavor",
+      "Eating it directly slightly restores health"
+    ],
+    "ability": ""
+  },
+  "110": {
+    "name": [
+      "Grape"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly picked fruit, full of refreshing flavor",
+      "Eating it directly slightly restores health"
+    ],
+    "ability": ""
+  },
+  "111": {
+    "name": [
+      "Pineapple"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly picked fruit, full of refreshing flavor",
+      "Eating it directly slightly restores health"
+    ],
+    "ability": ""
+  },
+  "112": {
+    "name": [
+      "Watermelon"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly picked fruit, full of refreshing flavor",
+      "Eating it directly slightly restores health"
+    ],
+    "ability": ""
+  },
+  "113": {
+    "name": [
+      "Spaghetti"
+    ],
+    "subtitle": "",
+    "description": [
+      "Springy, elastic noodles that go well with any dish",
+      "Delicious with just a bit of sauce"
+    ],
+    "ability": ""
+  },
+  "114": {
+    "name": [
+      "Tomato Sauce"
+    ],
+    "subtitle": "",
+    "description": [
+      "Made from tomatoes, with a tangy and sweet flavor",
+      "It's best not to think about why monster would drop this"
+    ],
+    "ability": ""
+  },
+  "115": {
+    "name": [
+      "Wheat Flour"
+    ],
+    "subtitle": "",
+    "description": [
+      "Flour made from ground wheat, useful for various dishes"
+    ],
+    "ability": ""
+  },
+  "116": {
+    "name": [
+      "Oyster Mushroom"
+    ],
+    "subtitle": "",
+    "description": [
+      "A common mushroom often seen outside",
+      "However, finding it in the abyss is quite unusual"
+    ],
+    "ability": ""
+  },
+  "117": {
+    "name": [
+      "Shiitake"
+    ],
+    "subtitle": "",
+    "description": [
+      "A common mushroom often seen outside",
+      "However, finding it in the abyss is quite unusual"
+    ],
+    "ability": ""
+  },
+  "118": {
+    "name": [
+      "Beech Mushroom"
+    ],
+    "subtitle": "",
+    "description": [
+      "A common mushroom often seen outside",
+      "However, finding it in the abyss is quite unusual"
+    ],
+    "ability": ""
+  },
+  "119": {
+    "name": [
+      "Lilac Mushroom"
+    ],
+    "subtitle": "",
+    "description": [
+      "A common mushroom often seen outside",
+      "However, finding it in the abyss is quite unusual"
+    ],
+    "ability": ""
+  },
+  "120": {
+    "name": [
+      "Moonlight Mushroom"
+    ],
+    "subtitle": "",
+    "description": [
+      "A common mushroom often seen outside",
+      "However, finding it in the abyss is quite unusual"
+    ],
+    "ability": ""
+  },
+  "121": {
+    "name": [
+      "Bamboo Mushroom"
+    ],
+    "subtitle": "",
+    "description": [
+      "A common mushroom often seen outside",
+      "However, finding it in the abyss is quite unusual"
+    ],
+    "ability": ""
+  },
+  "122": {
+    "name": [
+      "ASABA's Strawberry"
+    ],
+    "subtitle": [
+      "\"Mmm… strawberries… my strawberries…\""
+    ],
+    "description": [
+      "ASABA's most treasured, high-quality strawberry that it can't bear",
+      "to eat. But even after desperately guarding it until the very end",
+      "it still ends up as nothing more than a trophy—"
+    ],
+    "ability": ""
+  },
+  "123": {
+    "name": [
+      "Orange"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly picked fruit, full of refreshing flavor",
+      "Eating it directly slightly restores health"
+    ],
+    "ability": ""
+  },
+  "124": {
+    "name": [
+      "Green pear"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly picked fruit, full of refreshing flavor",
+      "Eating it directly slightly restores health"
+    ],
+    "ability": ""
+  },
+  "125": {
+    "name": [
+      "Peach"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly picked fruit, full of refreshing flavor",
+      "Eating it directly slightly restores health"
+    ],
+    "ability": ""
+  },
+  "126": {
+    "name": [
+      "Golden Apple"
+    ],
+    "subtitle": "",
+    "description": [
+      "An exceptionally rare golden apple with a rich, ",
+      "honeyed fragrance that carries through its skin",
+      "Prized as a fine ingredient, a single apple is worth a small fortune in its own right"
+    ],
+    "ability": ""
+  },
+  "127": {
+    "name": [
+      "Octopus tentacles"
+    ],
+    "subtitle": "",
+    "description": [
+      "Broken octopus tentacles fished from the sea, they smell great when grilled",
+      "It can also be cooked with other ingredients"
+    ],
+    "ability": ""
+  },
+  "128": {
+    "name": [
+      "Ruler's Tentacle"
+    ],
+    "subtitle": "",
+    "description": [
+      "A thick tentacle severed from the Ruler",
+      "Even without its body, it still writhes as if alive",
+      "As a cooking ingredient, it is undoubtedly considered a rare and high-grade delicacy",
+      "However, it is said that besides cooking, it can also have some ",
+      "unexpectedly miraculous uses in rather strange situations..."
+    ],
+    "ability": ""
+  },
+  "130": {
+    "name": [
+      "Sea Bream"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly caught from the sea, perfect for sashimi",
+      "It can also be cooked with other ingredients"
+    ],
+    "ability": ""
+  },
+  "131": {
+    "name": [
+      "Tuna"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly caught from the sea, perfect for sashimi",
+      "It can also be cooked with other ingredients"
+    ],
+    "ability": ""
+  },
+  "132": {
+    "name": [
+      "Striped Beakfish"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly caught from the sea, perfect for sashimi",
+      "It can also be cooked with other ingredients"
+    ],
+    "ability": ""
+  },
+  "133": {
+    "name": [
+      "Grouper"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly caught from the sea, perfect for sashimi",
+      "It can also be cooked with other ingredients"
+    ],
+    "ability": ""
+  },
+  "134": {
+    "name": [
+      "Pacific Saury"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly caught from the sea, perfect for sashimi",
+      "It can also be cooked with other ingredients"
+    ],
+    "ability": ""
+  },
+  "135": {
+    "name": [
+      "Sweet shrimp"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly caught shrimp from the sea, perfect for sashimi",
+      "It can also be cooked with other ingredients"
+    ],
+    "ability": ""
+  },
+  "136": {
+    "name": [
+      "Spiny lobster"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly caught lobster from the sea, be careful not to get pinched",
+      "It can also be cooked with other ingredients"
+    ],
+    "ability": ""
+  },
+  "137": {
+    "name": [
+      "Hairy crab"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly caught crab from the sea, be careful not to get pinched",
+      "It can also be cooked with other ingredients"
+    ],
+    "ability": ""
+  },
+  "139": {
+    "name": [
+      "X△X"
+    ],
+    "subtitle": "",
+    "description": [
+      "A Sacabambaspis that lost its vitality after being caught in an explosion",
+      "It probably never imagined that its wish to 'see land' would be ",
+      "fulfilled in this way..."
+    ],
+    "ability": ""
+  },
+  "142": {
+    "name": [
+      "Salmon"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly caught from the sea, perfect for sashimi",
+      "It can also be cooked with other ingredients"
+    ],
+    "ability": ""
+  },
+  "143": {
+    "name": [
+      "King Salmon"
+    ],
+    "subtitle": "",
+    "description": [
+      "Freshly caught from the sea, perfect for sashimi",
+      "It can also be cooked with other ingredients"
+    ],
+    "ability": ""
+  },
+  "150": {
+    "name": [
+      "Reaper Chili"
+    ],
+    "subtitle": "",
+    "description": [
+      "An ultra-spicy chili from the deep, radiating visible waves of heat",
+      "Eat it raw, and it will feel like your tongue is burning off!"
+    ],
+    "ability": [
+      "A spiciness intense enough to set anyone on fire!"
+    ]
+  },
+  "151": {
+    "name": [
+      "Beast Meat"
+    ],
+    "subtitle": "",
+    "description": [
+      "Meat taken from a monster. It can be used to make delicious dishes",
+      "Monsters eat humans, and humans eat monsters—it's only natural"
+    ],
+    "ability": ""
+  },
+  "153": {
+    "name": [
+      "A Large Egg"
+    ],
+    "subtitle": "",
+    "description": [
+      "A huge egg from the abyss. What creature is it from?",
+      "I didn't think too much—an egg is an egg"
+    ],
+    "ability": ""
+  },
+  "173": {
+    "name": [
+      "Banana fairy"
+    ],
+    "subtitle": "",
+    "description": [
+      "What on earth is this?"
+    ],
+    "ability": ""
+  },
+  "175": {
+    "name": [
+      "Apple fairy"
+    ],
+    "subtitle": "",
+    "description": [
+      "What on earth is this?"
+    ],
+    "ability": ""
+  },
+  "184": {
+    "name": [
+      "Men's 13-in-1 Shampoo"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"As the thirteen ingredients still have a few minor disagreements, ",
+      "shake well before use!\""
+    ],
+    "description": [
+      "A magnificent masterpiece of alchemical magic",
+      "A legendary cleaning product combining shampoo, conditioner, body wash, ",
+      "toothpaste, mouthwash, deodorant, diesel fuel, sports drink, milk, aluminum foil, ",
+      "tennis shoes, dental floss, and birth control pills in one bottle"
+    ],
+    "ability": ""
+  },
+  "185": {
+    "name": [
+      "Personal Jesus"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Dirty Deeds Done Dirt Cheap...\""
+    ],
+    "description": [
+      "A wicked curiosity crafted by an Archdemon after observing",
+      "human civilization Every sin of the bearer is faithfully",
+      "recorded and converted into points These points can then",
+      "be offered to the demon in exchange for unholy favors—"
+    ],
+    "ability": [
+      "Records sins as points. enables Demonic Trading"
+    ]
+  },
+  "187": {
+    "name": [
+      "Old Videotape"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "A special medium that stores footage from a bygone era, playable",
+      "only with specific equipment. Some propose it was an alchemical",
+      "product of an ancient civilization, though no proof exists",
+      "Its scarcity also makes collectors highly eager to obtain it"
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "188": {
+    "name": [
+      "Horror Videotape"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "A special medium that stores footage from a bygone era, playable",
+      "only with specific equipment. Some propose it was an alchemical",
+      "product of an ancient civilization, though no proof exists",
+      "It also seems cursed—the footage is always unnervingly chilling"
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "189": {
+    "name": [
+      "Adult Videotape"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      "A special medium that stores footage from a bygone era, playable",
+      "only with specific equipment. Some propose it was an alchemical",
+      "product of an ancient civilization, though no proof exists",
+      "It seems to be restricted content, filled with arousing scenes"
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "190": {
+    "name": [
+      "Yuri Doujinshi"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Onee-chan... I feel like... I can't live without you anymore...\""
+    ],
+    "description": [
+      "A doujinshi with beautiful art.",
+      "But it depicts a forbidden love between two beautiful girls...",
+      "Story's so steamy, even the pages give off a faint pink scent."
+    ],
+    "ability": [
+      "Increases desire after reading!"
+    ]
+  },
+  "191": {
+    "name": [
+      "Moe Doujinshi"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Moe moe kyun~♡\""
+    ],
+    "description": [
+      "A doujinshi filled with pink bubbles and heart-shaped effects.",
+      "Characters blush and get flustered over the tiniest things...",
+      "They say you might end up sighing \"so moe~\" after reading it."
+    ],
+    "ability": [
+      "Increases desire after reading!"
+    ]
+  },
+  "192": {
+    "name": [
+      "Catgirl Doujinshi"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Master... nya~ Can I get some headpats?\""
+    ],
+    "description": [
+      "A doujinshi that smells faintly of catnip.",
+      "Shows catgirls purring, rolling, and wagging their tails.",
+      "May make you consider getting a talking nyan-wife..."
+    ],
+    "ability": [
+      "Increases desire after reading!"
+    ]
+  },
+  "193": {
+    "name": [
+      "Tentacle Dildo"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Ara ara~ I'm really curious as to where exactly you want to use this, onii-san~~\""
+    ],
+    "description": [
+      "An erotic toy refined after handing monster materials over to a certain archdemon",
+      "It is said to automatically contract and move based on the user's level of desire...",
+      "But why did I make something like this—THAT WAS SUPPOSED TO BE ME...!!"
+    ],
+    "productSubtitle": [
+      ""
+    ],
+    "productDescription": [
+      "A mysterious erotic toy giving off a strangely ominous vibe",
+      "Honestly, I'm kind of curious how you're supposed to use it...",
+      "N-no, more importantly, there's something I've been dying to point out this whole time—",
+      "Don't tell me the shelves in the back are completely packed with stuff like this!?"
+    ],
+    "ability": ""
+  },
+  "196": {
+    "name": [
+      "Memory Gallery [NLCH Polaroid]"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "Enter the Memory Gallery to view all collected Polaroids from this series"
+    ],
+    "ability": ""
+  },
+  "197": {
+    "name": [
+      "Elixir Rubrum"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Haec est totius fortitudinis fortitudo fortis,  ",
+      "quia vincet omnem rem subtilem, omnemque solidam penetrabit.\""
+    ],
+    "description": [
+      "The reddened Philosopher's Fragment flows like blood",
+      "Its proper use is still unknown, but for now, ",
+      "just try drinking it like a beverage…"
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "198": {
+    "name": [
+      "\\str[120]'s T-shirt"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Knight-sama...! It even has an autograph on it...!\""
+    ],
+    "description": [
+      "A bonus T-shirt obtained from the Knight, ",
+      "now used as pajamas by \\str[120].",
+      "The loose fit gives her an air of defenseless temptation.",
+      "To avoid washing it, she only wears it when in high spirits."
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "199": {
+    "name": [
+      "\\str[120]'s Free Pass"
+    ],
+    "subtitle": [
+      "\"There are lots of doodles and scribbles all over the pass...\""
+    ],
+    "description": [
+      "A handmade Free Pass drawn by \\str[120]. \\str[121] may seek ",
+      "\\str[120]'s affection — no matter how selfish the request, it's granted",
+      "Even so, \\str[120] has always wanted to do something nice for ",
+      "\\str[121], with or without the pass—"
+    ],
+    "ability": ""
+  },
+  "200": {
+    "name": [
+      "NLCH Polaroid#1"
+    ],
+    "subtitle": [
+      "\"What are you doing, staring over here like that…!\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "201": {
+    "name": [
+      "NLCH Polaroid#2"
+    ],
+    "subtitle": [
+      "\"this is just how rabbits show affection~\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "202": {
+    "name": [
+      "NLCH Polaroid#3"
+    ],
+    "subtitle": [
+      "\"…It's clean enough already, right?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "203": {
+    "name": [
+      "NLCH Polaroid#4"
+    ],
+    "subtitle": [
+      "\"N-No, this is bad... the medicine's too strong!\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "204": {
+    "name": [
+      "NLCH Polaroid#5"
+    ],
+    "subtitle": [
+      "\"Oh, Lord, forgive me for being tempted by money...\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "205": {
+    "name": [
+      "NLCH Polaroid#6"
+    ],
+    "subtitle": [
+      "\"Woof... Isn't that enough already...?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "206": {
+    "name": [
+      "NLCH Polaroid#7"
+    ],
+    "subtitle": [
+      "\"Hehe~♥ You didn't see anything, right?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "207": {
+    "name": [
+      "NLCH Polaroid#8"
+    ],
+    "subtitle": [
+      "\"Come on, this pose should be fine, right?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "208": {
+    "name": [
+      "NLCH Polaroid#9"
+    ],
+    "subtitle": [
+      "\"What's with that amused look on your face...?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "209": {
+    "name": [
+      "NLCH Polaroid#10"
+    ],
+    "subtitle": [
+      "\"I can't... keep singing anymore...!\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "210": {
+    "name": [
+      "NLCH Polaroid#11"
+    ],
+    "subtitle": [
+      "\"So, this is your New Year's wish?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "211": {
+    "name": [
+      "NLCH Polaroid#12"
+    ],
+    "subtitle": [
+      "\"Ah, even the tea is starting to taste sweeter!\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "212": {
+    "name": [
+      "NLCH Polaroid#13"
+    ],
+    "subtitle": [
+      "\"Well, it's a part-time job, so I can't help it...\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "213": {
+    "name": [
+      "NLCH Polaroid#14"
+    ],
+    "subtitle": [
+      "\"Oh my, you came in without knocking~\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "214": {
+    "name": [
+      "NLCH Polaroid#15"
+    ],
+    "subtitle": [
+      "\"Is that so...? A confession style I've never heard of...\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "215": {
+    "name": [
+      "NLCH Polaroid#16"
+    ],
+    "subtitle": [
+      "\"Haa... Haa... My body can't take it anymore...!\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "216": {
+    "name": [
+      "NLCH Polaroid#17"
+    ],
+    "subtitle": [
+      "\"Oh, Lord... please forgive me...\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "217": {
+    "name": [
+      "NLCH Polaroid#18"
+    ],
+    "subtitle": [
+      "\"Woof... Isn't that enough already...?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "218": {
+    "name": [
+      "NLCH Polaroid#19"
+    ],
+    "subtitle": [
+      "\"...Meow?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "219": {
+    "name": [
+      "NLCH Polaroid#20"
+    ],
+    "subtitle": [
+      "\"...Huh? Still not cleaned up?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "220": {
+    "name": [
+      "NLCH Polaroid#21"
+    ],
+    "subtitle": [
+      "\"Haa... This is the 11th song... Isn't that enough?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "221": {
+    "name": [
+      "NLCH Polaroid#22"
+    ],
+    "subtitle": [
+      "\"Why does the gaze feel hotter...?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "222": {
+    "name": [
+      "NLCH Polaroid#23"
+    ],
+    "subtitle": [
+      "\"Your New Year's wish came true right away, happy?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "223": {
+    "name": [
+      "NLCH Polaroid#24"
+    ],
+    "subtitle": [
+      "\"Did you feel the bunny's love~♥\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "224": {
+    "name": [
+      "NLCH Polaroid#25"
+    ],
+    "subtitle": [
+      "\"A strange bunny has been abandoned...\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "225": {
+    "name": [
+      "NLCH Polaroid#26"
+    ],
+    "subtitle": [
+      "\"Almost got caught...\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "226": {
+    "name": [
+      "NLCH Polaroid#27"
+    ],
+    "subtitle": [
+      "\"Coming in without knocking... what are you up to~♥\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "227": {
+    "name": [
+      "NLCH Polaroid#28"
+    ],
+    "subtitle": [
+      "\"That's strange... I can't seem to fasten it...\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "228": {
+    "name": [
+      "NLCH Polaroid#29"
+    ],
+    "subtitle": [
+      "\"...No one's watching over here, right?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "229": {
+    "name": [
+      "NLCH Polaroid#30"
+    ],
+    "subtitle": [
+      "\"Hehe~♥ Nothing happened, okay?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "230": {
+    "name": [
+      "NLCH Polaroid#31"
+    ],
+    "subtitle": [
+      "\"Mmm... The tea tastes even sweeter now...!\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "231": {
+    "name": [
+      "NLCH Polaroid#32"
+    ],
+    "subtitle": [
+      "\"I know it's part of the job, but just this once, okay?\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "232": {
+    "name": [
+      "NLCH Polaroid#33"
+    ],
+    "subtitle": [
+      "\"P-Please don't touch the merchandise carelessly!\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "233": {
+    "name": [
+      "NLCH Polaroid#34"
+    ],
+    "subtitle": [
+      "\"Chew, chew... It's so-so, I guess...\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "234": {
+    "name": [
+      "NLCH Polaroid#35"
+    ],
+    "subtitle": [
+      "\"Master? Please don't tease me at a time like this...\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "235": {
+    "name": [
+      "Polaroid Album"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Soft and adorable girls♥ I wanna take every one of them home—!\""
+    ],
+    "description": [
+      "A photo album specially made for collecting cute girl snapshots.",
+      "Opening it releases a faint scent of black tea..."
+    ],
+    "ability": [
+      "Polaroids Collected: \\c[6]${QJ.MPMZ.tl.checkPolaroidCount()}\\c[0]/35"
+    ]
+  },
+  "236": {
+    "name": [
+      "Polaroid Album"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Soft and adorable girls♥ I wanna take every one of them home—!\""
+    ],
+    "description": [
+      "A photo album specially made for collecting cute girl snapshots.",
+      "Opening it releases a faint scent of black tea..."
+    ],
+    "ability": [
+      "Complete collection! Luck permanently increased!"
+    ]
+  },
+  "240": {
+    "name": [
+      "Curry Rice"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "241": {
+    "name": [
+      "Apple Pie"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "242": {
+    "name": [
+      "Baked Apple"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "243": {
+    "name": [
+      "Stir Fried Shellfish"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "244": {
+    "name": [
+      "Grilled Fish"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "245": {
+    "name": [
+      "Sautéed Mushrooms"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "246": {
+    "name": [
+      "Grilled Meat Skewers"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "247": {
+    "name": [
+      "Onigiri"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "248": {
+    "name": [
+      "Pork Cutlet Curry"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "249": {
+    "name": [
+      "Braised Pork Belly"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "250": {
+    "name": [
+      "Sliced Meat Soup"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "251": {
+    "name": [
+      "Roast Beef"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "252": {
+    "name": [
+      "Pork Cutlet Onigiri"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "253": {
+    "name": [
+      "Slime Jelly"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "254": {
+    "name": [
+      "Dark Jelly"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "255": {
+    "name": [
+      "Blaze Jelly"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "256": {
+    "name": [
+      "Rainbow Jelly?"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "257": {
+    "name": [
+      "Grilled Banana"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "258": {
+    "name": [
+      "Borscht"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "259": {
+    "name": [
+      "Grilled Octopus Skewers"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "260": {
+    "name": [
+      "Vegetable Salad"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "261": {
+    "name": [
+      "Mashed Potatoes"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "262": {
+    "name": [
+      "Radish and Mushroom Soup"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "263": {
+    "name": [
+      "Pasta"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "264": {
+    "name": [
+      "Tomato Pasta"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "265": {
+    "name": [
+      "Seafood Pasta"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "266": {
+    "name": [
+      "Egg Curry Rice"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "267": {
+    "name": [
+      "Omurice"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "268": {
+    "name": [
+      "Tomato Omurice"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "269": {
+    "name": [
+      "Seafood Risotto"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "270": {
+    "name": [
+      "Pineapple Drink"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "271": {
+    "name": [
+      "Okinawa Stir-Fry"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "272": {
+    "name": [
+      "Fried Chicken Bucket"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "273": {
+    "name": [
+      "Fried Chicken Leg"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "274": {
+    "name": [
+      "Tempura Onigiri"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "275": {
+    "name": [
+      "Baked Lobster"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "276": {
+    "name": [
+      "Stewed Crab"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "277": {
+    "name": [
+      "Tuna Head"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "278": {
+    "name": [
+      "Takoyaki"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "279": {
+    "name": [
+      "Hamburg Steak"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "280": {
+    "name": [
+      "Spicy Mashed Potatoes"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "281": {
+    "name": [
+      "Chili Soup"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "282": {
+    "name": [
+      "Sea Monster Gummies"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "283": {
+    "name": [
+      "Sea Monster Shaved Ice"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "284": {
+    "name": [
+      "Red Sea Monster Gummies"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "285": {
+    "name": [
+      "Pancake"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "286": {
+    "name": [
+      "Strawberry Pancake"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "287": {
+    "name": [
+      "Tomato Soup"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "288": {
+    "name": [
+      "Washed Strawberries"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "289": {
+    "name": [
+      "Smoked Chicken Onigiri"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "290": {
+    "name": [
+      "Chicken Curry Rice"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "291": {
+    "name": [
+      "Grilled Carrot Skewers"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "292": {
+    "name": [
+      "Sacabambaspis Sushi"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "293": {
+    "name": [
+      "Sacabambaspis Shrimp Sushi"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "294": {
+    "name": [
+      "Sacabambaspis Meat Sushi"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "295": {
+    "name": [
+      "Lava Roast Duck"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "296": {
+    "name": [
+      "Shark Onigiri"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "297": {
+    "name": [
+      "Grilled Shark Onigiri"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "298": {
+    "name": [
+      "Hell Ramen"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "299": {
+    "name": [
+      "Grilled Dragon Tail"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "300": {
+    "name": [
+      "Hot Cup Noodles"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "description": [
+      ""
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "311": {
+    "name": [
+      "Blue Radiant Stone"
+    ],
+    "subtitle": "",
+    "description": [
+      "A blue gemstone with a captivating glow",
+      "While lacking practical value, someone might pay a high price for it…",
+      "or have other intentions?"
+    ],
+    "ability": ""
+  },
+  "312": {
+    "name": [
+      "Small Mana Gel"
+    ],
+    "subtitle": "",
+    "description": [
+      "A jelly-like substance formed purely from condensed mana",
+      "It's edible, but its taste varies greatly with one's magical aptitude",
+      "Its main use is as a consumable material for magic"
+    ],
+    "ability": ""
+  },
+  "314": {
+    "name": [
+      "Red Rhomboid Stone"
+    ],
+    "subtitle": "",
+    "description": [
+      "A red gemstone with a captivating glow",
+      "While lacking practical value, someone might pay a high price for it…",
+      "or have other intentions?"
+    ],
+    "ability": ""
+  },
+  "315": {
+    "name": [
+      "Neko's Fine Slip"
+    ],
+    "subtitle": "",
+    "description": [
+      "A fine slip received after being beaten on the spot for taking goods ",
+      "without permission. Sure, I was the one who acted first, but after ",
+      "getting roughed up, some of the money on me was forcibly taken as well.",
+      "This way of handling things feels pretty brutal…"
+    ],
+    "ability": ""
+  },
+  "320": {
+    "name": [
+      "Hellstone"
+    ],
+    "subtitle": [
+      "\"The first adventurer to mine it and bring it out was named Kyurame.",
+      "He refused to have it named after himself because it sounded too chuuni—\""
+    ],
+    "description": [
+      "A special ore found only in the deeper layers of the Abyss.",
+      "It contains searing mana, yet is exceptionally hard, ",
+      "and can only be mined and processed by specific means."
+    ],
+    "ability": ""
+  },
+  "326": {
+    "name": [
+      "Chilled Watermelon"
+    ],
+    "beIndependent": true,
+    "subtitle": "",
+    "description": [
+      "Fresh watermelon taken straight from the refrigerator and cut into bite-sized pieces",
+      "Cool, sweet, refreshing, and juicy—the perfect treat for beating the summer heat!"
+    ],
+    "ability": ""
+  },
+  "410": {
+    "name": [
+      "The Knight's Suggestion"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"I see... The game is too difficult, you say?",
+      "If Your Excellency does not mind, I can provide a special method for you...\""
+    ],
+    "description": [
+      "A mysterious code provided in secret by the Knight.",
+      "It can instantly improve the game experience—but at what cost?"
+    ],
+    "ability": ""
+  },
+  "411": {
+    "name": [
+      "Gathering Tales"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Guess I'll look for hidden paths...\""
+    ],
+    "description": [
+      "Promised a strange knight to collect interesting stories from the adventure.",
+      "But then again, what even qualifies as 'interesting'...?",
+      "Oh well, maybe some inspiration will strike if I just wander around a bit more—"
+    ],
+    "ability": [
+      "Tales Reported: \\c[6]${$gameNumberArray.value(37).length}"
+    ]
+  },
+  "412": {
+    "name": [
+      "For \\str[120]"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Keep exploring into the deeper layers of the Abyss—\""
+    ],
+    "description": [
+      "To cure the constitution of \\str[120], ",
+      "I must search the Abyss for the Philosopher's stone, ",
+      "an ingredient for the legendary medicine."
+    ],
+    "ability": [
+      ""
+    ]
+  },
+  "430": {
+    "name": [
+      "Shame Play"
+    ],
+    "recallEventName": [
+      "Bathroom Mirror Shame Play"
+    ],
+    "subtitle": [
+      "While taking a bath together, unable to resist \\str[120]'s teasing",
+      "and overcome by the urge to dote on her, ",
+      "\\str[121] brought her in front of the mirror—"
+    ],
+    "description": "",
+    "ability": ""
+  },
+  "431": {
+    "name": [
+      "Special Wash Service II"
+    ],
+    "recallEventName": [
+      "\\str[120]'s Special Wash Service II"
+    ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]",
+      "Successfully invite \\str[120] to take a bath together",
+      "Ask \\str[120] to wash the back, and then the dick",
+      "Requires successfully triggering the arm washing branch first"
+    ],
+    "subtitle": [
+      "To deepen their bond, \\str[121] asked \\str[120] to wash his back,",
+      "but pushing his luck, \\str[121] soon asked to wash the penis on the front as well.",
+      "Understanding completely, \\str[120] offered a special wash service on the spot..."
+    ],
+    "description": "",
+    "ability": ""
+  },
+  "432": {
+    "name": [
+      "Special Wash Service I"
+    ],
+    "recallEventName": [
+      "\\str[120]'s Special Wash Service I"
+    ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]",
+      "Successfully invite \\str[120] to take a bath together",
+      "Ask \\str[120] to wash the back, and then an arm"
+    ],
+    "subtitle": [
+      "To deepen their bond, \\str[121] asked \\str[120] to wash his back,",
+      "but pushing his luck, \\str[121] soon asked to wash the arms in front as well.",
+      "Understanding completely, \\str[120] offered a special wash service on the spot..."
+    ],
+    "description": "",
+    "ability": ""
+  },
+  "433": {
+    "name": [
+      "Correcting \\str[120]"
+    ],
+    "recallEventName": [
+      "Correcting \\str[120] Who Secretly Turned Lewd"
+    ],
+    "unlockCondition": [
+      "Already obtained \\ii[193]",
+      "Choose to go home early on a day that is not hot",
+      "Depending on \\str[120]'s libido level, there is a chance to catch her secretly dildoing herself in the living room"
+    ],
+    "subtitle": [
+      "Returning home early, \\str[121] accidentally caught \\str[120] secretly watching ",
+      "adult movies alone and learning to masturbate with a tentacle dildo. ",
+      "Facing \\str[120], who was becoming increasingly lewd behind the scenes,",
+      "\\str[121] decided to erect his penis and subject her to a harsh correction—"
+    ],
+    "description": "",
+    "ability": ""
+  },
+  "434": {
+    "name": [
+      "Watching a Horror Movie"
+    ],
+    "recallEventName": [
+      "Watching a Horror Movie with \\str[120]"
+    ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[16]\\dimg[16]\\dimg[16]\\dimg[16]",
+      "Requires completing at least one treatment",
+      "Watch TV with \\str[120] in the living room at least twice",
+      "Watch \\ii[188] with \\str[120] in the living room late at night (after 22:00)"
+    ],
+    "subtitle": [
+      "\\str[121] brings \\str[120], who has never stayed up late before, to watch a ",
+      "mysterious videotape he bought, only for it to turn out to be a horror movie!",
+      "Terrified by the frightening scenes, \\str[120] clings tightly to \\str[121], ",
+      "trying to ease her anxiety through close physical contact, but before ",
+      "they realize it, the atmosphere gradually grows hotter and more intimate..."
+    ],
+    "description": "",
+    "ability": ""
+  },
+  "435": {
+    "name": [
+      "Bath Peeping"
+    ],
+    "recallEventName": [
+      "Peeping at \\str[120] Bathing"
+    ],
+    "description": [
+      ""
+    ],
+    "subtitle": [
+      "Staking all my ninja skills! ",
+      "The sight before me right now IS MY NINJA WAY, RAAAAAAGH—!"
+    ],
+    "ability": ""
+  },
+  "436": {
+    "name": [
+      "Become Hentai for \\str[120]!"
+    ],
+    "recallEventName": [
+      "Become Hentai for \\str[120]!"
+    ],
+    "unlockCondition": [
+      "When \\str[120] is undressing in the wash area to take a bath, choose to barge in",
+      "When confronted by \\str[120], choose \"Wanna Lewd\""
+    ],
+    "subtitle": [
+      "'My dear \\str[120], you wouldn't want \\str[121] to keep suffering like this, right?'",
+      "Even though he was caught red-handed peeping at \\str[120], ",
+      "\\str[121] somehow became self-righteous out of nowhere,",
+      "and coaxed the shy \\str[120] step by step with his dick—"
+    ],
+    "ability": ""
+  },
+  "437": {
+    "name": [
+      "panty service"
+    ],
+    "recallEventName": [
+      "\\str[120]'s panty service"
+    ],
+    "unlockCondition": [
+      "Already obtained \\ia[130]",
+      "Get caught by \\str[120] while jerking off with her panties in the Wash Area",
+      "Requires \\dMPFCstart[Receptiveness] of at least 8"
+    ],
+    "subtitle": [
+      "'Doing something like this with my panties while thinking about me...",
+      "You really are hopeless, \\str[121]♥'",
+      "Although exasperated by \\str[121] who is always up to lewd things, ",
+      "the sweet and adorable \\str[120] still attentively serves him ",
+      "using her freshly taken off, warm panties—"
+    ],
+    "ability": ""
+  },
+  "438": {
+    "name": [
+      "Newlywed Three Choice I"
+    ],
+    "recallEventName": [
+      "Newlywed Three Choice: A bath first~?"
+    ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+      "\\str[120] is in a pretty good mood",
+      "Triggered \\str[120]'s newlywed three question sequence in the entryway upon returning home at dusk",
+      "Have shared a bath with \\str[120] at least once",
+      "Have made love with \\str[120] at least once",
+      "Requires \\dMPFCstart[Receptiveness] of at least 10"
+    ],
+    "subtitle": [
+      "\"Would you like a bath first?",
+      "Would you like dinner first?",
+      "Or would you prefer... M·e~?\""
+    ],
+    "ability": ""
+  },
+  "439": {
+    "name": [
+      "Newlywed Three Choice II"
+    ],
+    "recallEventName": [
+      "Newlywed Three Choice: \\str[120] first~?"
+    ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]\\dimg[15]",
+      "\\str[120] is in a pretty good mood",
+      "Triggered \\str[120]'s newlywed three question sequence in the entryway upon returning home at dusk",
+      "\\str[121]'s \\dMPFCstart[Koufun] is at least 40",
+      "Have made love with \\str[120] at least once",
+      "Requires \\dMPFCstart[Receptiveness] of at least 10"
+    ],
+    "subtitle": [
+      "\"Would you like a bath first?",
+      "Would you like dinner first?",
+      "Or would you prefer... M·e~?\""
+    ],
+    "ability": ""
+  },
+  "440": {
+    "name": [
+      "Maxx C"
+    ],
+    "recallEventName": [
+      "\"No matter how many times it takes, I'll return from Hell! ▓▓▓▓▓▓▓ says hello♪\""
+    ],
+    "unlockCondition": [
+      "Feed \\str[120] \\ii[30] to trigger her heat state",
+      "Tail \\str[120] and peep on her when she goes to the toilet",
+      "\\str[120] has encountered C in the toilet at least once"
+    ],
+    "subtitle": [
+      "The Unnameable C—the arch-nemesis destined to return to the toilet no matter how many times it's killed!",
+      "It now eyes \\str[120], flushed and holding her breath in the toilet!",
+      "\\str[121], with both fists and dick rock hard, stand up and fight!"
+    ],
+    "ability": ""
+  },
+  "441": {
+    "name": [
+      "Toilet Intrusion"
+    ],
+    "recallEventName": [
+      "Service from \\str[120] in Heat"
+    ],
+    "subtitle": [
+      "\\str[120] stuck out her tongue playfully, ",
+      "but I could tell she was still really shy.",
+      "She'd never do something this bold normally—",
+      "it must be the effect of that candy."
+    ],
+    "ability": ""
+  },
+  "442": {
+    "name": [
+      "Dry Hair"
+    ],
+    "recallEventName": [
+      "Dry \\str[120]'s Hair"
+    ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]",
+      "Successfully invite \\str[120] to take a bath together"
+    ],
+    "subtitle": [
+      "\"Your hair's gotten so long.",
+      "I remember it wasn't this long when you were little...\""
+    ],
+    "ability": ""
+  },
+  "443": {
+    "name": [
+      "Always Together"
+    ],
+    "recallEventName": [
+      "I'll stay by your side tonight..."
+    ],
+    "unlockCondition": [
+      "Have sex with \\str[120] in the living room at night"
+    ],
+    "subtitle": [
+      "\"\\str[121]... don't leave me...",
+      "Tonight... let's sleep together...\""
+    ],
+    "ability": ""
+  },
+  "444": {
+    "name": [
+      "G-Good Morning..."
+    ],
+    "recallEventName": [
+      "G-Good Morning..."
+    ],
+    "unlockCondition": [
+      "Have sex with \\str[120] late at night until her stamina is fully exhausted,",
+      "or sleep together after having sex in the master bedroom"
+    ],
+    "subtitle": [
+      "\"Eh... \\str[121]...?",
+      "Why... are you in bed too...?\""
+    ],
+    "ability": ""
+  },
+  "445": {
+    "name": [
+      "Bathe Together"
+    ],
+    "recallEventName": [
+      "Bathe With \\str[120]"
+    ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]",
+      "Successfully invite \\str[120] to take a bath together",
+      "While soaking in the bathtub, successfully persuade \\str[120] to sit together"
+    ],
+    "subtitle": [
+      "\"That look in your eyes...",
+      "I can tell just by looking that \\str[121] is ",
+      "thinking about lewd things again.",
+      "You big pervert...\""
+    ],
+    "ability": ""
+  },
+  "446": {
+    "name": [
+      "compete For Toilet"
+    ],
+    "recallEventName": [
+      "A tragedy caused by food poisoning..."
+    ],
+    "unlockCondition": [
+      "Cook a dish using poisonous ingredients",
+      "or get food poisoning by chance after making a failed dish"
+    ],
+    "subtitle": [
+      "\"Uwaaaahhh——!",
+      "I can't hold it anymore...!\""
+    ],
+    "ability": ""
+  },
+  "447": {
+    "name": [
+      "Brush Together"
+    ],
+    "recallEventName": [
+      "Brush Teeth with \\str[120]"
+    ],
+    "unlockCondition": [
+      "Triggered after successfully waking up \\str[120] in the morning",
+      "Different events may occur depending on the number of times triggered and \\str[120]'s condition upon waking"
+    ],
+    "subtitle": [
+      "\"yeh go sidewayth... yeh'th get cweanah...\"",
+      " ",
+      "\"O-nii-cha... yoh're... the one—!\""
+    ],
+    "ability": ""
+  },
+  "448": {
+    "name": [
+      "Wake Up \\str[120]"
+    ],
+    "recallEventName": [
+      "If you don't wake up, \\str[121]'s gonna get serious~!"
+    ],
+    "unlockCondition": [
+      "Successfully wake up \\str[120] in the morning once",
+      "Requires completing at least one treatment"
+    ],
+    "subtitle": [
+      "\"Roll, roll, roll, roll, roll, roll~!\"",
+      " ",
+      "\"Squish, squish, squish, squish, squish~!\""
+    ],
+    "ability": ""
+  },
+  "449": {
+    "name": [
+      "Shake Cola"
+    ],
+    "recallEventName": [
+      "Uwaaahhh—mmmmmffff———!!"
+    ],
+    "unlockCondition": [
+      "Choose to go home early during hot weather",
+      "Choose to secretly shake the chilled \\ii[35] before giving it to \\str[120]"
+    ],
+    "subtitle": [
+      "This seems to be a special cola with extra carbonation,",
+      "if I shake it a little…"
+    ],
+    "ability": ""
+  },
+  "450": {
+    "name": [
+      "Wake Up \\str[121]"
+    ],
+    "recallEventName": [
+      "Wake Up \\str[121]"
+    ],
+    "unlockCondition": [
+      "Complete the Third Treatment",
+      "\\str[121] woke up very late because of staying up too late"
+    ],
+    "subtitle": [
+      "\"It is morning, you know? ",
+      "Are you still not awake, \\str[121]~?",
+      "If you don't get up, I'll have to do what you always do to me——\""
+    ],
+    "ability": ""
+  },
+  "451": {
+    "name": [
+      "Peeping while Undressing II"
+    ],
+    "recallEventName": [
+      "This is strictly a health checkup for \\str[120], alright?! II"
+    ],
+    "subtitle": [
+      "\"Okay, that's enough!",
+      "You've had more than enough of a look for your 'health checkup', haven't you, \\str[121]?",
+      "I'm gonna take a bath, so get out already!\""
+    ],
+    "ability": ""
+  },
+  "452": {
+    "name": [
+      "Bathing Help"
+    ],
+    "recallEventName": [
+      "Helping \\str[120] with her bath"
+    ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]",
+      "Successfully invite \\str[120] to take a bath together",
+      "Requires \\dMPFCstart[Receptiveness] of at least 8",
+      "Choose to help \\str[120] take a bath"
+    ],
+    "subtitle": [
+      "The maintenance work girls do is really complicated...",
+      "Looking at this silver hair, now as smooth as silk, I couldn't help but wonder,",
+      "should I try learning how to tie her hair up next time?"
+    ],
+    "ability": ""
+  },
+  "453": {
+    "name": [
+      "Slip"
+    ],
+    "recallEventName": [
+      "\"—Nyaaah!?\""
+    ],
+    "unlockCondition": [
+      "When it's \\str[120]'s turn to bathe alone, the shampoo has run out",
+      "When \\str[120] calls you to refill the shampoo, ask \\str[120] to come out",
+      "There is a 50% chance that \\str[120] will slip when returning to the bathroom"
+    ],
+    "subtitle": [
+      "\\str[120] suddenly slipped right in front of me,",
+      "falling face-first to the floor—",
+      "it looked painful just watching her..."
+    ],
+    "ability": ""
+  },
+  "454": {
+    "name": [
+      "Fantasy?"
+    ],
+    "recallEventName": [
+      "Imaginary \\str[120]?"
+    ],
+    "unlockCondition": [
+      "Sneak into the wash area while \\str[120] is bathing",
+      "When \\str[121]'s \\dMPFCstart[Koufun] is above 50, choose to fantasize"
+    ],
+    "subtitle": [
+      "\\{I can do this!  \\}",
+      "With this, I should be able to picture ",
+      "\\str[120]'s perfect figure!"
+    ],
+    "ability": ""
+  },
+  "455": {
+    "name": [
+      "Nightmare I"
+    ],
+    "recallEventName": [
+      "\\str[121]'s Nightmare I"
+    ],
+    "unlockCondition": [
+      "Pull out \\str[120]'s ahoge a total of 5 times"
+    ],
+    "subtitle": [
+      "That scared me to death... ",
+      "I feel like I saw a really terrifying \\str[120]..."
+    ],
+    "ability": ""
+  },
+  "456": {
+    "name": [
+      "Nightmare II"
+    ],
+    "recallEventName": [
+      "\\str[121]'s Nightmare II"
+    ],
+    "unlockCondition": [
+      "Requires completing at least one treatment",
+      "Watch \\ii[188] with \\str[120] in the living room late at night (after 22:00)"
+    ],
+    "subtitle": [
+      "That scared me to death... ",
+      "I feel like I saw a really terrifying \\str[120]..."
+    ],
+    "ability": ""
+  },
+  "457": {
+    "name": [
+      "Nightmare III"
+    ],
+    "recallEventName": [
+      "\\str[121]'s Nightmare III"
+    ],
+    "unlockCondition": [
+      "Requires completing at least three treatments",
+      "Have \\str[120] wake \\str[121] up in the morning",
+      "When the trigger conditions for any other nightmare are met, there is a chance it will be replaced by this nightmare"
+    ],
+    "subtitle": [
+      "That scared me to death... ",
+      "I feel like I saw a really terrifying \\str[120]..."
+    ],
+    "ability": ""
+  },
+  "458": {
+    "name": [
+      "\\str[120]?"
+    ],
+    "recallEventName": [
+      "\"—Was that \\str[120]'s voice?\""
+    ],
+    "subtitle": [
+      "\"\\str[121], are you okay? ",
+      "You look really pale.\""
+    ],
+    "ability": ""
+  },
+  "459": {
+    "name": [
+      "Meat Dishes"
+    ],
+    "recallEventName": [
+      "The savory, fragrant meat dish is a success!"
+    ],
+    "unlockCondition": [
+      "Cooked a meat dish for \\str[120] using meat ingredients"
+    ],
+    "subtitle": [
+      "Before I could even react,",
+      "\\str[120] had already polished off all the meat",
+      "on the plate with incredible gusto..."
+    ],
+    "ability": ""
+  },
+  "460": {
+    "name": [
+      "Lecture"
+    ],
+    "recallEventName": [
+      "Lecturing \\str[121]"
+    ],
+    "subtitle": [
+      "\"All you ever think about are horny things, day in and day out...!",
+      "From now on, I'm officially imposing a 'No Horny' rule on \\str[121]!\""
+    ],
+    "ability": ""
+  },
+  "461": {
+    "name": [
+      "Dozing Off"
+    ],
+    "recallEventName": [
+      "Dozing \\str[120]"
+    ],
+    "unlockCondition": [
+      "If the player remains inactive for a certain amount of time, \\str[120] will gradually grow sleepy while sitting"
+    ],
+    "subtitle": [
+      "Huh?",
+      "She still hasn't woken up even after that…?",
+      "Can I… do it again…?"
+    ],
+    "ability": ""
+  },
+  "462": {
+    "name": [
+      "Eating Watermelon"
+    ],
+    "recallEventName": [
+      "\"Ooh~! Ice-cold watermelon!!\""
+    ],
+    "unlockCondition": [
+      "Eat watermelon with \\str[120] on a hot day"
+    ],
+    "subtitle": [
+      "...She ate it so fast!?",
+      "I haven't even had a bite yet..."
+    ],
+    "ability": ""
+  },
+  "463": {
+    "name": [
+      "Treatment?"
+    ],
+    "unlockCondition": [
+      "Perform rubedo on the special \\ii[20] inside the Star Door to obtain \\ii[197],",
+      "then mix it into milk and have \\str[120] drink it."
+    ],
+    "subtitle": [
+      "In the end, ",
+      "nothing seemed to change after she drank the \\ii[197].",
+      "Could it really have no effect at all?"
+    ],
+    "ability": ""
+  },
+  "464": {
+    "name": [
+      "Playing Games"
+    ],
+    "recallEventName": [
+      "In Imouto room, using Imouto's computer to doing indecent things to Imouto"
+    ],
+    "unlockCondition": [
+      "Already obtained\\ii[15]",
+      "While \\str[120] is playing games, choose to sit her on your lap, then select \"Observe closely\"."
+    ],
+    "subtitle": [
+      "I can't help but tighten my arms around \\str[120], ",
+      "burying my face in her hair and rubbing against it,",
+      "indulging myself in this sense of pure satisfaction."
+    ],
+    "ability": ""
+  },
+  "465": {
+    "name": [
+      "sneaky dildo play"
+    ],
+    "recallEventName": [
+      "Discovered \\str[120] secretly learning lewd things..."
+    ],
+    "subtitle": [
+      "\"\\str[121]...!? Why are you here...",
+      "W-Wait a minute, you just... saw everything...!?\""
+    ],
+    "ability": ""
+  },
+  "466": {
+    "name": [
+      "Being Watched"
+    ],
+    "recallEventName": [
+      "Make \\str[120] watch \\str[121] do lewd things"
+    ],
+    "unlockCondition": [
+      "Requires at least \\px[10]\\dimg[15]\\dimg[15]",
+      "Successfully invite \\str[120] to take a bath together",
+      "Requires \\dMPFCstart[Receptiveness] of at least 8",
+      "Choose to help \\str[120] take a bath"
+    ],
+    "subtitle": [
+      "\"Eh...!?",
+      "Y-you just want me to watch...?",
+      "\\str[121]... you're always coming up with such weird requests...\""
+    ],
+    "ability": ""
+  },
+  "467": {
+    "name": [
+      "Cum on face"
+    ],
+    "recallEventName": [
+      "\\str[121]'s cock actually exploded?!"
+    ],
+    "subtitle": [
+      "\"Nnngyaaaaaaa—\""
+    ],
+    "ability": ""
+  },
+  "468": {
+    "name": [
+      "Peeping while Undressing I"
+    ],
+    "recallEventName": [
+      "This is strictly a health checkup for \\str[120], alright?! I"
+    ],
+    "subtitle": [
+      "Sneaking over quietly…………",
+      "If I'm gonna peep, I gotta open the door carefully ",
+      "so \\str[120] doesn't notice—"
+    ],
+    "ability": ""
+  },
+  "469": {
+    "name": [
+      "The Toilet"
+    ],
+    "recallEventName": [
+      "Accidentally Walking in on \\str[120] Using the Toilet"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "ability": ""
+  },
+  "470": {
+    "name": [
+      "Watching an Adult Video"
+    ],
+    "recallEventName": [
+      "Watching an Adult Video with \\str[120]"
+    ],
+    "subtitle": [
+      "\"I-I'm fine! You're always... playing with my body anyway... ",
+      "Something like this... I-I've been prepared for it for a long time!!\""
+    ],
+    "ability": ""
+  },
+  "471": {
+    "name": [
+      "Anal Exploration"
+    ],
+    "recallEventName": [
+      "Can my butt... really fit something this big inside...?"
+    ],
+    "subtitle": [
+      "\"Eh...!? Um... \\str[121]... not there... ",
+      "Isn't that place just for... when I have to go...?",
+      "I feel like... it would be so messy and gross.",
+      "Why... would you want to touch a place like that...?\""
+    ],
+    "ability": ""
+  },
+  "472": {
+    "name": [
+      "Morning Care"
+    ],
+    "subtitle": [
+      "\"Um, \\str[121]…",
+      "Can you really get excited even when you're this hurt...?\""
+    ],
+    "ability": ""
+  },
+  "473": {
+    "name": [
+      "Lewd Treatment I"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "ability": ""
+  },
+  "474": {
+    "name": [
+      "Lewd Treatment II"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "ability": ""
+  },
+  "475": {
+    "name": [
+      "Promise to See the Sea"
+    ],
+    "recallEventName": [
+      "\"...What does a glowing sea look like?\""
+    ],
+    "unlockCondition": [
+      "Completed the Fourth Treatment"
+    ],
+    "subtitle": [
+      "\\c[10]\\{\"This promise must never be forgotten\""
+    ],
+    "ability": ""
+  },
+  "478": {
+    "name": [
+      "Peeping while Undressing III"
+    ],
+    "recallEventName": [
+      "This is strictly a health checkup for \\str[120], alright?! III"
+    ],
+    "subtitle": [
+      "...\\str[120] caught me peeking!",
+      "But is it just my imagination?",
+      "\\str[120] seems to be deliberately undressing right in front of me..."
+    ],
+    "ability": ""
+  },
+  "479": {
+    "name": [
+      "Lewd Treatment III"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "ability": ""
+  },
+  "480": {
+    "name": [
+      "The Power of Prayer"
+    ],
+    "subtitle": [
+      "\"As long as you offer your prayers,",
+      "every single problem in this world will just... vanish!\""
+    ],
+    "description": [
+      "Photos capturing the daily lives of the Tea Party girls…",
+      "but who took these pictures?"
+    ],
+    "ability": ""
+  },
+  "481": {
+    "name": [
+      "Soliloquy"
+    ],
+    "subtitle": [
+      ""
+    ],
+    "ability": ""
+  },
+  "482": {
+    "name": [
+      "Angels in White?"
+    ],
+    "subtitle": [
+      "\"So... angels in white...",
+      "really do... exist...\""
+    ],
+    "ability": ""
+  },
+  "500": {
+    "name": [
+      "Hidden Quest Guide"
+    ],
+    "beIndependent": true,
+    "subtitle": [
+      "\"Just read through the entire guide and beating the game will be a breeze——",
+      " But that's... HOW ZAKOS THINK.",
+      " In this save file, I'm going to permadeath-run the whole thing!\""
+    ],
+    "description": [
+      "In a certain worldline, a player left behind this bold proclamation...",
+      "and charged headfirst into the Tower without a single regret."
+    ],
+    "ability": [
+      "Hidden Quest Guidance Text"
+    ]
+  }
+}

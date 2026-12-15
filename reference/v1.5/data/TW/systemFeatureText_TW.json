@@ -1,0 +1,471 @@
+{
+  "gameTitle": [
+    "和存在感薄弱少女一起的簡單生活"
+  ],
+  "versionAnnotation": {
+    "majorTitle": "遊戲主版本 (version ${})",
+    "majorBody": [
+      "當集中追加了新的遊戲事件與玩法內容時，主版本號將發生變化",
+      "你需要登錄已通過正版驗證的賬號，才能獲取新的遊戲版本",
+      "你也可以前往購買平臺，手動重新下載最新版本的遊戲"
+    ],
+    "patchTitle": "小版本補丁 (patch ${})",
+    "patchBody": [
+      "主要用於定期提供錯誤修復與遊戲體驗優化",
+      "部分實驗性的新內容也可能會通過補丁更新提前提供體驗",
+      "補丁更新發布後，你可以在遊戲內自動收到更新提醒"
+    ],
+    "revisionTitle": "修訂版本 (revision ${})",
+    "revisionBody": [
+      "過於頻繁地彈窗提醒玩家更新並不優雅",
+      "因此，一些緊急修復或細節調整將通過靜默更新自動完成",
+      "靜默更新完成後，你需要重新啟動遊戲才能載入最新數據",
+      "(靜默更新功能需要能夠正常連接 GitHub 才能觸發)"
+    ]
+  },
+  "goldHeld": [
+    "持有金"
+  ],
+  "quantityHeld": [
+    "\\fs[18]•持有數量:\\c[17] ${} \\c[0]\\py[-8]"
+  ],
+  "autoUpdate": [
+    "檢測到可同步的${}版本遊戲數據，是否立即下載並更新？"
+  ],
+  "fullScreen": [
+    "全屏顯示"
+  ],
+  "masterVolume": [
+    "主音量"
+  ],
+  "voiceVolume": [
+    "角色 音量"
+  ],
+  "BgmVolume": [
+    "背景音樂 音量"
+  ],
+  "BgsVolume": [
+    "背景音效 音量"
+  ],
+  "SeVolume": [
+    "效果音 音量"
+  ],
+  "MaxPlayerMsgs": [
+    "玩家訊息最大顯示數量"
+  ],
+  "GameFAQ": [
+    "遊戲攻略"
+  ],
+  "ShowWeaponDurability": [
+    "武器耐久度常時顯示"
+  ],
+  "fullUIMode": [
+    "按鈕常駐高亮"
+  ],
+  "LockedFPS": [
+    "鎖定60幀"
+  ],
+  "FPSDisplay": [
+    "顯示FPS監視器"
+  ],
+  "ZakoMode": [
+    "雜魚模式"
+  ],
+  "Language": [
+    "遊戲語言"
+  ],
+  "loadConfirm": [
+    "現在要讀檔嗎？"
+  ],
+  "OverwriteConfirmed": [
+    "現在要存檔嗎？"
+  ],
+  "SVConfirmText": [
+    "是",
+    "否"
+  ],
+  "EnterCheatCode": [
+    "雜魚~♥ 雜魚~♥",
+    "在這輸入作弊碼..."
+  ],
+  "AnnouncementMenu": [
+    "最新公告",
+    "更新日誌"
+  ],
+  "mvSaveToMzConvertConfirmText": [
+    "檢測到${}份來自舊版本（MV版）的存檔數據。",
+    "是否將這些存檔轉換為當前 MZ 版本格式，以便繼續讀取和使用？"
+  ],
+  "mvSaveToMzConvertTipsText": [
+    "將MV版本的存檔文件放入save文件夾後，系統會自動觸發存檔轉換流程。",
+    "轉換成功後，存檔將被轉換為當前MZ版本可讀取的格式，並會顯示在讀檔界面中。",
+    "該流程不會刪除原本的MV版本存檔，但如果相同編號的MZ版本存檔已經存在，則不會再次觸發轉換。",
+    "目前該功能仍處於開發測試階段。如果你認為轉換後出現了數據丟失，",
+    "請妥善保留原 MV 版本存檔，並前往我們的 Discord 服務器報告此問題。"
+  ],
+  "mvSaveToMzFailed": "沒有需要轉換的存檔。",
+  "mvSaveToMzSuccess": [
+    "成功轉換${}份存檔數據。",
+    "已向讀檔界面新增槽位記錄："
+  ],
+  "UpdateComplete1": [
+    "遊戲自動更新完成！",
+    "關閉該彈窗後將自動重啟遊戲以適配更新內容！",
+    "重啟後可以讀取自動存檔回到當前進度！"
+  ],
+  "UpdateComplete2": [
+    "遊戲自動更新完成！",
+    "遊戲即將自動重啟以適配更新內容！"
+  ],
+  "RemindToUpdate": [
+    "檢測到遊戲出現錯誤並已凍結！",
+    "目前遊戲已經有更高版本的補丁發佈，",
+    "請通過自動更新應用補丁修復問題！"
+  ],
+  "cloudSaveServiceWarning": [
+    "這是基於Google Drive的舊版本雲存檔功能，",
+    "由於正式的雲存檔系統已完成建設，",
+    "該功能已計劃在未來的版本廢棄移除！",
+    " ",
+    "本雲存檔將連接至您的Google Drive",
+    "以便將遊戲存檔存儲至 NLCH/save 文件夾中。",
+    "上傳的存檔文件僅用於後續同步與下載迴游戲，不會用於其他用途。",
+    "是否同意授予遊戲訪問 Google Drive 的權限？"
+  ],
+  "uploadSaveFile": [
+    "從Google Drive下載存檔將會覆蓋您當前的本地存檔文件！",
+    "是否繼續操作？"
+  ],
+  "bagFull": [
+    "超出揹包上限！！"
+  ],
+  "noStatusEffects": [
+    "什麼狀態也沒有！"
+  ],
+  "unimplementedDoor": [
+    "這扇門無法從這一側打開"
+  ],
+  "zipUpdateComplete": [
+    "補丁安裝成功，",
+    "即將重啟遊戲以應用更新！"
+  ],
+  "zipUpdateFail": [
+    "補丁解壓安裝失敗！",
+    "請重新嘗試自動更新或",
+    "手動解壓補丁文件進行安裝！"
+  ],
+  "fileDownloadedSuccessfully": [
+    "${}文件下載成功！"
+  ],
+  "fileDownloadFailed": [
+    "${}文件下載失敗！正在重新嘗試下載！"
+  ],
+  "installPatch": [
+    "檢測到需要解壓縮安裝的補丁，正在解壓縮安裝——這個過程可能遊戲畫面會卡頓，請耐心等候！"
+  ],
+  "totalFilesToUpdate": [
+    "檢測到${}個文件需要更新——開始下載流程！"
+  ],
+  "silentUpdateSuccess": [
+    "成功安裝了${}的新增補丁內容，將在下次重啟遊戲時生效！"
+  ],
+  "outdatedVersionWarning": [
+    "檢測到遊戲主要版本已更新，最新版本為 ${}。",
+    "主要版本的自動更新功能僅對已完成正版驗證的登錄用戶開放。",
+    "若無法完成正版驗證，請前往購買遊戲的平臺重新下載並安裝最新版本。",
+    "更新後可手動遷移存檔，或使用遊戲的雲存檔功能繼承遊戲進度。"
+  ],
+  "outdatedVersionWarningForJapanPlatform": [
+    "檢測到遊戲主要版本已更新，最新版本為 ${}。",
+    "主要版本的自動更新功能僅對已完成正版驗證的登錄用戶開放。",
+    "由於當前遊戲版本來自 DLsite 或 FANZA 平臺，",
+    "而這些平臺暫不支持正版驗證，因此無法使用大版本更新功能。",
+    "請前往原購買平臺重新下載並安裝最新版本。",
+    "更新後，你可以手動遷移存檔，或通過遊戲內的雲存檔功能繼承原有的遊戲進度。"
+  ],
+  "renameCharacter": [
+    "我想起來了——",
+    "她就是——"
+  ],
+  "heroName": [
+    "哥哥"
+  ],
+  "heroineName": [
+    "妹妹"
+  ],
+  "nonHardwareAccelerated": [
+    "檢測到遊戲當前未使用獨立顯卡進行渲染！",
+    "如果您的電腦配備了獨立顯卡，為了獲得更流暢的遊戲體驗，",
+    "請在顯卡控制面板中為 Game.exe 重新設置首選圖形處理器。"
+  ],
+  "isAmdCPU": [
+    "檢測到本機 CPU 為 AMD 品牌。",
+    "部分 AMD 芯片在 Chromium 環境下播放 VP9（WebM）視頻時",
+    "可能會出現掉幀現象。遇到此類問題時，您可以嘗試",
+    "強制切換使用 GPU 渲染遊戲，或更新驅動程序以緩解該問題。"
+  ],
+  "failedToLoad": [
+    "此類問題可能由以下情況導致：",
+    "①遊戲在解壓安裝過程中因為編碼問題出現亂碼文件名或已經損壞",
+    "②開發者忘記添加此文件，請等待補丁更新修復"
+  ],
+  "nearbyMonstersCount": [
+    "偵查到附近的魔物"
+  ],
+  "nearbyTreasuresCount": [
+    "偵查到附近的遺物"
+  ],
+  "underwaterTreasuresCount": [
+    "偵查到水下的遺物"
+  ],
+  "grassTreasuresCount": [
+    "偵查到草叢的遺物"
+  ],
+  "guideHint": [
+    "按Ctrl+F可打開搜索欄、點擊文檔下方的按鈕可切換文檔內容。"
+  ],
+  "steamWishlist": [
+    "我們的 Steam 商店頁面已經上線啦！",
+    "歡迎添加到心願單支持我們！  (*´∀`)~♥",
+    "⬇點擊即可跳轉到Steam頁面"
+  ],
+  "tipSaveMobile": [
+    "安卓版本因為權限敏感問題，暫不支持快捷打開存檔目錄！",
+    "請自行前往檢查/storage/emulated/0/Documents/sister_save路徑檢查存檔文件！",
+    "你可以自由轉移來自其他設備或PC版本的存檔繼承數據。"
+  ],
+  "memberMenu": {
+    "firstTimeNotice": [
+      "這裡可以驗證你的正版玩家身份。",
+      "請點擊登錄按鈕，",
+      "並選擇你購買遊戲的平臺進行驗證。",
+      "通過驗證後，即可解鎖大版本自動更新等功能權限。",
+      "",
+      "正版驗證不影響離線遊玩，",
+      "普通補丁更新也無需登錄驗證。"
+    ],
+    "patreonVerificationInfo": [
+      "受 Patreon 平臺 API 功能限制，",
+      "目前僅支持驗證擁有有效付費會籍的訂閱玩家。",
+      "如果你通過 Patreon Shop 購買了本遊戲，",
+      "請在 Patreon 上私信我們，領取 Itch.io 版本兌換碼。",
+      "兌換遊戲並將其添加至 Itch.io 賬號後，",
+      "即可通過 Itch.io 平臺完成正版身份驗證。"
+    ],
+    "discordVerificationInfo": [
+      "Discord 正版驗證僅面向在官方服務器中",
+      "擁有指定特殊身份組的玩家開放。",
+      "驗證成功後，你將額外獲得「onii-chan」身份組，",
+      "作為正版玩家的專屬身份標識。",
+      "",
+      "目前支持驗證的特殊身份組："
+    ],
+    "shortHint": "可啟用雲存檔與大版本自動更新功能",
+    "waitingLogin": "等待登錄驗證流程完成……",
+    "loginCanceled": "已取消登錄。",
+    "notLoggedIn": "還未進行登錄驗證…",
+    "RequestingLogin": "正在發起登錄請求……",
+    "openingWindow": "正在打開登錄窗口……",
+    "saikeyVerify": "驗證 Saikey 購買資格",
+    "saikeyVerified": "已確認在 Saikey 擁有本遊戲，可以下載大版本更新。",
+    "saikeyNotOwned": "此 Saikey 賬號未購買本遊戲。",
+    "saikeySessionInvalid": "請先通過原平臺重新登錄，再綁定 Saikey。",
+    "saikeyConflict": "兩個玩家賬號綁定了不同的平臺身份，無法合併。",
+    "saikeySaveConflict": "兩個賬號的雲存檔槽位重疊，已保留兩個賬號及存檔。",
+    "saikeyRetry": "請點擊 Saikey 重新驗證購買資格。",
+    "saikeyUnavailable": "暫時無法驗證 Saikey 購買記錄，請重試。",
+    "saikeyWaiting": "請在瀏覽器中完成 Saikey 驗證。",
+    "fansaikoVerify": "驗證 Fansaiko 購買資格",
+    "buyGame": "點擊購買遊戲",
+    "itchVerify": "驗證 itch.io 購買資格",
+    "fansaikoNotOwned": "此 Fansaiko 賬號還沒有購買本遊戲。",
+    "fansaikoSessionInvalid": "請先通過原平臺重新登錄，再綁定 Fansaiko。",
+    "fansaikoConflict": "兩個玩家賬號綁定了不同的平臺身份，無法合併。",
+    "fansaikoSaveConflict": "兩個賬號的雲存檔槽位重疊，已保留兩個賬號及存檔。",
+    "fansaikoRetry": "請點擊 Fansaiko 重新驗證購買資格。",
+    "fansaikoUnavailable": "暫時無法驗證 Fansaiko 購買記錄，請重試。",
+    "fansaikoWaiting": "請在瀏覽器中完成 Fansaiko 登錄授權。",
+    "saveConflict": {
+      "title": "選擇要保留的雲存檔",
+      "intro": "這兩個賬號即將合併為一個，但兩邊都有云存檔，只能保留其中一邊。\n另一邊的雲存檔會從雲端移除，本機上的存檔不受影響。",
+      "currentAccount": "當前賬號（%1）",
+      "otherAccount": "%1 賬號",
+      "saveCount": "%1 個存檔",
+      "noSaves": "沒有存檔",
+      "day": "第%1天",
+      "playtime": "時長 %1",
+      "uploaded": "上傳於 %1",
+      "keepCurrent": "保留當前賬號的",
+      "keepOther": "保留 %1 賬號的",
+      "cancel": "取消",
+      "confirm": "確定保留「%1」的雲存檔嗎？\n「%2」的雲存檔將從雲端移除。",
+      "ok": "確定",
+      "back": "返回",
+      "done": "賬號已合併，保留了「%1」的雲存檔。",
+      "cancelled": "已取消，兩個賬號都保持原樣。",
+      "expired": "等待時間過長，請重新綁定一次。",
+      "failed": "暫時無法完成合並，請重試。"
+    },
+    "chooseLoginMethod": "請選擇用於登錄的平臺",
+    "openingWindowItch": "正在打開itch.io登錄窗口……",
+    "cloudSave": "啟用雲存檔",
+    "logInFirst": "請先點擊此按鈕進行登錄",
+    "CheckUpdates": "更新至最新版本",
+    "Subscribed": "已確認為贊助者或驗證玩家！",
+    "NotSubscribed": "未確認到付費憑證或遊戲入庫記錄，無法使用部分功能！",
+    "lastCheck": "最近登錄時間： ",
+    "checkLatestVersion": "正在檢查最新的版本號，請稍等……",
+    "isLatestVersion": "已經是最新版本啦！",
+    "notSponsor": "非驗證用戶請先進行贊助！",
+    "ImoutoFavorite": "妹妹的最愛！",
+    "nonItchUser": "在Itch中未檢測到你擁有本遊戲！",
+    "additionalPlatformVerifyNotice": [
+      "可額外綁定其他平臺的賬號信息以繼承",
+      "同一個playerId數據！"
+    ],
+    "majorUpdateFailed": [
+      "大版本更新失敗！",
+      "錯誤代碼： ${}",
+      "請重新嘗試登錄驗證併發起更新，",
+      "或者將此截圖發送至我們的 Discord 服務器以獲取幫助！"
+    ]
+  },
+  "cloudSave": {
+    "title": "雲存檔",
+    "lastSync": "上次同步時間：",
+    "neverSynced": "從未同步",
+    "nextUploadIn": "（距離觸發下一次上傳還有%1小時%2分鐘）",
+    "nextSaveWillUpload": "（下次存檔時將自動上傳存檔）",
+    "loading": "正在讀取雲端存檔……",
+    "hint": "選擇單個雲存檔下載，或使用頂部按鈕一鍵同步（將覆蓋對應本地存檔位）",
+    "empty": "雲端還沒有存檔！",
+    "notLoggedIn": "請先登錄後使用雲存檔功能！",
+    "listFailed": "雲端清單獲取失敗！",
+    "downloading": "正在下載……",
+    "downloadDone": "已恢復到本地存檔",
+    "downloadFailed": "雲存檔下載失敗！",
+    "uploading": "正在上傳本地存檔……",
+    "uploadDone": "上傳完成：成功 %1 個，失敗 %2 個",
+    "uploadSkipped": "沒有需要上傳的內容",
+    "confirmDownload": "下載該存檔並覆蓋本地數據：",
+    "syncAll": "一鍵同步所有云存檔",
+    "confirmSyncAll": [
+      "下載 %1 個未同步的雲存檔？",
+      "這將覆蓋對應的本地存檔位。"
+    ],
+    "confirmSyncAllLocalNewer": "注意：%1 個本地存檔較新。",
+    "syncAllProgress": "正在同步雲存檔……%1/%2",
+    "syncAllDone": "雲存檔同步完成：已恢復 %1 個",
+    "syncAllPartial": "同步完成：成功 %1 個，失敗 %2 個",
+    "reconcileChecking": "正在對照本地與雲端存檔……",
+    "confirmReconcileOverlap": [
+      "【雲存檔自動同步】",
+      "正在將 %2 個雲存檔下載至本地——",
+      " ",
+      "檢測到本地與雲端有 %1 個重疊的存檔數據！",
+      "選擇【OK】將以雲端版本覆蓋本地（本地舊存檔將丟失）",
+      "選擇【Canel】將保留本地版本並於下次同步時上傳至雲端"
+    ],
+    "reconcileProgress": "正在恢復雲存檔……%1/%2",
+    "reconcileDone": "自動對照完成：下載 %1 個，覆蓋 %2 個，保留本地 %3 個。",
+    "reconcilePartial": "對照完成：成功恢復 %1 個，失敗 %2 個。",
+    "reconcileFailed": "雲存檔自動對照失敗，請重新登錄後重試。",
+    "reconcileNothing": "雲端暫無存檔，本地存檔將按常規方式同步。",
+    "slotAuto": "自動存檔",
+    "slotN": "存檔 %1",
+    "statusNoLocal": "僅雲端",
+    "statusCloudNewer": "雲端版本更新",
+    "statusLocalNewer": "本地版本更新",
+    "statusSynced": "已同步"
+  },
+  "minimapName": {
+    "5": "忘卻的墓穴 下層",
+    "9": "沈眠之所…",
+    "10": "遺跡之森",
+    "13": "遺跡之森",
+    "16": "遺跡之森",
+    "18": "冒險者小道 集結地",
+    "26": "遺跡之森",
+    "27": "遺跡之森",
+    "28": "忘卻的墓穴 上層",
+    "37": "淺層遺跡迷宮",
+    "40": "開拓中區域",
+    "44": "迷失之森",
+    "46": "開拓中區域",
+    "47": "遺跡之森",
+    "48": "冒險者小道:記念碑",
+    "49": "冒險者小道:林間",
+    "50": "？？？墓穴",
+    "51": "星之門",
+    "52": "忘卻的墓穴:藏身處",
+    "53": "墮落的聖堂",
+    "55": "大焦熱熔岩帯",
+    "56": "遺跡之森:隠秘的箱庭",
+    "58": "冒險者小道:林間",
+    "59": "開拓中區域",
+    "60": "開拓中區域",
+    "61": "開拓中區域",
+    "62": "冒險者小道:林間",
+    "67": "摩訶不思議世界",
+    "73": "開拓中區域:廢棄遺址"
+  },
+  "AdventurersPathway": {
+    "mapName": "冒險者小道"
+  },
+  "ShallowRuinsLabyrinth": {
+    "mapName": "淺層遺跡迷宮",
+    "mapDescription": "孕育眾多謎団的巨大迷宮"
+  },
+  "ForgottenCatacombe": {
+    "mapName": "忘卻的墓穴"
+  },
+  "MakaFushigiWonderland": {
+    "mapName": "摩訶不思議世界"
+  },
+  "ForestofRuins": {
+    "mapName": "遺跡之森"
+  },
+  "AbandonedForest": {
+    "mapName": "迷失之森"
+  },
+  "ExcavationSite": {
+    "mapName": "開拓中地區"
+  },
+  "TheFallenChurch": {
+    "mapName": "墮落的聖堂",
+    "mapDescription": "我可愛的羔羊啊！為何要離棄我而去？"
+  },
+  "ThePureChurch": {
+    "mapName": "無垢的聖堂",
+    "mapDescription": "清心之人有福矣！因為他們必得見神。"
+  },
+  "DoorofStar": {
+    "mapName": "星之門"
+  },
+  "ScorchingLavaZone": {
+    "mapName": "大焦熱溶岩帶",
+    "mapDescription": "熔火奔湧之地，唯有堅毅者能踏足其境"
+  },
+  "Nibelungen": {
+    "mapName": "尼伯龍根"
+  },
+  "completionScanning": [
+    "正在校驗本機檔案……"
+  ],
+  "completionDownloadPlan": [
+    "需要下載 ${} 個檔案，共 ${}。"
+  ],
+  "completionNothingToDownload": [
+    "本機檔案已經齊全，正在完成更新……"
+  ],
+  "completionInstalling": [
+    "正在安裝更新……"
+  ],
+  "completionUpdateUnavailable": [
+    "暫時無法完成更新，請稍後再試。"
+  ],
+  "completionUpdateFailed": [
+    "更新沒有完成：${}",
+    "重新更新時會接著下載還缺少的部分。"
+  ]
+}
