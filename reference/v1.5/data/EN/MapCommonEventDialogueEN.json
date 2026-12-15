@@ -1,0 +1,1440 @@
+{
+  "MapExploration": {
+    "mapTemplate": [
+      "Entryway",
+      "Dining Room",
+      "Living Room",
+      "\\str[120]'s Room",
+      "My Room",
+      "Master Bedroom",
+      "Wash Area",
+      "Bathroom",
+      "Toilet"
+    ],
+    "saveButton": [
+      "Load",
+      "Save"
+    ]
+  },
+  "changelogScene": {
+    "Announcements": "Announcements",
+    "Changelog": "Changelog",
+    "ReleaseDate": "Release Date",
+    "LastModified": "Last Modified",
+    "UpgradableFrom": "Upgradable From",
+    "NotRecorded": "Not Recorded",
+    "MajorUpdate": "Major Update",
+    "PatchUpdate": "Patch Update",
+    "ReadControls": "Drag / Scroll Wheel to Read · Hover Over or Hold Arrows to Scroll",
+    "NotProvided": "Not provided",
+    "ClickToUpdate": "Click to update"
+  },
+  "languageScene": {
+    "OfficialLanguages": "Official Languages",
+    "FanTranslations": "Fan Translations",
+    "UseLanguage": "Use this language",
+    "InUse": "In use",
+    "ContributeOnGitHub": "Contribute on GitHub",
+    "NoLanguageFound": "Can’t find your language?",
+    "LanguageSystemGuide": [
+      "The game currently supports four official languages: 简体中文, 繁體中文, 日本語 and English.",
+      "On top of that, passionate players from all over the world have brought even more languages to the game.",
+      "A heartfelt thank you to every volunteer for their generous contributions!",
+      "The following player translations are currently available:",
+      "{fanLanguages}"
+    ],
+    "TranslationProgress": "Translation progress",
+    "EntryCount": "{done} / {total} entries",
+    "Calculating": "Calculating…",
+    "NoStatistics": "No statistics available",
+    "Volunteers": "Volunteer translators",
+    "NoVolunteers": "Not recorded yet.",
+    "TranslatorNotes": "Notes from the translators",
+    "ProgressByFile": "Progress by file",
+    "ReadControls": "Choose a language on the left · Drag / scroll to read"
+  },
+  "autoUpdateReminder": {
+    "0": [
+      "The update process will automatically start when you wake up the next day.",
+      "Please make sure your internet connection is stable throughout the process!",
+      "\\w[120]"
+    ],
+    "1": [
+      "Unable to view update log!",
+      "The network connection may have failed!",
+      "\\w[120]"
+    ]
+  },
+  "rpgMapButtonDescription": {
+    "starDoor": "HOME",
+    "option": "CONFIG",
+    "skill": "SKILL",
+    "inventory": "ITEM",
+    "status": "STATUS",
+    "collection": "NEXUS"
+  },
+  "equipmentDescriptionKeyword": {
+    "sentouryoku": "Combat Power",
+    "HP": "Max HP",
+    "HPLimitBreak": "HP Limit Break",
+    "durability": "Durability",
+    "ATK": "Attack",
+    "ATKLimitBreak": "Attack Limit Break",
+    "DEF": "Defense",
+    "MAT": "Magic Power",
+    "MDF": "Magic Resist",
+    "LUK": "Luck",
+    "ASP": "Attack Speed",
+    "CSP": "Cast Speed",
+    "HRG": "Auto Recovery",
+    "SPD": "Move Speed"
+  },
+  "EquipScene": {
+    "operationInstructions": "Click or drag equipment icons to equip or discard.",
+    "discardDescription": "Drag equipment here to discard.",
+    "unequipDescription": "Drag equipment here to unequip and return it to bag."
+  },
+  "CollectionScene": {
+    "itemCollection": "ITEM",
+    "weaponCollection": "WEAPON",
+    "gearCollection": "GEAR",
+    "traceCollection": "TRACE",
+    "lockedObject": "?????",
+    "lockedNotice": [
+      "Data Missing—",
+      "Acquire this item at least once to unlock it."
+    ],
+    "collectionProgress": "Collection Progress: %1 / %2",
+    "acquiredCount": "Times Acquired",
+    "firstAcquiredTime": [
+      "First Acquired:",
+      "Day %1, %2h %3m"
+    ],
+    "obtainableFrom": "Obtainable From:",
+    "quickTipTitle": "Tips:",
+    "allEvents": "All Events",
+    "mainEvents": "Main Events",
+    "sideEvents": "Side Events",
+    "eroEvents": "Ero Events",
+    "readMore": "Read More",
+    "achievementEvents": "Achievements",
+    "unlockTime": "Day %1 · %2",
+    "unlockCondition": "Requirements: ",
+    "howToObtain": "Obtained From: ",
+    "traceControls": "Drag to browse the timeline · Scroll / Pinch to zoom the timeline",
+    "readMoreControls": "Scroll / Swipe up or down to read"
+  },
+  "magicCamera": {
+    "record": "Record Video",
+    "stop": "Stop Recording",
+    "screenshot": "Take Screenshot",
+    "view": "View Files",
+    "starting": "Recording...",
+    "saving": "Saving...",
+    "screenshotting": "Screenshotting...",
+    "failed": "Failed!",
+    "duration": "Recorded {time}"
+  },
+  "gallerySystem": {
+    "startRecall": [
+      "This event's memory log has been unlocked.",
+      "Would you like to relive this memory?"
+    ],
+    "recallButton": [
+      "Recall Event",
+      "Never Mind",
+      "View Compendium"
+    ],
+    "lockedVariation": "Haven't unlocked this variation yet!",
+    "lockedEntry": [
+      "This entry is not available yet.",
+      "Please wait for a future update."
+    ],
+    "placeholder": "Gallery Content Currently Available (More to Come)",
+    "takeBathWithImouto": "Taking a bath with \\str[120]",
+    "Polaroid": "NLCH Polaroid Series"
+  },
+  "AnsuzSystem": {
+    "writeNotLoggedIn": "Player not logged in! Failed to upload Ansuz!",
+    "uploadFailed": "Unable to connect to the server! Failed to upload Ansuz!",
+    "writeLimitReached": "You have reached today's limit for creating Ansuz!",
+    "writeRejected": "Abnormal data! Failed to upload Ansuz!",
+    "rateNotLoggedIn": "Player not logged in! Rating failed!",
+    "rateFailed": "Unable to connect to the server! Rating failed!",
+    "rateLimitReached": "You have reached today's limit for rating Ansuz!",
+    "rateRejected": "You cannot rate your own Ansuz!"
+  },
+  "cheatCodeTutorial": {
+    "0": [
+      "⬆ Long press the avatar frame to call up the cheat code entry window.",
+      "Unlock the corresponding features by entering the correct cheat code!"
+    ]
+  },
+  "UnitINexus": {
+    "bossRespawnCountdown": "%1 will respawn in %2 days!",
+    "bossChallengeAvailable": "%1 has respawned!",
+    "noBossDetected": "No boss with \\ii[20] detected!"
+  },
+  "warehouseIsFull": "Can't store any more items!",
+  "cannotUseItem": "Can't use item now!",
+  "bulkSelectButton": "Click to toggle bulk selection",
+  "usingItem": {
+    "0": [
+      "Took out \\ii[\\v[90]]  ",
+      "what should I do…?"
+    ],
+    "doubleConfirm": [
+      "Use It",
+      "Discard"
+    ],
+    "cannotQuickUse": "This item cannot be added to the quick item wheel",
+    "discardDescription": "Drag items here to discard.",
+    "operationInstructions": [
+      "Drag items that support quick use into the quick item wheel",
+      "to switch between and use them on the map"
+    ],
+    "operationInstructionsForPC": [
+      "(Press F/G to switch, and R to use the item)"
+    ]
+  },
+  "forceGoHome": [
+    "It's getting late... The abyss at night is dangerous,",
+    "I should head home as soon as possible...!"
+  ],
+  "gameAnnouncement": {
+    "0": [
+      "Take a look",
+      "Never mind"
+    ]
+  },
+  "skillOnCooldown": {
+    "0": [
+      "Skill On Cooldown!"
+    ]
+  },
+  "takePhotoOfImouto": {
+    "0": [
+      "\\nl< >\"Hngh! \\str[121]!    \\w[60]",
+      "You're sneaking photos again!\""
+    ]
+  },
+  "sealingScroll": [
+    "No items sealed yet",
+    "Under Seal:"
+  ],
+  "inventoryOverweight": {
+    "weapon": [
+      "Can't carry more weapons!"
+    ],
+    "gear": [
+      "Can't carry more gears!"
+    ]
+  },
+  "Abyss": {
+    "0": [
+      " The Forsaken Eternal Tower "
+    ]
+  },
+  "ElixirCraft": {
+    "0": [
+      " Elixir Craft "
+    ],
+    "1": [
+      " Successfully created Elixir Rubrum! "
+    ]
+  },
+  "gainRedHeart": {
+    "0": [
+      " Heart Blooming "
+    ],
+    "1": [
+      " \\str[120]'s heart just skipped a beat! "
+    ]
+  },
+  "gainWhiteHeart": {
+    "0": [
+      " Overflowing Love "
+    ],
+    "1": [
+      " She was filled up! "
+    ]
+  },
+  "gainGoldenHeart": {
+    "0": [
+      " Golden Lust "
+    ],
+    "1": [
+      " Lost in a sea of gold "
+    ]
+  },
+  "NinjasFate": {
+    "0": [
+      " Ninja's Fate "
+    ],
+    "1": [
+      " Erase oneself, and wield the blade for comrades... "
+    ]
+  },
+  "AbyssPillars": {
+    "0": [
+      " ▓▓▓▓ has perceived your existence "
+    ]
+  },
+  "unlockJackalope": {
+    "0": [
+      " Jackalope "
+    ],
+    "1": [
+      " has appeared in the Abyss! "
+    ]
+  },
+  "unlockWildDragonMilk": {
+    "0": [
+      " Wild Dragon Milk "
+    ],
+    "1": [
+      " has appeared in the vending machine! "
+    ]
+  },    
+  "unlockMystletainn": {
+    "0": [
+      " Mistilteinn "
+    ],
+    "1": [
+      " has appeared in the Abyss! "
+    ]
+  },
+  "unlockTraumaRescueTeam": {
+    "0": [
+      " Trauma Rescue Team "
+    ],
+    "1": [
+      " has appeared in the Abyss! "
+    ]
+  },
+  "unlockAppleFairy": {
+    "0": [
+      " Apple Fairy "
+    ],
+    "1": [
+      " has appeared in the Abyss! "
+    ]
+  },
+  "unlockStrangeTentacle": {
+    "0": [
+      " Strange Tentacle "
+    ],
+    "1": [
+      " has appeared in the Abyss! "
+    ]
+  },
+  "maidBunnyBoss": {
+    "0": [
+      "There's really nothing special up ahead!",
+      "So there's no need to go check it usa!"
+    ],
+    "1": [
+      "Th-there's nothing here, really! D-don't come any closer!",
+      "I-I swear there's absolutely nothing hidden here usa!"
+    ],
+    "2": [
+      "...Usa?",
+      "What's that strange noise?"
+    ],
+    "3": [
+      "...Usa!?",
+      "How did you find this place—!"
+    ],
+    "4": [
+      "...Usa!?",
+      "A human...!!"
+    ],
+    "5": [
+      "Usaaaa, you bastard—                        \\w[45]",
+      "\\{Are you here to steal my carrots!!       \\w[60]\\^"
+    ],
+    "6": [
+      "Usa!? My carrots!!         \\w[45]",
+      "\\{A carrot thief!!         \\w[60]\\^"
+    ]
+  },
+  "noBombFishing": {
+    "0": [
+      "Fishing with bombs is strictly forbidden!",
+      "Do it at your own risk!"
+    ]
+  },
+  "minecartTutorial": [
+    "If the minecart isn't working, ",
+    "try knocking it a few times."
+  ],
+  "nekoTruck": {
+    "0": [
+      "Want to buy \\v[84]?",
+      "It costs \\c[6]\\v[85]\\c[0]yen!"
+    ],
+    "1": [
+      "buy it!",
+      "Never mind…",
+      "Sneakily take it…"
+    ],
+    "10": "There isn't a wide enough lane!",
+    "11": "There are obstacles on the lane!",
+    "12": "The Chariot has been successfully summoned!",
+    "13": "The Chariot cannot be summoned in this area!"
+  },
+  "sela": {
+    "1": [
+      "(Looks like she won't be waking up anytime soon…",
+      "Guess I'll come back later…)"
+    ],
+    "2": [
+      "…Hmm?",
+      "Are we… at the station already?"
+    ],
+    "3": [
+      "Huh? Wait—this isn't the train car?",
+      "It was so warm just a moment ago…"
+    ],
+    "4": [
+      "A campfire… ah…",
+      "So that's why it's so warm."
+    ],
+    "5": [
+      "But… that's strange… Just a moment ago, ",
+      "I was still watching the river of stars outside the window…"
+    ],
+    "6": [
+      "I must've been too mesmerized…",
+      "And ended up missing my stop."
+    ],
+    "7": [
+      "You're asking what a “train” is…?",
+      "Hehe… a “train,” huh—"
+    ],
+    "8": [
+      "It's that clattering, clattering thing that carries everyone,",
+      "shining as it glides through the stars like scattered diamonds~"
+    ],
+    "9": [
+      "Its whistle—",
+      "sounds just like a singing whale, you know?"
+    ],
+    "10": [
+      "Hehe, still don't get it?",
+      "Then let me show you a ticket, maybe that'll help~"
+    ],
+    "11": [
+      "The ticket for the Galactic Train,",
+      "is also very—"
+    ],
+    "12": [
+      "Huh? Huh??",
+      "The ticket… it's gone…"
+    ],
+    "13": [
+      "That ticket with the black vine patterns and",
+      "the strange cross in the middle… it's gone…"
+    ],
+    "14": [
+      "I'm sorry… I can't show you the galaxy after all…",
+      "Looks like I lost my ticket…"
+    ],
+    "15": [
+      "Without it, I can never get back on the train…",
+      "Uuu… Uuu…"
+    ],
+    "16": [
+      "What will I do now…?  I guess I'll just wait here…",
+      "maybe the next train will find me."
+    ],
+    "17": [
+      "And also… I'm sorry…",
+      "the fire here is just too warm…"
+    ],
+    "18": [
+      "Once I sit down, the drowsiness washes over me…",
+      "like the tide… sweeping me away…"
+    ],
+    "19": [
+      "(this person…",
+      "actually fell asleep!)"
+    ],
+    "20": [
+      "It really is warm here.",
+      "But… it's different from sunlight."
+    ],
+    "21": [
+      "Sunlight is the warmth of the “outside.”",
+      "A campfire… is the warmth of the “journey.”"
+    ],
+    "22": [
+      "…Hmm?",
+      "Is the train coming to pick me up?"
+    ],
+    "23": [
+      "Huh? Oh,",
+      "it's you again, adventurer!"
+    ],
+    "24": [
+      "I was just talking to you earlier…",
+      "but it feels like such a long time has passed since then…"
+    ],
+    "25": [
+      "“Do I remember where I lost the ticket”…?",
+      "Hmm… not really… it's all a blur now…"
+    ],
+    "26": [
+      "It's not heavy like the coins in this world…",
+      "It's light—lighter than a swan's feather~"
+    ],
+    "27": [
+      "Its color looks like a ‘sleeping lake' frozen inside it,",
+      "and if you hold it to the light, you can see stardust flowing within~"
+    ],
+    "28": [
+      "It might have…",
+      "fallen anywhere…"
+    ],
+    "29": [
+      "Maybe in a field full of blue sage,",
+      "or taken by a fearless fox back to its den,"
+    ],
+    "30": [
+      "or perhaps… it turned into the first drop of morning dew,",
+      "hanging from someone's window ledge."
+    ],
+    "31": [
+      "(Is this… a riddle?",
+      "I have no idea what she's talking about…)"
+    ],
+    "32": [
+      "I'm sorry… the only thing I can recall,",
+      "are these… faint, hazy images…"
+    ],
+    "33": [
+      "Here... this is for you...",
+      "I used to love reading this back on the train too..."
+    ],
+    "34": [
+      "It's filled with lots of... interesting notes...",
+      "I think it might be useful for you as well, adventurer..."
+    ],
+    "35": [
+      "(She's focused on her drawing...",
+      "Better not disturb her…)"
+    ],
+    "36": [
+      "(I'm a bit curious...",
+      "What is she drawing…?)"
+    ],
+    "37": [
+      "(Wait... ",
+      "what's that!?)"
+    ],
+    "38": [
+      "(I think I just saw...",
+      "something I definitely shouldn't have seen…)"
+    ]
+  },
+  "PhilosophersFragment": {
+    "title": [
+      "Philosopher's Fragment"
+    ],
+    "description12": [
+      "A special shard obtained from the Ruler",
+      "If various shards can be collected",
+      "it might help improve ${}'s condition"
+    ],
+    "description48": [
+      "A special shard obtained from the Demon Sword Mistilteinn",
+      "If various shards can be collected",
+      "it might help improve ${}'s condition"
+    ],
+    "description50": [
+      "A special shard obtained from the Red Beast",
+      "If various shards can be collected",
+      "it might help improve ${}'s condition"
+    ],
+    "description56": [
+      "A special shard obtained from the Maid Bunny",
+      "If various shards can be collected",
+      "it might help improve ${}'s condition"
+    ],
+    "description73": [
+      "A special shard obtained from the Guardian Golem",
+      "If various shards can be collected",
+      "it might help improve ${}'s condition"
+    ]
+  },
+  "imoutoAhoge": {
+    "0": [
+      "Accidentally pulled out \\str[120]'s ahoge."
+    ],
+    "1": [
+      "She didn't seem to notice anything unusual, ",
+      "and it grew back quickly.",
+      "...Could this be some kind of renewable resource?"
+    ],
+    "2": [
+      "\\nl< >\"...What's wrong, \\str[121]?",
+      "You look really serious.\""
+    ],
+    "3": [
+      "Since it seems complicated, ",
+      "I'd better not think too deeply about it."
+    ],
+    "4": [
+      "Better not touch it again..."
+    ],
+    "5": [
+      "\\nl< >\"...My head feels a bit itchy.   \\w[30]",
+      "Did you do something, \\str[121]?\""
+    ],
+    "6": [
+      "\"I-I didn't do anything… I mean it!\""
+    ]
+  },
+  "cookingSystem": {
+    "0": [
+      "\\ii[\\v[85]] is ready. What should I do?"
+    ],
+    "1": [
+      "Swap it",
+      "Remove it"
+    ],
+    "2": [
+      "Still picking ingredients!!"
+    ],
+    "3": [
+      "I need to pick at least one more ingredient..."
+    ]
+  },
+  "inventoryExpansion": {
+    "0": [
+      "It seems like using \\ii[312]",
+      "can expand the backpack capacity..."
+    ],
+    "1": [
+      "Expand weapon slots",
+      "Expand gear slots",
+      "Never mind"
+    ],
+    "2": [
+      "The quantity of \\ii[312]",
+      "seems insufficient..."
+    ]
+  },
+  "loadingEasterEgg": {
+    "0": [
+      "\\nl< >\"Hamburg steak is the most delicious food.\"  \\w[180] \\^"
+    ],
+    "1": [
+      "\\nl< >\"\\str[121] will surely bring back ",
+      "a mountain of meat for his \\str[120]...\"   \\w[360] \\^"
+    ],
+    "2": [
+      "My sister seems to be saying something..."
+    ],
+    "3": [
+      "\\nl< >\"But green peppers are the enemy.   \\w[120]",
+      "\\str[121], you have to eat them all…       \\w[120]",
+      "Go defeat the green enemy~!\"               \\w[120]\\^"
+    ],
+    "4": [
+      "\\nl< >\"Ah, you're awake…     \\w[60]",
+      "\\str[121], did you sleep well?\""
+    ],
+    "5": [
+      "\"Not really… By the way, ",
+      "I've been hearing some strange sounds ",
+      "for a while now…\""
+    ],
+    "6": [
+      "\\nl< >\"Eh hehe, that was my    \\w[60]",
+      "special bedtime help for you, \\str[121]!\""
+    ],
+    "7": [
+      "\\nl< >\"My sister is so cute...               \\w[120]",
+      "She's my favorite girl in the whole world...  \\w[210]",
+      "My sister is————                              \\w[150]\\^"
+    ],
+    "8": [
+      "My sister seems to be saying something..."
+    ],
+    "9": [
+      "\\nl< >\"Ah, \\str[121]! Good evening—!\""
+    ],
+    "10": [
+      "\\nl< >\"Um... Did you hear everything I just said?\""
+    ],
+    "11": [
+      "\\nl< >\"\\str[121], your sleeping face ",
+      "was so funny just now~\""
+    ],
+    "12": [
+      "\\nl< >\"It's rare to see you dozing off~\""
+    ]
+  },
+  "rubberDuck": {
+    "0": [
+      "A lonely rubber duck ",
+      "floats on the water..."
+    ],
+    "1": [
+      "Pick it up",
+      "Leave it be"
+    ],
+    "2": [
+      "Did someone throw this away?",
+      "Looks a bit sad, huh…"
+    ],
+    "3": [
+      "Come to think of it…",
+      "I got washed down from upstream too..."
+    ],
+    "4": [
+      "If I take this home...",
+      "Would my sister be happy?"
+    ],
+    "5": [
+      "But it seems a bit dirty,",
+      "so maybe I should just leave it..."
+    ]
+  },
+  "drowning": {
+    "0": [
+      "Ahhh... that was close... ",
+      "I slipped from the riverbank and almost drowned!"
+    ]
+  },
+  "mecha": {
+    "0": [
+      "A strange mech, long covered in dust, stands here...",
+      "It doesn't respond even when touched."
+    ],
+    "1": [
+      "Huh...?",
+      "Something's here?"
+    ],
+    "2": [
+      "A fallen part?",
+      "Looks like it could still be activated..."
+    ]
+  },
+  "erohon": {
+    "0": [
+      "(There are still people or monsters nearby...",
+      "better not take out this book.)"
+    ]
+  },
+  "ninja": {
+    "0": [
+      "I can't believe there's a man-made secret room in a place like this.",
+      "Who could've built it…?"
+    ],
+    "1": [
+      "Whoa…!?",
+      "There's even a girl passed out here…"
+    ],
+    "2": [
+      "Now that I think about it, I've been hearing weird rumbling noises…",
+      "Was it her stomach making those sounds…?"
+    ],
+    "3": [
+      "Ugh…",
+      "So hungry…"
+    ],
+    "4": [
+      "…………",
+      "Is she so hungry she's barely conscious…?"
+    ],
+    "5": [
+      "There's a campfire here, perfect.",
+      "I'll cook her something to eat!"
+    ],
+    "6": [
+      "Should I just use \\ii[\\v[90]]     ",
+      "and whip up something simple?"
+    ],
+    "7": [
+      "Let's do it!",
+      "…Never mind."
+    ],
+    "8": [
+      "Hmm… Maybe I should swap in",
+      "better ingredients…"
+    ],
+    "9": [
+      "Hey~ I made some hot food for you!",
+      "Do you think you can eat?"
+    ],
+    "10": [
+      "Sniff sniff… sniff sniff…",
+      "That smell… is it food?"
+    ],
+    "11": [
+      "The smell of food!!"
+    ],
+    "12": [
+      "\\{Alright, I'm digging in!!"
+    ],
+    "13": [
+      "You… you little…",
+      "I made that, you know…"
+    ],
+    "14": [
+      "(She finished it in just a few bites…",
+      "She really must've been starving…)"
+    ],
+    "15": [
+      "Munch munch… You totally saved me!",
+      "I haven't eaten in days… munch munch…"
+    ],
+    "16": [
+      "I thought I was gonna turn into some hungry ghost",
+      "haunting this dungeon… Grrrr…"
+    ],
+    "17": [
+      "Hey… just eat a bit slower… By the way,",
+      "why are you here alone in a place like this?"
+    ],
+    "18": [
+      "Ah! So—!",
+      "I was seriously working on my mission, okay!"
+    ],
+    "19": [
+      "I wanted to search for the hidden treasure in this area,",
+      "so I dug out a secret room in a secluded spot!"
+    ],
+    "20": [
+      "But then… munch munch.",
+      "After I got in, the entrance got blocked by a tombstone!"
+    ],
+    "21": [
+      "Ugh, I totally didn't expect that,",
+      "so my rations ran out super fast… and then…"
+    ],
+    "22": [
+      "A ninja running into a mess like this…",
+      "I can't face the organization now…"
+    ],
+    "23": [
+      "Huh… huh? But why'd you even",
+      "dig a secret room in the first place…"
+    ],
+    "24": [
+      "Because that treasure doesn't always show up,",
+      "so I had to be ready for a long stay… munch munch."
+    ],
+    "25": [
+      "Plus, I can't let anyone else know about this,",
+      "this is a super secret mission directly from the boss!"
+    ],
+    "26": [
+      "If anyone else finds out…",
+      "what do you think'll happen…"
+    ],
+    "27": [
+      "Of course, I'd have to quietly take care of them…",
+      "otherwise, I'd be a failed ninja… munch munch."
+    ],
+    "28": [
+      "…Wait, what?!",
+      "I totally just leaked intel!"
+    ],
+    "29": [
+      "Um… I promise I won't say anything…",
+      "so, uh…"
+    ],
+    "30": [
+      "…Huh!?"
+    ],
+    "31": [
+      "I can't believe I messed up this badly again…",
+      "Ugh… even if you did save me…"
+    ],
+    "32": [
+      "W-wait a sec!",
+      "You're gonna kill me just for that!?"
+    ],
+    "33": [
+      "That's what being a ninja is all about…",
+      "You gotta fight to survive…"
+    ],
+    "34": [
+      "I mean, I don't really wanna hurt you, either,",
+      "but I still owe you a meal…"
+    ],
+    "35": [
+      "I-if that's how it is—",
+      "\\^"
+    ],
+    "36": [
+      "Then there's only one answer—",
+      "You have to become a ninja, too!"
+    ],
+    "37": [
+      "If you join our group,",
+      "there's no reason for us to fight each other!"
+    ],
+    "38": [
+      "W-wait a second!",
+      "I don't really have a choice here, do I!?"
+    ],
+    "39": [
+      "It's fine,",
+      "I'll be gentle…"
+    ],
+    "40": [
+      "…Wah!?",
+      "Stay away from me!!"
+    ],
+    "41": [
+      "You really do have a knack for this ninja stuff…!",
+      "You learned it all with just a bit of practice!"
+    ],
+    "42": [
+      "Now,",
+      "you're one of us, too!"
+    ],
+    "43": [
+      "But I'll have to wait until my mission's done",
+      "before I can introduce you to the boss!"
+    ],
+    "44": [
+      "At this point,",
+      "nothing really matters anymore…"
+    ]
+  },
+  "TraumaRescueTeam": {
+    "FirstRescue": {
+      "0": [
+        "………………?",
+        "An unfamiliar ceiling…"
+      ],
+      "1": [
+        "Onee-chan!",
+        "I think he just moved!"
+      ],
+      "2": [
+        "Easy now,",
+        "he might just not be quite dead yet."
+      ],
+      "3": [
+        "Looks like he's still alive!",
+        "—So, are we still going to save him?"
+      ],
+      "4": [
+        "Of course we are.",
+        "We finally found ourselves a patient."
+      ],
+      "5": [
+        "Yaaay! This time, ",
+        "we'll really impress the Head Nurse!"
+      ],
+      "6": [
+        "Can you hear me?",
+        "You're in the infirmary."
+      ],
+      "7": [
+        "You were badly injured,",
+        "but don't worry."
+      ],
+      "8": [
+        "Now that you're in our care,",
+        "we'll see this through to the very end."
+      ],
+      "9": [
+        "That's right! We'll treat you till your last breath!",
+        "That's end-of-life care!"
+      ],
+      "9.1": [
+        "That's not what 'end-of-life care' means,",
+        "that's for patients who are dying—"
+      ],
+      "10": [
+        "Ooh, he's talking~",
+        "But I can't make out a single word~"
+      ],
+      "11": [
+        "Even his speech seems to be impaired.",
+        "What a poor patient—"
+      ],
+      "12": [
+        "(I-I'm just…",
+        "too weak to talk…)"
+      ],
+      "13": [
+        "No time to waste,",
+        "let's start treatment right away!"
+      ],
+      "14": [
+        "But the Head Nurse won't let us use the defibrillator,",
+        "so how are we supposed to treat him now?"
+      ],
+      "15": [
+        "Hehe~ Before the Head Nurse left,",
+        "I made sure to hide this away—"
+      ],
+      "16": [
+        "That's my Onee-chan~!",
+        "You even kept it from the Head Nurse!"
+      ],
+      "17": [
+        "—Catch.",
+        "Prepare to begin the operation."
+      ],
+      "18": [
+        "(N-No way…",
+        "Are they going to—?!)"
+      ],
+      "19": [
+        "—Roger that~",
+        "Beginning the operation~!"
+      ],
+      "20": [
+        "GAAAAAAAH",
+        "AAAAAAAH~!!"
+      ],
+      "21": [
+        "He moved! He moved—!",
+        "Onee-chan, the operation was a huge success!"
+      ],
+      "22": [
+        "Mm-hmm.",
+        "His speech seems to be back to normal too."
+      ],
+      "23": [
+        "Congratulations, dear guest~",
+        "\\iw[40] didn't take you for a bad person."
+      ],
+      "24": [
+        "If you were a bad person, that last hit",
+        "probably would have killed you for real."
+      ],
+      "25": [
+        "Good kids get their ouchies chased away~",
+        "Bad kids get a good whacking!"
+      ],
+      "26": [
+        "Saving that rabbit really was a good idea.",
+        "She had so many fun things on her~!"
+      ],
+      "27": [
+        "Ahem, enough out of you—",
+        "We're still attending to our guest."
+      ],
+      "28": [
+        "Hmph~",
+        "You're the one who hid the hammer, Onee-chan…"
+      ],
+      "29": [
+        "When the Head Nurse is away,",
+        "you do as your Onee-chan says, remember?"
+      ],
+      "30": [
+        "Ahem, do excuse us—",
+        "We're the Trauma Rescue Team."
+      ],
+      "31": [
+        "This may be a separate dimension,",
+        "but we provide ongoing rescue services to our contracted clients—"
+      ],
+      "32": [
+        "The Head Nurse, who normally runs things, is away on business.",
+        "So if you have any questions, feel free to ask me."
+      ]
+    },
+    "SecondVisit": {
+      "1": [
+        "Couldn't you have waited before kicking him?",
+        "I didn't even get to ask if he wanted a contract!"
+      ],
+      "2": [
+        "You're the one who said it was time he went back to his own world!",
+        "How is it my fault for sending him back?!"
+      ],
+      "3": [
+        "I meant for our guest to jump down himself!",
+        "He can walk, you know! Did you really have to kick him?!"
+      ],
+      "4": [
+        "Then why didn't you ask him sooner, Onee-chan?",
+        "Onii-san couldn't walk when he was still in bed!"
+      ],
+      "5": [
+        "Intervene",
+        "Stay out of it"
+      ],
+      "6": [
+        "…Please leave, dear guest!",
+        "We're closed right now!"
+      ],
+      "7": [
+        "That's right!",
+        "These are private business hours for me and Onee-chan!!"
+      ],
+      "8": [
+        "…Huh? Onii-san?",
+        "Onee-chan! The Onii-san I kicked down is back!"
+      ],
+      "9": [
+        "…Now that I look closely, it really is you.",
+        "You actually managed to find your way back here?"
+      ],
+      "10": [
+        "…How strange.",
+        "How did you get back without a contract?"
+      ],
+      "11": [
+        "Who cares about that little detail?",
+        "Onii-san's back, so that means I win, right?"
+      ],
+      "12": [
+        "That's a completely separate matter!",
+        "Your Onee-chan is still angry with you for acting on your own!"
+      ],
+      "13": [
+        "You just wanted to use the chance to sign up a new client anyway!",
+        "Just have Onii-san sign now, and everyone's happy!"
+      ],
+      "14": [
+        "W-What kind of way is that to put it?!",
+        "You're making us sound like some shady business!"
+      ],
+      "15": [
+        "Hmph~",
+        "You worry too much about little things like that, Onee-chan!"
+      ],
+      "16": [
+        "Hey, hey, Onii-san~",
+        "You think Onee-chan's cute too, don't you~?"
+      ],
+      "17": [
+        "Well, I'm even cuter than Onee-chan!",
+        "So sign a contract with me, Onii-san~!"
+      ],
+      "18": [
+        "Whenever you're in danger,",
+        "I'll rush right over to save you~!"
+      ],
+      "19": [
+        "W-Wait! What are you saying?!",
+        "Don't try to win over clients in such a strange way!"
+      ],
+      "20": [
+        "Ehh~? But the Head Nurse said",
+        "we should be nice to our guests~!"
+      ],
+      "21": [
+        "Being nice and tricking people are two different things!",
+        "You haven't even explained what the contract covers!"
+      ],
+      "22": [
+        "I'll leave all that to you, Onee-chan~",
+        "You're the best at talking about complicated stuff, aren't you?"
+      ],
+      "23": [
+        "…Ahem.",
+        "In that case, allow your Onee-chan to give a proper explanation."
+      ],
+      "24": [
+        "As you probably already know, dear guest,",
+        "we're the Trauma Rescue Team, and we provide emergency rescue services."
+      ],
+      "25": [
+        "Once you sign a contract with us,",
+        "you can call on us for help whenever your life is in danger."
+      ],
+      "26": [
+        "We do have our limits, though.",
+        "Whether we can save you depends on the circumstances."
+      ],
+      "27": [
+        "Interdimensional teleportation isn't completely reliable,",
+        "so sometimes we may not reach you in time."
+      ],
+      "28": [
+        "In other words~",
+        "Don't go collapsing in weird places, Onii-san!"
+      ],
+      "29": [
+        "…Why do you make it sound like",
+        "our guest is bound to get himself killed on purpose?"
+      ],
+      "30": [
+        "Well, he got here last time by getting run over!",
+        "Maybe he likes how it feels~!"
+      ],
+      "31": [
+        "…I doubt anyone would enjoy that.",
+        "No normal person, at least."
+      ],
+      "32": [
+        "A-Anyway!",
+        "Once you sign a contract, you'll have our protection."
+      ],
+      "33": [
+        "So, dear guest~",
+        "Would you like to sign a contract with me?"
+      ],
+      "34": [
+        "Hey! You're trying to get ahead of me again, Onee-chan!",
+        "I asked Onii-san first!"
+      ],
+      "35": [
+        "Onii-san~!",
+        "Pick me! Pick me~!"
+      ],
+      "36": [
+        "…Stop pestering our guest!",
+        "This is something he should decide for himself!"
+      ],
+      "37": [
+        "Hmph! You always say that!",
+        "You just want the Head Nurse to praise you!"
+      ],
+      "38": [
+        "You have some nerve! Don't think I don't know",
+        "you pried the cabinet open last night! ",
+        "Wanted to play with the defibrillator again, ",
+        "did you?!"
+      ],
+      "38.1": [
+        "(W-Wait, the way this is going…",
+        "Am I about to get…?)"
+      ],
+      "39": [
+        "NNNNNNNNN",
+        "NNNNNN—!!"
+      ],
+      "40": [
+        "Older sister!",
+        "Younger sister!"
+      ],
+      "40.1": [
+        "A contract! I'll sign a contract—!",
+        "So stop pulling, GUOOOOOAAAAAH—!"
+      ],
+      "41": [
+        "What a wise choice~",
+        "You certainly have a good eye for people, dear guest~!"
+      ],
+      "42": [
+        "Whaaaat—?!",
+        "Why Onee-chan?! I'm the cuter one!"
+      ],
+      "43": [
+        "Hehe~",
+        "It seems our guest prefers a dependable older sister~!"
+      ],
+      "44": [
+        "No, he doesn't!",
+        "You must have tricked Onii-san, Onee-chan!"
+      ],
+      "46": [
+        "Yaaay—!",
+        "I knew you liked me best, Onii-san~!"
+      ],
+      "47": [
+        "Hehe~ See that, Onee-chan?",
+        "That's the power of being cute~!"
+      ],
+      "48": [
+        "…Dear guest.",
+        "Have you really thought this through?"
+      ],
+      "49": [
+        "She likes to use the defibrillator as a toy,",
+        "you know. She's quite a handful."
+      ],
+      "50": [
+        "Hey—! That's so mean, Onee-chan!",
+        "You're bad-mouthing me!"
+      ],
+      "51": [
+        "You're the one who won't let me say anything bad about you,",
+        "so aren't you the worst one, Onee-chan?!"
+      ]
+    },
+    "NurseMio": {
+      "1": [
+        "Hello, dear guest.",
+        "Is there anything you would like to ask?"
+      ],
+      "1.1": [
+        "Where am I?",
+        "Why am I here?"
+      ],
+      "2": [
+        "This is a place where fragments of countless parallel worlds drift together.",
+        "Our infirmary is one of them."
+      ],
+      "3": [
+        "As long as our contract is in effect on you,",
+        "you can be guided here."
+      ],
+      "4": [
+        "We found you unconscious outside and brought you in.",
+        "I assume the contract led you here."
+      ],
+      "5": [
+        "…A contract?",
+        "All I remember is getting hit by a vehicle."
+      ],
+      "6": [
+        "W-Whaaat…?!",
+        "You mean you never signed a contract, dear guest?"
+      ],
+      "7": [
+        "…Perhaps there was some interference",
+        "from another contracted client in your world."
+      ],
+      "8": [
+        "We were just about to set out to rescue that client,",
+        "but we suddenly lost contact."
+      ],
+      "9": [
+        "The Head Nurse went out",
+        "to investigate what happened."
+      ],
+      "10": [
+        "Sounds complicated…",
+        "So how do I get out of here?"
+      ],
+      "11": [
+        "Ah, yes. Now that you're awake,",
+        "it's time you returned to your own world."
+      ],
+      "12": [
+        "Leaving this place is very simple.",
+        "Please come over here—"
+      ],
+      "13": [
+        "—Simple, right?",
+        "All you have to do is jump down from here."
+      ],
+      "14": [
+        "Onee-chan…",
+        "I don't think Onii-san heard a word we said."
+      ],
+      "15": [
+        "The idiot who calls someone else an idiot is the real idiot!",
+        "Big dummy! Big dummy!"
+      ],
+      "16": [
+        "If you want to know more about this world,",
+        "wait until the Head Nurse returns."
+      ],
+      "17": [
+        "Now that we've made a contract,",
+        "we'll keep you safe."
+      ]
+    },
+    "NurseAsaba": {
+      "1": [
+        "Onee-chan's a dummy…",
+        "She's the one who doesn't listen…"
+      ],
+      "2": [
+        "…Oh, Onii-san.",
+        "You saw it too, right? Onee-chan was the one who hid the hammer!"
+      ],
+      "3": [
+        "She won't listen to the Head Nurse, but I have to do everything she says…",
+        "You think Onee-chan's being unfair too, right, Onii-san?"
+      ],
+      "4": [
+        "Yes",
+        "No"
+      ],
+      "5": [
+        "Exactly! When the Head Nurse gets back,",
+        "I'm telling her everything!"
+      ],
+      "6": [
+        "Hmph… You're taking Onee-chan's side too, Onii-san.",
+        "I'm not talking to either of you anymore."
+      ],
+      "7": [
+        "Onee-chan, you dummy…!",
+        "This wouldn't have happened if you'd explained it first!"
+      ],
+      "8": [
+        "Don't tell the Head Nurse",
+        "I took the defibrillator without asking, okay?!"
+      ],
+      "9": [
+        "If you bring me some fun things,",
+        "I might tell you Onee-chan's secrets…"
+      ]
+    },
+    "anatomicalModel": [
+      "………………A model human skeleton",
+      "But it feels like it's been staring at me"
+    ],
+    "storageCabinet": [
+      "………………It won't open",
+      "It's securely locked"
+    ],
+    "headNurseDoodle": [
+      "This is probably the Head Nurse they were talking about",
+      "Looking after those two little troublemakers must be exhausting…"
+    ],
+    "messageLetter": [
+      "To you two:",
+      "",
+      "I'll only be away for a few days.",
+      "Don't turn the infirmary upside down while I'm gone.",
+      "",
+      "Your duties are simple:",
+      "Change the bedsheets, organize the cabinets, and water the flowers.",
+      "I've already taught you how to do all that.",
+      "Remember, water the flowers, not the bedsheets.",
+      "",
+      "Do not open the medicine cabinet.",
+      "Do not touch my medical equipment.",
+      "Especially the defibrillator.",
+      "",
+      "Let me make this perfectly clear.",
+      "It is NOT for waking people up.",
+      "Nor is it a toy for testing who's more energetic.",
+      "",
+      "If anything strange drifts in from outside again,",
+      "leave it alone until I get back.",
+      "If it's a human, just let them rest quietly.",
+      "",
+      "No response does NOT mean you should increase the voltage.",
+      "And it certainly doesn't mean you should try again.",
+      "",
+      "Also, about that nurse uniform on the chair.",
+      "",
+      "I know you bought it to replace the one you ruined.",
+      "I appreciate the thought, really.",
+      "",
+      "But… didn't you buy a size that's too big?",
+      "It fits perfectly around the waist, but that one part…",
+      "…N-Never mind! It must be the design!",
+      "",
+      "…I-It's not like it bothers me that much!",
+      "It's just that this outfit is designed so strangely!",
+      "",
+      "A-Anyway!",
+      "I absolutely refuse to work in an outfit like that!",
+      "",
+      "Get rid of it before I come back!",
+      "",
+      "And don't you dare stuff padding into the chest without my permission!",
+      "",
+      "Anyway, behave yourselves while I'm gone.",
+      "If you're good, I'll bring back some treats.",
+      "",
+      "— Your loving Head Nurse",
+      "\\py[300]",
+      "P.S.",
+      "The skeleton model in the hallway was store-bought.",
+      "Stop scaring people by telling them it was the last patient who misbehaved."
+    ]
+  }
+}

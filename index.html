@@ -1,40 +1,201 @@
 <!doctype html>
-<html lang="en">
+<html lang="th">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#17241f">
-    <title>RPGM - Meadow's Edge</title>
+    <meta name="theme-color" content="#101914">
+    <meta name="description" content="MOSSFIRE — The First Lantern. A small fantasy RPG adventure in Mosslight Hollow.">
+    <title>MOSSFIRE — The First Lantern</title>
     <link rel="stylesheet" href="./styles.css">
   </head>
   <body>
-    <main class="game">
-      <header class="game__header">
-        <div>
-          <p class="eyebrow">A tiny adventure</p>
-          <h1>Meadow's Edge</h1>
-        </div>
-        <div class="status" aria-label="Party status">
-          <span class="status__name">Traveler</span>
-          <span class="status__hp">HP <strong>24</strong> / 24</span>
-          <span class="status__gold"><strong>12</strong> G</span>
+    <main class="game-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Mossfire home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M20 4c2.5 6.2 7.9 9.8 7.9 16.3A7.9 7.9 0 1 1 12.1 20.3C12.1 13.8 17.5 10.2 20 4Z" fill="currentColor"/>
+              <path d="M20 17c1.4 2.2 3.9 4.3 3.9 7.5a3.9 3.9 0 1 1-7.8 0c0-3.2 2.5-5.3 3.9-7.5Z" fill="#f8edcf"/>
+              <path d="M8 32c3.4-2.2 7.4-3.3 12-3.3S28.6 29.8 32 32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand__copy">
+            <span class="brand__eyebrow">A SMALL FANTASY RPG</span>
+            <strong>MOSSFIRE</strong>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <span class="chapter-pill"><span class="chapter-pill__dot"></span> บทนำ <span>·</span> แสงดวงแรก</span>
+          <button class="button button--quiet" id="save-button" type="button" aria-label="บันทึกเกม">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h10l3 3v11H3V3h1Zm2 0v5h8V3M6 17v-6h8v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <span>บันทึก</span>
+          </button>
         </div>
       </header>
 
-      <section class="screen" aria-label="Game screen">
-        <canvas
-          id="game-canvas"
-          width="640"
-          height="384"
-          aria-label="Meadow's Edge. Use the arrow keys or WASD to move."
-        >
-          Your browser does not support the canvas element.
-        </canvas>
+      <section class="game-layout" id="top" aria-label="เกม Mossfire">
+        <div class="adventure-column">
+          <div class="screen-heading">
+            <div class="screen-heading__location">
+              <span class="live-indicator" aria-hidden="true"></span>
+              <span id="world-name">มอสไลต์โฮลโลว์</span>
+              <span class="screen-heading__divider">/</span>
+              <span class="screen-heading__muted" id="world-subtitle">ชุมชนชายป่า</span>
+            </div>
+            <span class="screen-heading__coords" id="location-label">แสงกำลังรออยู่</span>
+          </div>
+
+          <div class="screen-frame">
+            <div class="world-screen" id="world-screen">
+              <canvas id="game-canvas" width="768" height="480" aria-label="แผนที่มอสไลต์โฮลโลว์ ใช้ปุ่มลูกศรหรือ WASD เพื่อเดิน">
+                เบราว์เซอร์นี้ไม่รองรับ canvas
+              </canvas>
+
+              <section class="title-screen" id="title-screen" aria-labelledby="title-heading">
+                <div class="title-screen__content">
+                  <p class="eyebrow"><span class="eyebrow__line"></span> บทที่หนึ่ง · ป่าที่ลืมแสง</p>
+                  <h1 id="title-heading">แสงดวงแรก</h1>
+                  <p class="title-screen__lead">เปลวไฟของศาลเจ้าเก่ากำลังจะดับ<br>และป่าทั้งผืนกำลังรอให้ใครสักคนจุดมันขึ้นมาอีกครั้ง</p>
+                  <button class="button button--primary" id="begin-button" type="button">
+                    <span>เริ่มการเดินทาง</span>
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                  <p class="title-screen__hint">เดินสำรวจ · พบผู้คน · คืนแสงให้ศาลเจ้า</p>
+                </div>
+                <div class="title-screen__seal" aria-hidden="true">
+                  <span class="seal__ring"></span>
+                  <span class="seal__spark">✦</span>
+                  <span class="seal__leaf seal__leaf--one">⌁</span>
+                  <span class="seal__leaf seal__leaf--two">⌁</span>
+                </div>
+                <span class="title-screen__chapter">PROLOGUE <span>01 / 04</span></span>
+              </section>
+
+              <section class="dialogue-panel" id="dialogue-panel" aria-live="polite" hidden>
+                <div class="dialogue-panel__portrait" id="dialogue-portrait" aria-hidden="true">M</div>
+                <div class="dialogue-panel__body">
+                  <div class="dialogue-panel__topline">
+                    <span class="dialogue-panel__speaker" id="dialogue-speaker">มีรา</span>
+                    <span class="dialogue-panel__role" id="dialogue-role">ผู้ดูแลแสง</span>
+                  </div>
+                  <p id="dialogue-text"></p>
+                </div>
+                <button class="dialogue-panel__continue" id="dialogue-continue" type="button" aria-label="อ่านต่อ">
+                  <span>อ่านต่อ</span><span class="continue-arrow">↵</span>
+                </button>
+              </section>
+
+              <section class="battle-overlay" id="battle-overlay" aria-label="ต่อสู้กับภูตหลงทาง" hidden>
+                <div class="battle-card">
+                  <div class="battle-card__header">
+                    <div>
+                      <p class="battle-card__eyebrow">ศัตรู · เงาพงไพร</p>
+                      <h2>ภูตหลงทาง</h2>
+                    </div>
+                    <div class="battle-monster" aria-hidden="true">
+                      <span class="battle-monster__glow"></span>
+                      <span class="battle-monster__body"></span>
+                      <span class="battle-monster__eye battle-monster__eye--left"></span>
+                      <span class="battle-monster__eye battle-monster__eye--right"></span>
+                    </div>
+                  </div>
+                  <div class="battle-meter">
+                    <div class="battle-meter__label"><span>พลังภูต</span><span id="enemy-hp-text">18 / 18</span></div>
+                    <div class="meter"><span class="meter__fill meter__fill--enemy" id="enemy-hp-bar"></span></div>
+                  </div>
+                  <p class="battle-log" id="battle-log" aria-live="polite">เลือกการกระทำของคุณ</p>
+                  <div class="battle-actions" aria-label="เลือกการต่อสู้">
+                    <button class="battle-action" type="button" data-battle-action="attack"><span class="battle-action__icon">⚔</span><span><strong>โจมตี</strong><small>โจมตีด้วยดาบ</small></span><kbd>1</kbd></button>
+                    <button class="battle-action" type="button" data-battle-action="guard"><span class="battle-action__icon">◈</span><span><strong>ป้องกัน</strong><small>ลดความเสียหาย</small></span><kbd>2</kbd></button>
+                    <button class="battle-action" type="button" data-battle-action="potion"><span class="battle-action__icon">✚</span><span><strong>ใช้ยา</strong><small>ฟื้นพลังชีวิต</small></span><kbd>3</kbd></button>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+
+          <div class="touch-controls" aria-label="ปุ่มควบคุมบนหน้าจอ">
+            <div class="touch-pad" aria-label="ปุ่มเดิน">
+              <button class="touch-key touch-key--up" type="button" data-direction="up" aria-label="เดินขึ้น">↑</button>
+              <button class="touch-key touch-key--left" type="button" data-direction="left" aria-label="เดินซ้าย">←</button>
+              <button class="touch-key touch-key--down" type="button" data-direction="down" aria-label="เดินลง">↓</button>
+              <button class="touch-key touch-key--right" type="button" data-direction="right" aria-label="เดินขวา">→</button>
+            </div>
+            <button class="touch-interact" id="touch-interact" type="button"><span>✦</span> โต้ตอบ</button>
+          </div>
+
+          <div class="screen-caption">
+            <p><span class="caption-dot"></span> กำลังสำรวจ <strong id="area-caption">มอสไลต์โฮลโลว์</strong></p>
+            <span class="screen-caption__right">แสงยังไม่หายไปทั้งหมด</span>
+          </div>
+        </div>
+
+        <aside class="sidebar" aria-label="สถานะการผจญภัย">
+          <section class="panel status-panel">
+            <div class="panel-heading">
+              <span class="panel-heading__icon panel-heading__icon--person">✧</span>
+              <div><p class="panel-eyebrow">ผู้ถือแสง</p><h2>นักเดินทาง</h2></div>
+              <span class="status-badge">Lv. 01</span>
+            </div>
+            <div class="health-row"><span>พลังชีวิต</span><strong id="hp-text">24 <small>/ 24</small></strong></div>
+            <div class="meter meter--health"><span class="meter__fill meter__fill--health" id="hp-bar"></span></div>
+            <div class="inventory-strip">
+              <div class="inventory-item"><span class="inventory-item__icon inventory-item__icon--potion">✚</span><span>ยาฟื้นพลัง</span><strong id="potion-count">2</strong></div>
+              <div class="inventory-item"><span class="inventory-item__icon inventory-item__icon--coin">◉</span><span>เหรียญ</span><strong id="gold-count">12</strong></div>
+            </div>
+          </section>
+
+          <section class="panel quest-panel" aria-live="polite">
+            <div class="quest-panel__topline">
+              <span class="panel-eyebrow">ภารกิจปัจจุบัน</span>
+              <span class="quest-state" id="quest-state">ยังไม่เริ่ม</span>
+            </div>
+            <div class="quest-heading">
+              <span class="quest-icon" aria-hidden="true"><span>✦</span></span>
+              <div><p class="quest-panel__chapter">บทนำ · ภารกิจหลัก</p><h2 id="quest-title">แสงดวงแรก</h2></div>
+            </div>
+            <p class="quest-description" id="quest-description">ตามหามีราที่ทางเดินของหมู่บ้าน เพื่อฟังเรื่องศาลเจ้าเก่า</p>
+            <div class="quest-progress" id="quest-progress" hidden>
+              <div class="quest-progress__labels"><span id="quest-progress-label">เมล็ดเพลิง</span><strong id="quest-progress-count">0 / 3</strong></div>
+              <div class="meter meter--quest"><span class="meter__fill meter__fill--quest" id="quest-progress-bar"></span></div>
+            </div>
+            <div class="quest-divider"></div>
+            <p class="quest-reward"><span>รางวัลที่คาดหวัง</span><strong>✦ 20 เหรียญ</strong></p>
+          </section>
+
+          <section class="panel satchel-panel" aria-live="polite">
+            <div class="journal-heading"><span class="journal-heading__glyph">▤</span><div><p class="panel-eyebrow">กระเป๋าเก็บของ</p><h2>วัตถุดิบที่หาได้</h2></div></div>
+            <div class="resource-list">
+              <div class="resource-counter"><span class="resource-counter__icon resource-counter__icon--herb">❧</span><span>สมุนไพร</span><strong id="herb-count">0</strong></div>
+              <div class="resource-counter"><span class="resource-counter__icon resource-counter__icon--berry">●</span><span>เบอร์รี่</span><strong id="berry-count">0</strong></div>
+              <div class="resource-counter"><span class="resource-counter__icon resource-counter__icon--ore">◆</span><span>แร่ทองแดง</span><strong id="ore-count">0</strong></div>
+            </div>
+            <p class="satchel-hint">วัตถุดิบเกิดใหม่ได้ · ใช้ปรุงยาที่กองไฟในหมู่บ้าน</p>
+          </section>
+
+          <section class="panel journal-panel">
+            <div class="journal-heading"><span class="journal-heading__glyph">⌑</span><div><p class="panel-eyebrow">บันทึกการเดินทาง</p><h2>เรื่องเล่าจากหุบเขา</h2></div></div>
+            <div class="journal-entry" id="journal-entry">
+              <span class="journal-entry__mark">01</span>
+              <p id="journal-text">ชาวบ้านเล่าว่าแสงเล็ก ๆ ในป่าจะปรากฏขึ้นเมื่อมีใครสักคนต้องการความช่วยเหลือ</p>
+            </div>
+            <div class="journal-footer"><span class="journal-spark">✦</span><span>ความทรงจำจะถูกเก็บไว้ในเครื่องนี้</span></div>
+          </section>
+
+          <div class="sidebar-footer">
+            <button class="text-button" id="reset-button" type="button">เริ่มการผจญภัยใหม่</button>
+            <span class="save-status" id="save-status">ยังไม่มีเซฟ</span>
+          </div>
+        </aside>
       </section>
 
-      <footer class="game__footer">
-        <p><kbd>WASD</kbd> / <kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> Move</p>
-        <p><kbd>Enter</kbd> / <kbd>Space</kbd> Interact</p>
+      <footer class="site-footer">
+        <div class="control-legend">
+          <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> เดิน</span>
+          <span><kbd>Enter</kbd> / <kbd>Space</kbd> โต้ตอบ</span>
+        </div>
+        <p>สร้างขึ้นเพื่อการผจญภัยเล็ก ๆ · <span>MOSSFIRE</span></p>
       </footer>
     </main>
     <script type="module" src="./src/main.js"></script>
