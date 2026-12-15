@@ -1,18 +1,19 @@
 import { isWalkable } from "../data/starting-village.js";
 
-const DIRECTIONS = {
+export const DIRECTIONS = Object.freeze({
   up: { x: 0, y: -1 },
   down: { x: 0, y: 1 },
   left: { x: -1, y: 0 },
   right: { x: 1, y: 0 },
-};
+});
 
 export class Player {
-  constructor(x, y) {
+  constructor(x, y, facing = "down") {
     this.x = x;
     this.y = y;
-    this.facing = "up";
+    this.facing = DIRECTIONS[facing] ? facing : "down";
     this.moveCooldown = 0;
+    this.step = 0;
   }
 
   update(deltaSeconds, direction, world) {
@@ -35,6 +36,7 @@ export class Player {
 
     this.x = nextX;
     this.y = nextY;
+    this.step = (this.step + 1) % 2;
     return true;
   }
 }

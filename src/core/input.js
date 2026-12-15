@@ -14,9 +14,10 @@ const PREVENT_DEFAULT_KEYS = new Set([
 ]);
 
 export class Input {
-  constructor(target = window) {
+  constructor(target = globalThis.window) {
     this.down = new Set();
     this.pressed = new Set();
+    if (!target?.addEventListener) return;
 
     target.addEventListener("keydown", (event) => {
       if (PREVENT_DEFAULT_KEYS.has(event.key)) event.preventDefault();
@@ -34,23 +35,17 @@ export class Input {
     });
   }
 
-  movementDirection() {
+  movementDirection(touchDirection = null) {
+    if (touchDirection) return touchDirection;
+
     for (const [arrow, lower, upper, direction] of DIRECTION_KEYS) {
-      if (
-        this.pressed.has(arrow) ||
-        this.pressed.has(lower) ||
-        this.pressed.has(upper)
-      ) {
+      if (this.pressed.has(arrow) || this.pressed.has(lower) || this.pressed.has(upper)) {
         return direction;
       }
     }
 
     for (const [arrow, lower, upper, direction] of DIRECTION_KEYS) {
-      if (
-        this.down.has(arrow) ||
-        this.down.has(lower) ||
-        this.down.has(upper)
-      ) {
+      if (this.down.has(arrow) || this.down.has(lower) || this.down.has(upper)) {
         return direction;
       }
     }

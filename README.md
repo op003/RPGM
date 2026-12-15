@@ -1,41 +1,41 @@
-# RPGM
+# MOSSFIRE — The First Lantern
 
-A small, dependency-free foundation for a browser-based, RPG Maker-style game.
-The project is organized into separate input, world-data, player, game-loop, and
-rendering modules so new RPG systems can be added without coupling them to the
-canvas or the main loop.
+A small, original browser-based fantasy RPG prototype. Explore Mosslight Hollow, help Mira relight the old shrine, gather ember seeds, and survive a short turn-based encounter.
 
-The linked [RPGMakerMV project](https://github.com/triacontane/RPGMakerMV) is a
-plugin collection rather than an engine. This starter uses original,
-browser-native code and applies the same modular approach to its game systems.
+## Run locally
 
-## Run
-
-Serve this directory over HTTP (ES modules are not available from `file://`):
+The game uses native ES modules, so serve the project over HTTP instead of opening `index.html` directly:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000>.
+Open <http://localhost:8000>.
 
-Run the unit tests with Node.js:
+## Controls
+
+- Arrow keys or WASD: move
+- Enter or Space: interact / advance dialogue
+- Battle: click an action or press 1, 2, or 3
+- Mobile: use the on-screen directional pad and interact button
+
+## Tests
 
 ```sh
 npm test
 ```
 
-## Controls
+## Deploy
 
-- Arrow keys or WASD: move
-- Enter or Space: talk to the character you are facing
-- Enter, Space, or Escape: close dialogue
+This is a static site and can be deployed on Vercel without a build step. The project is designed to work from the repository root.
 
 ## Structure
 
-- `src/core/`: keyboard input and the game loop
-- `src/data/`: starting-map and character data
-- `src/entities/`: player behavior and movement
-- `src/rendering/`: canvas drawing
-- `src/scenes/`: the active world scene
+- `src/core/`: keyboard and touch input
+- `src/data/`: world map, NPCs, and objects
+- `src/entities/`: player movement
+- `src/rendering/`: canvas world renderer
+- `src/scenes/`: game flow and interactions
+- `src/systems/`: quest, battle, and persistence rules
 - `test/`: Node.js unit tests
+- `GAME_DESIGN.md`: concept and first-slice design
