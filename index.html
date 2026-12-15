@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17241f">
+    <title>RPGM - Meadow's Edge</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="game">
+      <header class="game__header">
+        <div>
+          <p class="eyebrow">A tiny adventure</p>
+          <h1>Meadow's Edge</h1>
+        </div>
+        <div class="status" aria-label="Party status">
+          <span class="status__name">Traveler</span>
+          <span class="status__hp">HP <strong>24</strong> / 24</span>
+          <span class="status__gold"><strong>12</strong> G</span>
+        </div>
+      </header>
+
+      <section class="screen" aria-label="Game screen">
+        <canvas
+          id="game-canvas"
+          width="640"
+          height="384"
+          aria-label="Meadow's Edge. Use the arrow keys or WASD to move."
+        >
+          Your browser does not support the canvas element.
+        </canvas>
+      </section>
+
+      <footer class="game__footer">
+        <p><kbd>WASD</kbd> / <kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> Move</p>
+        <p><kbd>Enter</kbd> / <kbd>Space</kbd> Interact</p>
+      </footer>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

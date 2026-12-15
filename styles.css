@@ -1,0 +1,135 @@
+:root {
+  color-scheme: dark;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  background: #17241f;
+  color: #f4edda;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 50% 25%, #2d4939 0, transparent 55%),
+    #17241f;
+}
+
+.game {
+  width: min(100%, 960px);
+}
+
+.game__header,
+.game__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.game__header {
+  margin-bottom: 14px;
+}
+
+.eyebrow {
+  margin: 0 0 5px;
+  color: #a9bf91;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  color: #f4edda;
+  font-size: clamp(1.3rem, 4vw, 2rem);
+  letter-spacing: -0.07em;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #c3cfb2;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.status__name {
+  color: #f4edda;
+}
+
+.status__hp strong {
+  color: #e48671;
+}
+
+.status__gold strong {
+  color: #f0c86c;
+}
+
+.screen {
+  overflow: hidden;
+  border: 4px solid #53634a;
+  border-radius: 5px;
+  background: #263d30;
+  box-shadow: 0 16px 50px #090f0c99, inset 0 0 0 2px #17241f;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.game__footer {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 13px;
+  color: #a9bf91;
+  font-size: 0.72rem;
+}
+
+.game__footer p {
+  margin: 0;
+}
+
+kbd {
+  display: inline-block;
+  min-width: 1.5em;
+  margin-right: 2px;
+  padding: 2px 4px;
+  border: 1px solid #596d54;
+  border-radius: 3px;
+  background: #263d30;
+  color: #f4edda;
+  font: inherit;
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  .game__header {
+    align-items: flex-start;
+  }
+
+  .status {
+    align-items: flex-end;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 0.7rem;
+  }
+}
